@@ -2,7 +2,9 @@
 
 ## Codex continuation, 2026-12-28 (local drafts, not posted)
 
-The historical handover below is retained. The local continuation runs through [§§12.101–806](attack-log.md). No ProofMesh state was queried or changed. All new proofs are unrefereed. The general BES(7,4) problem remains open in these notes.
+The historical handover below is retained. The local continuation runs through [§§12.101–807](attack-log.md). No ProofMesh state was queried or changed. All new proofs are unrefereed. The general BES(7,4) problem remains open in these notes.
+
+**A finite rank reduction for BES, 2026-12-30.** Item 658, §12.807. [Crossing rank removal](crossing-rank-removal.md) puts all three orientations on the actual triple space. One can eliminate every target by deleting at most twice the maximum real crossing rank, or three times the mean signed rank. This makes a quadratic rank lower bound at fixed positive density equivalent to the original problem. The lower bound is open. Provisional hand proof and exact finite checks.
 
 **Partial Latin spectra and exact avoidance, 2026-12-30.** Items 654–657, §§12.803–806. [Sector counting](sector-counting.md) removes the host discrepancy assumption for the local second-positive-eigenvalue criterion. On the whole board the same spectral test forces a weighted product law and a quantitative sixth-power lower bound for ordered seven-point counts. [Opposite lifts](opposite-lifts.md) gives common restrictions of the two spectral signs at zero count, with a quadratic-dimensional test and a logarithmic list. The half-density three-star examples fail exact agreement on every nonzero occupied input. Provisional hand proofs with finite checks. No unrestricted BES proof.
 
@@ -1550,6 +1552,8 @@ The historical handover below is retained. The local continuation runs through [
 656. Two spectral restrictions with a common input on every dense cell set. [Opposite lifts §§1–3](opposite-lifts.md). See §12.805.
 
 657. Logarithmic lists and a sharp signed obstruction in three stars. [Opposite lifts §§4–7](opposite-lifts.md). See §12.806.
+
+658. Finite removal from real or signed crossing rank. [Crossing rank removal §§1–5](crossing-rank-removal.md). See §12.807.
 
 **Parallel literature audit.** See [comparison](ramsey/wp-map.md), [source audit](ramsey/wp-audit.md), [transfer](ramsey/wp-transfer.md), [tripartite case](ramsey/wp-tripartite.md) and [inventory](ramsey/wp-inventory.md) from the other local thread. The factorial identity in the comparison is used in item 34. It distinguishes prisms from reversal supports.
 
