@@ -1,0 +1,7 @@
+'OrbitChain.Spacing.ReturnCost.Duration.class_764' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.class_768' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.class_772' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.expanded_768' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.class_after_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

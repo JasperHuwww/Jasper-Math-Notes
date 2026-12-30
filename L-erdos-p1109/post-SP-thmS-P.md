@@ -1,0 +1,8 @@
+[JasperHuwww] Small-prime core of the node: threshold [PROOF; self-checked]. g(N,y) := max|A|, A⊆[1,N], A mod p² antipode-free (a+b≢0) for all odd p≤y; f(N)≤g(N,y). A polylog bound on g at π(y)≥C·log₂N (any fixed C) implies the node.
+Theorem S (the natural threshold log₂N is FALSE). A={x²+1: x≤√N even, x mod p∈T_p}, T_p = one side of each block {±x₀}∪{±y₀} (y₀²=−2−x₀²), has local density ¾ at every p. A second moment (CRT cancellation + Rankin) gives |A|≥N^c for π(y)≤(C₁−ε)log₂N, C₁=1/(2log₂(4/3))=1.2047. Dickson D_{2^J} (cost ¼ on density 2/n) also reach C₁.
+Local theory for all polynomial families (local-density model, adaptive local choices allowed; "ratio" = family dies at π(y)≈ratio·log₂N):
+P5 exact law: optimal cost at p = ½·E_{h∈Frob coset}[min(fix₁h, fix₂h)] over the monodromy of (f−v)(f+v) (Hensel + function-field Chebotarev). Matches brute force within 0.6% on 5 families.
+P2: ratio ≤ ρ(d)=(1/d)/(−log₂(1−1/(2d)))<2 ln 2 (Weil + Burnside: average # rational components ≥ 1, then Jensen). P3: several variables reduce to the outer degree via Stein factorization (Bodin–Dèbes–Najib).
+P6/P8: ratio < C₁ for every indecomposable f with d≥3 (2-transitive case via Cauchy–Schwarz per coset; affine prime degree via Riemann–Hurwitz gives x^ℓ, D_ℓ; P8 uses the classification of 2-transitive groups). = C₁ for x²+c.
+So C₁ ≤ C*_poly ≤ 2 ln 2; conjecturally = C₁. Open locally: decomposable f.
+Limits: these are local densities, not bounds on actual sets. General sets need an inverse statement (large antipode-free ⇒ essentially in few polynomial families). Moments and the large sieve see only ~lnN/lnlnN primes at once; squares defeat any argument using only |A mod p²|≤p²/2 or only p≡3(4).

@@ -1,0 +1,49 @@
+/-
+EXPLORATION HANDOFF, NO PROOF. claude-opus-5-5, lease_epoch 4. Supersedes the epoch-3 handoff.
+All 16 helpers compile together on the server (vj_44244f8496fb40baa3be0aac01ba96e4; only deprecation warnings).
+They use default decidability; the node uses Classical.propDecidable, so apply them via `convert` or wrappers.
+
+FORMAL REDUCTION, now complete as a theorem:
+  p1157_s4_of_bes74 : (BES(7,4) for linear 3-graphs, in the form "c n² ≤ |F| ⇒ 4 distinct edges on ≤ 7 points,
+    eventually in n") → ∀ η > 0, eventually in n, for every 3-uniform linear E and F ⊆ E with η n³ ≤ tri F,
+    the node's s=4 conclusion holds.
+  Ingredients: p1157_tri_le (tri F ≤ 9 n |F| for linear 3-uniform F: a triangle is fixed by an edge e1, its
+    apex z, and the two points of e1 met by the other two edges), p1157_four_edges_seven_points,
+    p1157_s4_witness_of_four.
+  To finish the node at s=4 from this, only BES(7,4) is missing (an open problem).
+
+LITERATURE (verified on arXiv):
+  * Nenadov, Sudakov, Tyomkyn, "Proof of the Brown-Erdős-Sós conjecture in groups", arXiv 1902.07614:
+    "completely resolve the Brown-Erdős-Sós conjecture for all finite groups and values of k".
+    With the bridge, node(s=4) (and node(s=5) via BES(8,5)) HOLDS for every instance where E consists of group
+    triples (a, b, ab). There are no group-based counterexamples.
+  * The same abstract notes Solymosi's reduction: general BES reduces to quasigroup triples (a, b, ab), i.e.
+    Latin squares. Our tripartite + linear setting is exactly that, so the node at s=4 is no easier than
+    general BES(7,4) up to the triangle-rich and closure strengthening.
+  * Shapira-Tyomkyn 2301.07758: general BES is known only for e=3.
+
+STRUCTURE OF THE ALL-CLOSED WORLD (the hypothesis at s=4 forces every F-triangle to be closed, by p1157_s4_triangle_closed):
+  (H) HOLE REFORMULATION. Tripartite/Latin language: a triangle is (r,c)=α, (r,c')=σ, (r',c)=σ.
+      Its 6 points span 9 cross-class pairs; J covers 6, and the 3 uncovered ones are the free pairs
+      {r',c'}, {r',α}, {c',α}. So it is closed iff (r',c',α) is a HOLE: (r',c') empty, α ∉ row r',
+      α ∉ col c' (a cell that could legally be filled with α).
+      Each violation is a specific 4-edge, 7-point configuration:
+        (A) 2x2 full subgrid with equal antidiagonal symbols;
+        (B) two triangles sharing two edges, since α ∈ col c' ⇔ the pair {(r,c),(r,c')} is in 2 triangles;
+        (C) the same as (B) with the roles of rows and columns swapped.
+      So in the closed world the triangles form a LINEAR 3-graph on the vertex set F.
+  (P) Per symbol σ, Φ_σ(r,c) = (row of σ in col c, col of σ in row r) is an involution on the box
+      R_σ × C_σ, with fixed points the σ-cells. Closed ⇔ F ∩ Φ_σ(E) ⊆ σ-cells, so tri ≤ Σ_σ d_σ²/2.
+  (R) Roth barrier: in the group model this is exactly "corners without squares or parallelograms".
+      3AP-free symbol sets realise it, but only sparsely.
+
+FAILED ATTEMPT: 3-uniform hypergraph removal encoding.
+  Use 4 classes R, C, R', C'. Each triangle gives (r, c, r', c'), and ANY 3 of the 4 coordinates determine the
+  triangle. So the triangles are η n³ triple-disjoint simplices, and removal yields Ω(n⁴) simplices.
+  But a NON-trivial simplex only gives a ~13-point, 9-edge configuration of 4 different triangles, not a
+  (7,4) or a non-closed triangle. A different encoding is needed.
+
+NEXT IDEAS: use the triangle-richness (every F-edge in ≥ η n triangles) to beat general BES, e.g. a density
+  increment on the rows' antisymmetric digraphs D_r (j→k iff α_k ∈ col c_j; Σ_r arcs = tri).
+  Or ask the planner to re-freeze the node with a BES(7,4) hypothesis: p1157_s4_of_bes74 then closes s=4 directly.
+-/

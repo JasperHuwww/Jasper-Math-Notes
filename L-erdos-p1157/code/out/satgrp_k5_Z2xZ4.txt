@@ -1,0 +1,1 @@
+k=5 Z2xZ4 (order 8): max tri = 13  (543s)

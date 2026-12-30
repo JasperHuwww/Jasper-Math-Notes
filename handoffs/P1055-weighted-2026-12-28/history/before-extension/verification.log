@@ -1,0 +1,10 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+OrbitDurationParity.lean
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.check0' depends on axioms: [propext]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.check1' depends on axioms: [propext]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.terminal' does not depend on any axioms
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.paid' depends on axioms: [propext, Quot.sound]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.ladder' depends on axioms: [propext, Classical.choice, Quot.sound]
+OrbitDurationEven.lean
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.duration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.cap12' depends on axioms: [propext, Classical.choice, Quot.sound]

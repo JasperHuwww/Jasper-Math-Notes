@@ -1,0 +1,1 @@
+  point r^2=16/390625 (h=4/390625) gamma=1/120000 target>2/3125 : CERTIFIED   stats {'boxes': 5054, 'infeasible': 1108, 'outside': 327, 'maxdepth': 9}

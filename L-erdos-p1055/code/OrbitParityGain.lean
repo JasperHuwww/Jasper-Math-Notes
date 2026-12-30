@@ -1,0 +1,139 @@
+import OrbitParityFirst
+
+namespace OrbitChain.Spacing.ReturnCost.Duration.Parity
+open OrbitChain.Global
+
+variable {x y s e r W p : ℕ}
+
+theorem seed_aux {A B M b : ℕ} (ht : 5+(T (A-1)+A+3+B+M)+A ≤ tower b) :
+    20*(speed A*2^B*2^M)*2^A ≤ tower (b+1) := by
+  rw [tower,speed]
+  apply le_trans (Nat.mul_le_mul_right _ (Nat.mul_le_mul_right _ (by decide : 20 ≤ 2^5)))
+  rw [← pow_add,← pow_add,← pow_add,← pow_add]
+  exact Nat.pow_le_pow_right (by decide) ht
+
+set_option exponentiation.threshold 65536 in
+theorem seed_bound : 5+(T (772-1)+772+3+768+limit)+772 ≤ tower 5 := by
+  rw [tower, show tower 4 = 65536 by decide +kernel]
+  apply le_trans _ (Nat.pow_le_pow_right (by decide : 0 < 2) (by decide : 19 ≤ 65536))
+  decide +kernel
+
+theorem seed6 : 20*(speed 772*2^768*2^limit)*2^772 ≤ tower (5+1) :=
+  seed_aux seed_bound
+
+theorem finite_gain {W : ℕ} (hw : W ≤ 768) (hh : cutoff W < r) : Wide.Gain r W := by
+  intro x y s e h hx hr
+  by_contra! h1
+  have := first hw hx h h1
+  unfold cutoff at hh
+  omega
+
+theorem class_finite {W : ℕ} (hw : W ≤ 768) (a : ℕ+) (hr : cutoff W < (a : ℕ))
+    (p : ℕ) (hp : p.Prime) (h : IsOfClass a p) : 2^((a : ℕ)+1+W) < p :=
+  Wide.class_gain (finite_gain hw hr) (by unfold cutoff at hr;omega) hp h
+
+theorem descent_finite {W : ℕ} (hw : W ≤ 768) {u : ℕ → ℕ} (h : Descent u s)
+    (hr : cutoff W < s+1) : 2^(s+W) < u 0 :=
+  Wide.descent_gain (finite_gain hw hr) h (by unfold cutoff at hr;omega)
+
+theorem finalCutoff : cutoff 768 = 187254 := by decide +kernel
+
+theorem checkpoints :
+    cutoff 12 = 58 ∧ cutoff 44 = 779 ∧ cutoff 132 = 7289 ∧
+    cutoff 388 = 48984 ∧ cutoff 478 = 74187 ∧ cutoff 644 = 152761 ∧
+    cutoff 760 = 183407 ∧ cutoff 764 = 185047 := by decide +kernel
+
+theorem class_after_cutoff (a : ℕ+) (hr : 187254 < (a : ℕ)) (p : ℕ)
+    (hp : p.Prime) (h : IsOfClass a p) : 2^((a : ℕ)+1+768) < p :=
+  class_finite (le_refl 768) a (by rwa [finalCutoff]) p hp h
+
+set_option exponentiation.threshold 1024 in
+theorem up768 (h : Up x y s e) (hx : 5 ≤ x) (hr : r ≤ s+3) (hh : limit+2 < r) :
+    5*2^(768+772*(Lstar r-6)) ≤ x*e := by
+  obtain ⟨hc,ha,hu⟩ := speed_conditions (by decide : 1 ≤ 772)
+  have h1 := (first_split hx h hr).resolve_left (not_le_of_gt hh)
+  obtain ⟨d,h2,h3⟩ := Wide.shifted h1 (Nat.two_pow_pos _) hc ha hu seed6
+  have hL : Lstar r ≤ 6+d := by
+    apply Nat.sInf_le
+    change r ≤ Nat.rec 1 (fun _ t => 2^t) (6+d)
+    rwa [← tower_rec]
+  apply le_trans _ h3
+  rw [pow_add,pow_mul,Nat.mul_assoc 5]
+  exact Nat.mul_le_mul_left _ (Nat.mul_le_mul_left _ (Nat.pow_le_pow_right (Nat.two_pow_pos _) (by omega)))
+
+theorem class_plus768 (a : ℕ+) (hr : limit+2 < (a : ℕ)) (p : ℕ) (hp : p.Prime)
+    (h : IsOfClass a p) : 2^((a : ℕ)+1+768+772*(Lstar a-6)) < p := by
+  rw [Nat.add_assoc ((a : ℕ)+1)]
+  exact Wide.class_gain (fun h hx ha => up768 h hx ha hr) (by omega) hp h
+
+theorem descent_plus768 {u : ℕ → ℕ} (h : Descent u s) (hr : limit+2 < s+1) :
+    2^(s+768+772*(Lstar (s+1)-6)) < u 0 := by
+  rw [Nat.add_assoc s]
+  exact Wide.descent_gain (fun h hx ha => up768 h hx ha hr) h (by omega)
+
+theorem up772 (h : Up x y s e) (hx : 5 ≤ x) (hr : r ≤ s+3) :
+    5*2^(772*(Lstar r-5)-4) ≤ x*e := by
+  by_cases hh : limit+2 < r
+  · exact (Nat.mul_le_mul_left 5 (Nat.pow_le_pow_right (by decide)
+      (by omega : 772*(Lstar r-5)-4 ≤ 768+772*(Lstar r-6)))).trans (up768 h hx hr hh)
+  have hl : Lstar r ≤ 5 := by
+    apply Nat.sInf_le
+    change r ≤ Nat.rec 1 (fun _ t => 2^t) 5
+    rw [← tower_rec]
+    apply le_trans _ seed_bound
+    omega
+  rw [Nat.sub_eq_zero_of_le hl, Nat.mul_zero, Nat.zero_sub, pow_zero,mul_one]
+  exact hx.trans (Nat.le_mul_of_pos_right _ (basic h).1)
+
+theorem class_772 (a : ℕ+) (hr : 2 ≤ (a : ℕ)) (p : ℕ) (hp : p.Prime)
+    (h : IsOfClass a p) : 2^((a : ℕ)+1+(772*(Lstar a-5)-4)) < p :=
+  Wide.class_gain (fun h hx ha => up772 h hx ha) hr hp h
+
+theorem descent_772 {u : ℕ → ℕ} (h : Descent u s) (hr : 2 ≤ s) :
+    2^(s+(772*(Lstar (s+1)-5)-4)) < u 0 :=
+  Wide.descent_gain (fun h hx ha => up772 h hx ha) h hr
+
+theorem class_768 (a : ℕ+) (hr : 2 ≤ (a : ℕ)) (p : ℕ) (hp : p.Prime)
+    (h : IsOfClass a p) : 2^((a : ℕ)+1+768*(Lstar a-5)) < p := by
+  apply lt_of_le_of_lt _ (class_772 a hr p hp h)
+  exact Nat.pow_le_pow_right (by decide) (by omega)
+
+theorem descent_768 {u : ℕ → ℕ} (h : Descent u s) (hr : 2 ≤ s) :
+    2^(s+768*(Lstar (s+1)-5)) < u 0 := by
+  apply lt_of_le_of_lt _ (descent_772 h hr)
+  exact Nat.pow_le_pow_right (by decide) (by omega)
+
+theorem expanded_768 :
+    let Class : ℕ+ → ℕ → Prop := fun r =>
+      PNat.caseStrongInductionOn (p := fun _ => ℕ → Prop) r
+        (fun p => (p+1).primeFactors ⊆ {2,3})
+        (fun n H p =>
+          (∀ m : ℕ+, ∀ hm : m ≤ n, ¬ H m hm p) ∧
+          (∀ q ∈ (p+1).primeFactors, ∃ m : ℕ+, ∃ hm : m ≤ n, H m hm q) ∧
+          (∃ q ∈ (p+1).primeFactors, ∀ m : ℕ+, ∀ hm : m ≤ n, H m hm q → m = n))
+    let U : ℕ → ℕ := fun h => Nat.rec 1 (fun _ z => 2^z) h
+    let L : ℕ → ℕ := fun a => sInf {j : ℕ | a ≤ U j}
+    ∀ r : ℕ+, 2 ≤ (r : ℕ) → ∀ p : ℕ, p.Prime → Class r p →
+      2^((r : ℕ)+1+768*(L r-5)) < p := by
+  exact class_768
+
+#print axioms seed_aux
+#print axioms seed_bound
+#print axioms seed6
+#print axioms finite_gain
+#print axioms class_finite
+#print axioms descent_finite
+#print axioms finalCutoff
+#print axioms checkpoints
+#print axioms class_after_cutoff
+#print axioms up768
+#print axioms class_plus768
+#print axioms descent_plus768
+#print axioms up772
+#print axioms class_772
+#print axioms descent_772
+#print axioms class_768
+#print axioms descent_768
+#print axioms expanded_768
+
+end OrbitChain.Spacing.ReturnCost.Duration.Parity

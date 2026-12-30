@@ -1,0 +1,6 @@
+FG coinciding same-part pairs: 13 | image: distinct vertices 60 distinct cells 62 deficiency -2
+FA coinciding same-part pairs: 19 | image: distinct vertices 56 distinct cells 62 deficiency -6
+F2 coinciding same-part pairs: 62 | image: distinct vertices 43 distinct cells 62 deficiency -19
+FG pairs: [(26, 33), (26, 60), (27, 34), (27, 61), (33, 60), (34, 61), (35, 63), (41, 65), (42, 48), (42, 66), (43, 49), (48, 66), (67, 69)]
+FA pairs: [(25, 29), (25, 56), (26, 33), (26, 60), (27, 34), (27, 61), (29, 56), (33, 60), (34, 61), (35, 63), (41, 44), (41, 65), (42, 48), (42, 66), (43, 49), (44, 65), (47, 59), (48, 66), (67, 69)]
+F2 minus FA: 43

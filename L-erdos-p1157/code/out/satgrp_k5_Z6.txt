@@ -1,0 +1,1 @@
+k=5 Z6 (order 6): max tri = 11  (48s)

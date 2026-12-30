@@ -1,0 +1,353 @@
+\section{Two colours in triple systems}\label{sec:two}
+
+\begin{theorem}\label{thm:two}
+For $4\le k\le15$, every two-coloured partial Steiner triple system
+covering a sufficiently large fraction of the pairs has
+$\Omega(n^3)$ monochromatic sets of $k$ blocks on at most $k+3$ points.
+More generally, for $t\ge2$ and $r=t+1$, the corresponding conclusion
+for almost complete partial $S(t,r,n)$ is $\Omega(n^{t+1})$ such sets
+on at most $k+t+1$ points with exactly $t-2$ common points.
+\end{theorem}
+
+We give a proof without computer search through thirteen blocks.
+For $k\le9$ the fan bound alone suffices. For $10\le k\le15$ we first
+give a uniform proof with a finite calculation on at most seventeen
+points, followed in Section~\ref{sec:analytic} by the search-free
+alternative for $k\le13$. An angle with $j$ joining
+pairs has degree $2j$ in the bow-tie graph. We seek an average
+of $j$ strictly below two, as the final step of this section explains.
+
+\subsection{Projecting from a block and from a point}
+
+For a component $K$ on $m$ triples spanning $m+3$ points, keep the
+notation $A,L$ from Lemma~\ref{lem:triangles}. Put
+\[
+ E(K)=3L-2A,\qquad
+ X(K)=\{\mbox{angles of $\mathcal H_K$ that do not belong to $K$}\}.
+\]
+Thus $E(K)$ is the sum of $j-2$ over $K$. Write $x=|X(K)|$.
+Call a point internal if it occurs at least twice in $\mathcal H_K$,
+and a block internal if all its points are internal. Let $p$ be the
+number of internal blocks. For $m\ge3$ each block is in a loose
+triangle, so it has at least two internal points. Hence there are
+$m-p$ distinct points of degree one, called private points, and
+$p+3$ internal points.
+
+\begin{lemma}\label{lem:fan}
+For $m\ge3$ we have
+\[
+ E(K)\le m-p-6,\qquad m+2p\le \binom{p+3}2.
+\]
+If $E(K)\ge0$, there is an angle in $K$ between two internal blocks,
+and $m\ge9$.
+\end{lemma}
+\begin{proof}
+At $r=3$ each projected hypergraph of Lemma~\ref{lem:projectionfan}
+is a forest of maximum degree three. Its vertices of degree three
+are centres of fans, namely three blocks through a point meeting
+the three points of the projecting block. With $i=p+3$ that lemma
+gives the first inequality. Counting covered pairs of internal points
+gives the second.
+
+An angle in $K$ with one block having a private point has $j\le2$,
+and with two such blocks it has $j\le1$. In the absence of an
+internal pair every loose triangle would have a pair of the latter
+kind, forcing $E<0$. Finally $E\ge0$ requires $m-p\ge6$ whereas
+$m-p\le\binom{p+3}2-3p$, forcing $p\ge3$ and $m\ge9$.
+\end{proof}
+
+A singleton angle has $E=-2$. For perspective, a strict negative
+bound proportional to $A$ cannot hold with a constant independent
+of $m$, even when all angles are in one component. The $m$ triples
+$\{i,i+2,i+3\}$, $1\le i\le m$, for $m\ge3$, span $m+3$ points.
+They intersect exactly at index differences one, two and three,
+with one point per intersection. The loose triangles have indices
+$(i,i+1,i+2)$ or $(i,i+2,i+3)$. Consecutive triangles connect all
+angles of differences one and two, and the second type brings in
+the remaining angles. Thus $A=3m-6$, $L=2m-5$ and $E=-3$.
+
+Even $E<0$ fails for individual components. A loose triangle on six
+points with every remaining pair completed by a separate private
+point gives a component with $A=24$, $L=16$ and a second one with
+$A=3$, $L=1$. The eleven triples
+\[
+ abc,\ ade,\ bdf,\ afg,\ beh,\ ahi,\ bgj,\ dgk,\ dhl,\ efm,\ egn
+\]
+give $A=31$ and $L=21$ in the component of the first angle.
+We will use the deficits of other components to pay for these excesses.
+
+\subsection{Small supersets and the finite calculation}
+
+Call a component \emph{regular} here if it has $m<k$, span $m+3$,
+and none of its angles is contained in a counted $k$-set.
+If $N_{3,k}=o(n^3)$ then all but $o(n^3)$ angles are regular by
+Lemma~\ref{lem:tight}. Excluding even the other angles of a small
+component containing an extendible angle costs only a bounded factor.
+
+\begin{lemma}\label{lem:envelope}
+For $k\le15$, after excluding a further $O_k(n^2)$ angles in whole
+regular components with $m\ge9$, every remaining such component
+has the following property. Every family of $u<k$ blocks containing
+$\mathcal H_K$ spans at least $u+3$ points.
+\end{lemma}
+\begin{proof}
+Call a block frequent if it belongs to more than $\binom k2$ of the
+regular families with at least nine blocks. Exclude all such
+components containing an infrequent block, at the stated cost.
+Suppose a family of $u<k$ blocks containing one of the remaining
+families spans at most $u+2$ points. Fix a frequent block in it.
+Some regular component of size at least nine through this block
+has a new block, by disjointness of angle sets. Explore it from
+an angle containing the frequent block. If it brings the size to $k$
+take the shortest sufficient prefix. This costs at most one extra
+point by Lemma~\ref{lem:glue}. Otherwise it shares at least two
+blocks since $k-u\le6$ and contributes at most one point per new
+block. In this case repeat, keeping the same frequent block.
+The resulting counted $k$-set contradicts regularity.
+\end{proof}
+
+Call a remaining regular component with $E\ge0$ a \emph{recipient}.
+A family of $u\ge2$ blocks spanning $u+3$ points will be called
+tight. For a recipient, repeatedly adjoin any further block having
+at least two points in the current union until none is available.
+By Lemma~\ref{lem:envelope} and regularity the family stays tight,
+each step adds exactly one new point, and the process stops below
+$k$. Denote the resulting family by $M$. Any bow-tie component
+meeting the angles of $M$ is wholly visible in $M$, since the
+third block in each triangle step meets two points already present.
+
+For a component $J$ with $A_J$ angles define its deficit per angle
+as $-E(J)/A_J$. For $K$ in $M$ put
+\[
+ w(K,M)=\sum_{J:\,J\cap X(K)\ne\varnothing}
+  |J\cap X(K)|\frac{-E(J)}{A_J}.
+\]
+The following finite input refers to potential recipients and uses
+only the indicated finite families. An internal point of degree
+one among the $p$ internal blocks is called a leaf of that subfamily.
+Call an angle in $X(K)$ eligible if it contains an internal block
+or its two blocks together miss some such leaf.
+
+\begin{lemma}[Finite calculation]\label{lem:table}
+For $9\le m\le14$, $E\ge0$, and $\mathcal H_K$ tight, the bounds
+in the following table hold. The number of records is given for
+reproducibility. The margin column for $m\le12$ is a lower bound,
+over tight subfamilies obtained by deleting at most five blocks,
+on the number of their angles in $K$ minus the number outside $K$.
+For $p=8$, at least three angles of $X(K)$ are eligible.
+\[
+\begin{array}{rrrrrrr}
+\toprule
+m&\mbox{records}&x&\mbox{margin}&
+ \multicolumn{3}{c}{\mbox{lower bounds on }1000w(K,M)}\\
+&&&& E=1&E=2&E=3\\ \midrule
+9&1&3&5&-&-&-\\
+10&32&3\mbox{--}5&6&-&-&-\\
+11&233&3\mbox{--}8&6&2461&-&-\\
+12&2928&3\mbox{--}11&7&4000&3500&-\\
+13&22460&4\mbox{--}14&-&4000&8000&10500\\
+14&178848&3\mbox{--}18&-&9000&12000&14000\\
+\bottomrule
+\end{array}
+\]
+A dash in a weight column means there is no such component.
+There are no larger positive excesses. The weight bounds apply to
+every extension by up to $14-m$ steps, each covering a previously
+uncovered pair with one new point, in which $K$ stays unchanged.
+\end{lemma}
+\begin{proof}[Algorithm and coverage proof]
+We describe the search in the files
+\emph{cores.py}, \emph{fancheck.cpp} and \emph{donors.cpp}.
+\begin{enumerate}
+\item By Lemma~\ref{lem:fan}, $3\le p\le m-6\le8$.
+The internal blocks span all $p+3$ internal points by
+Lemma~\ref{lem:glue}. Explore $K$ from an internal pair and restrict
+the order to the internal blocks. Each later block meets at most
+two earlier points and must therefore meet exactly two by tightness.
+Starting with two intersecting triples, extend by any uncovered
+pair and one new point, through size eight. Merge isomorphic families
+by vertex relabelling. The counts at sizes two through eight are
+$1,1,2,4,19,115,1095$. The relabelling routine refines vertex colours
+by the multiset of pairs of colours opposite each vertex, branching
+over individualizations within a nonsingleton class until all colours
+are distinct. Identical sorted outputs always witness an isomorphism.
+\item Choose $m-p$ uncovered pairs of internal points in all ways
+and give each its own new private point. Require all supposed
+internal points to have degree at least two. Count all pairs
+$(e,z)$ where $e$ is internal and $z$ is adjacent in the shadow to
+all its points. At least $m$ such fans are necessary by \eqref{eq:fan}. Also require at least $3m-3$ angles by
+Lemma~\ref{lem:triangles}. Search the bow-tie components through
+internal pairs and record those using all $m$ blocks with $E\ge0$.
+This includes every possible target since all triangle steps of
+$K$ are visible in $\mathcal H_K$. At most one such component can
+occur per family, since the search checks that the total angle count is
+less than $6(m-1)$ whenever a component is recorded.
+\item Count all angles inside and outside $K$, checking eligibility
+when $p=8$. For $m\le12$ compute the margin directly by taking
+subsets of blocks. If $E>0$, try all extensions of the stated form
+up to size fourteen, including the empty extension. Discard a branch
+as soon as the starting component gains an angle. For each remaining
+family compute the components meeting $X(K)$ by triangle exploration,
+check that all have negative excess, and sum the terms in $1000w$
+rounded down separately. This verifies the table using only integer
+arithmetic.
+\end{enumerate}
+\end{proof}
+
+\subsection{Overlaps and transfers}
+
+\begin{lemma}\label{lem:disjoint}
+For $k\le15$ the following assertions hold.
+\begin{enumerate}
+\item Every angle shared by the block families of distinct
+recipients is outside both components.
+\item An angle belongs to at most two families of recipients
+with $E>0$. If it belongs to two, both have $m=14$, $E=1$.
+\item For each recipient with $E=0$ select one angle of $X(K)$,
+requiring an eligible choice if $p=8$. Any angle is selected at
+most nine times.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+Suppose two different recipients have families $H_1,H_2$ sharing
+the angle $a=\{e,f\}$, with $m_1\le m_2$. We first show that their
+union has at least $k$ blocks. If it has fewer, write
+$j=|H_1\cap H_2|\ge2$. The union spans at least its size plus three
+by Lemma~\ref{lem:envelope}. The common blocks span at least $j+3$
+points by Lemma~\ref{lem:glue}. Inclusion--exclusion on points forces
+equality, so the common family is tight. Each family has lost at most
+$14-9=5$ blocks. For $m_2\le12$ the positive margins in
+Lemma~\ref{lem:table} imply that each component contains more than
+half the angles of the common family, which is impossible.
+For $m_2=13,14$ at most $14-m_2$ blocks of $H_1$ are absent from
+$H_2$. At least $(m_2-11)(m_1-1)$ angles of the first component
+lie in $H_2$, since $A_1\ge3(m_1-1)$. This exceeds $x_2$ by the
+table, also impossible.
+
+If $a$ belongs to the first component, start with $H_2$ and explore
+the first from $a$. Each new block adds at most one point. Stop at
+$k$ blocks to contradict regularity of the second. This proves the
+first assertion by symmetry.
+
+For $i=1,2$ retain in $H_i$ the two shared blocks $e,f$ and the
+internal blocks, forming $R_i$. Each discarded block removes a
+distinct private point. The span of $R_i$ is therefore at most
+$|R_i|+3$, with equality by Lemma~\ref{lem:glue}, so all internal
+points are still present. Since $|R_1\cap R_2|\ge2$, the retained
+union spans at most $|R_1\cup R_2|+3$ points by the same lemma. If
+$|R_1\cup R_2|\le k$, fill up to $k$ from $H_1\cup H_2$ at unit
+cost per block. This gives a counted set containing an internal
+angle of the first component, which is impossible. We conclude that
+\begin{equation}\label{eq:join}
+ k< |R_1\cup R_2|\le p_1+p_2+2 .
+\end{equation}
+
+For two positive excesses, $p_i\le m_i-7\le k-8$ by
+Lemma~\ref{lem:fan}. Thus \eqref{eq:join} requires $k=15$,
+$m_i=14$, $p_i=7$, $E_i=1$ and $|R_1\cup R_2|=16$.
+Both $e$ and $f$ have private points in both families, or the upper
+bound would improve by one. The private points on $e$ must differ.
+Otherwise deleting $e$ from the retained union gives a counted set
+still containing an internal angle. There are only two choices away
+from the pivot, giving the second assertion.
+
+For the third assertion, fix an ordering of each shared pair of
+blocks. Each block has three possible roles, internal or with either
+one of its two nonpivot points private. Suppose two recipients select
+$a$ with the same two roles. Delete from the retained union the
+shared blocks with private points, one at a time, stopping at $k$
+if possible. Each deletion removes at least one point and leaves
+every internal block, so reaching $k$ gives a contradiction as before.
+Otherwise the two families of internal blocks alone have union of
+size greater than $k$. As $p_i\le k-7$, this requires $k=15$,
+$p_1=p_2=8$, and the two internal block families have no block in
+common. In particular $e,f$ each have a private point in both
+families.
+
+The two internal families each span eleven points and their point
+sets share at least the three internal points of $e\cup f$.
+By eligibility the first family has a leaf outside $e\cup f$.
+Delete its incident internal block. If the leaf is shared, the
+two families together already spanned at most eighteen points.
+Otherwise the deletion removes at least one point from at most
+nineteen. In either case the fifteen remaining blocks give a
+counted set containing an internal angle of the second component.
+This contradiction proves that the nine ordered pairs of roles
+suffice.
+\end{proof}
+
+\begin{lemma}\label{lem:strict}
+For fixed $4\le k\le15$ there is a constant $\xi_k>0$ such that
+$N_{3,k}=o(n^3)$ implies
+\[
+ \sum_a j(a)\le(2-\xi_k)\#\{\mbox{angles}\}+o(n^3)
+\]
+in a linear triple system.
+\end{lemma}
+\begin{proof}
+Discard the exceptional components specified above, whose total
+contribution is $o(n^3)$ since $j\le4$. Distribute each remaining
+negative component's deficit $-E$ uniformly among its own angles.
+Each receives at least $1/\binom{14}2=1/91$. For $k\le9$ there
+are no recipients by Lemma~\ref{lem:fan}, so the proof is complete
+without the finite calculation.
+
+For positive recipients use every angle of $X(K)$. For recipients of
+zero excess use just the selected angle in Lemma~\ref{lem:disjoint}.
+By that lemma no used angle belongs to a recipient. Only $o(n^3)$
+recipients use a discarded angle, by the bounded multiplicities.
+Ignore their requests, accounting for their own bounded excesses
+and sizes in the error. At each donor angle transfer two thirds of
+its amount to the positive recipients using it, shared equally,
+and one sixth to the zero recipients using it, also shared equally.
+Unused portions stay at that angle.
+
+Each zero recipient now has a net deficit of at least
+$1/(91\cdot6\cdot9)$. A positive recipient gets at least
+$2w(K,M)/3$ if none of its requests is shared with another positive
+recipient. This exceeds its excess by Lemma~\ref{lem:table}.
+If a request is shared, then $m=14$, $E=1$, and the recipient
+gets at least $w(K,M)/3\ge3$. The weights are computed in $M$,
+which includes the full ambient components at the requested angles.
+All donors retain at least one sixth of their initial deficit.
+Thus every remaining component has a net deficit bounded below by
+a positive constant and at most 91 angles. This gives the uniform gap.
+\end{proof}
+\begin{proof}[Proof of Theorem~\ref{thm:two}]
+If the assertion for triples fails, take a sequence with $o(n^2)$
+missing pairs and $o(n^3)$ counted monochromatic sets. Let $F_i,D_i,T_i$
+be the two shadow indicators and moments. Put $D_*=D_1+D_2$.
+We have $D_*\ge1/2-o(1)$. Counting mixed wedges in a two-coloured
+triangle gives Goodman's elementary identity
+\[
+ T_1+T_2=\tfrac32D_*-\tfrac12+o(1)
+           \ge\tfrac12 D_*-o(1).
+\]
+Indeed each nonmonochromatic triangle has two vertices where the
+incident colours differ. The probability of such a difference at
+a specified vertex is $1-D_*+o(1)$. Missing pairs and repeated
+vertices affect only $o(1)$ of the samples. On the other hand
+Lemma~\ref{lem:strict} and the ordered count in Lemma~\ref{lem:angle}
+give $T_1+T_2\le(2-\xi_k)D_*/4+o(1)$, a contradiction. The link
+argument of Theorem~\ref{thm:ramsey} gives the stated transfer.
+\end{proof}
+
+\begin{corollary}\label{cor:bias}
+Fix any $k\ge4$. For a sequence of two-coloured partial Steiner
+triple systems with $o(n^2)$ uncovered pairs and $o(n^3)$
+monochromatic $k$-sets on at most $k+3$ points, the red shadow satisfies
+\[
+ \E_v\big(d_{\rm red}(v)-1/2\big)^2\le 1/60+o(1).
+\]
+In particular a fixed excess over $1/60$ forces cubic
+supersaturation in an almost complete host, for every fixed $k$.
+\end{corollary}
+\begin{proof}
+Use $3L/A\le9/4$ from Lemma~\ref{lem:projectionfan}, also valid
+for a singleton angle. The shadow count in the preceding proof
+gives $3D_*/2-1/2\le9D_*/16+o(1)$, hence $D_*\le8/15+o(1)$.
+The blue shadow degree is $1-d_{\rm red}$ up to $o(1)$ in mean
+absolute value. Thus $D_*=1/2+2\E_v(d_{\rm red}(v)-1/2)^2+o(1)$.
+\end{proof}
+
+\input{analytic}

@@ -1,0 +1,1 @@
+k=5 Z7 (order 7): max tri = 9  (279s)

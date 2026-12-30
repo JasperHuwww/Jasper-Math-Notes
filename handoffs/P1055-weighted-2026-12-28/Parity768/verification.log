@@ -1,0 +1,73 @@
+OrbitDurationParity.lean
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.check0' depends on axioms: [propext]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.check1' depends on axioms: [propext]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.terminal' does not depend on any axioms
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.paid' depends on axioms: [propext, Quot.sound]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.ladder' depends on axioms: [propext, Classical.choice, Quot.sound]
+OrbitDurationEven.lean
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.duration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.cap12' depends on axioms: [propext, Classical.choice, Quot.sound]
+OrbitParityNumbers.lean
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.values' does not depend on any axioms
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.early' does not depend on any axioms
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.mono' depends on axioms: [propext, Quot.sound]
+OrbitParityStock.lean
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.validate_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.stock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.bound_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+OrbitParityJoin.lean
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.joins' depends on axioms: [propext, Quot.sound]
+OrbitParityInduction.lean
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.super' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.join_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.side_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.dominated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.except_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+OrbitParityRules.lean
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.rules_of_supply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.all_but_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.monoT' depends on axioms: [propext, Quot.sound]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.short_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.speed_conditions' depends on axioms: [propext, Quot.sound]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.greedy' depends on axioms: [propext, Classical.choice, Quot.sound]
+OrbitParityPrefix.lean
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.shortMarked' depends on axioms: [propext, Classical.choice, Quot.sound]
+OrbitParityFirst.lean
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.first768' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.close_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.first_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.first_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+OrbitParityGain.lean
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.seed_aux' depends on axioms: [propext]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.seed_bound' depends on axioms: [propext]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.seed6' depends on axioms: [propext]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.finite_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.class_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.descent_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.finalCutoff' does not depend on any axioms
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.checkpoints' does not depend on any axioms
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.class_after_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.up768' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.class_plus768' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.descent_plus768' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.up772' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.class_772' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.descent_772' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.class_768' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.descent_768' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitChain.Spacing.ReturnCost.Duration.Parity.expanded_768' depends on axioms: [propext, Classical.choice, Quot.sound]

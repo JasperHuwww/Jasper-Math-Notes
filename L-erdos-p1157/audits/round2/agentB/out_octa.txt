@@ -1,0 +1,1 @@
+quotients examined 3375 max (v-e, v, e) = (4, 8, 4)

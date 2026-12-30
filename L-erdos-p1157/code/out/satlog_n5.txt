@@ -1,0 +1,2 @@
+  n=5: found tri=13 (0s)
+  n=5: tri>=14 UNSAT (25s) => max = 13

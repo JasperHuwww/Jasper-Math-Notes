@@ -1,0 +1,1 @@
+k=5 Z3^2 (order 9): max tri = 9  (10956s)

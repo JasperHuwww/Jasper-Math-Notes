@@ -1,0 +1,1 @@
+k=5 Z2^3 (order 8): max tri = 13  (514s)

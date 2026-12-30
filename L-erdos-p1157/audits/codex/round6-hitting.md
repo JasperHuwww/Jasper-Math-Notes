@@ -1,0 +1,46 @@
+# Arbitrary finite arity and one-sided comparison
+
+[HAND CHECK plus LOCAL LEAN, 2026-12-30] I found no gap in the core chain [product words §§1–4](../../ramsey/product-words.md), [general hitting §§1–6](../../ramsey/general-hitting.md), [pinned transfer §§1–3](../../ramsey/pinned-transfer.md). This uses the cited external theorems below. The alternative route in product words §5 and further applications in pinned transfer §4 are unnecessary for this deduction. External overlap and priority are separate questions for [the literature review](../../literature/round6/README.md).
+
+## 1. Syntactic positivity and simultaneous cancellation
+
+For a fixed finite group, the regular-action identity can be applied to the currently constructed function on one orbit at a time. Every factor then stays on its orbit, so previous equalities persist. In a composition the translated arguments multiply in the order inner multiplier times outer multiplier. The inverse in the two-element identity is evaluated at a fixed point before substitution. It is an allowed constant.
+
+The induction in the handwritten proof is well-founded. First use the action property at length \(m-1\) on the entire finite word set. This gives one positive expression invariant under rearrangement of that shorter word. Apply the two-element action to ordered pairs of contents, with the product as the starting function. Each expanded factor uses every input position equally. For a template containing two different letters, delete one occurrence of each to get \(v\). In the pair consisting of the word with position \(j\) deleted and the word with its letter prepended to \(v\), the two contents exchange when the distinguished letter switches between these two types. All other letters give fixed pairs determined by their own types. The original variables occupy exactly \(m\) of the \(2(m-1)\) slots, one each. The rest are fixed. The inner induction now has one fewer distinct type, without assuming the action property at length \(m\). Substitution multiplies the common positive multiplicity by \(m d'\) for the next term of multiplicity \(d'\). This includes \(m=2\).
+
+Only now use the stabilizer of \(m\). Its left-action orbits are indexed by \(\pi^{-1}(m)\), so precomposing with \((j,m)\) indeed reads \(\pi^{-1}(j)\). This supplies the regular identity in size \(m\), closing the induction.
+
+Match positive and negative copies in each letter fibre separately. The same term, including its constants, is evaluated at both lists. Under each projection the positive variables agree with a permutation of the negative variables. Constants are unchanged under the permutation and are projected identically in both evaluations. The quotient cancels freely. In abelianization all constant contributions cancel and the variable contributions give \(d v\) with \(d>0\). A basis of the integral kernel scaled by its individual positive multipliers generates a finite-index subgroup. Rational elimination gives the required real span even for irrational laws. There is no assertion that \(d=1\).
+
+## 2. Local formal replay
+
+I invoked the Lean executable directly with two threads and the existing package search path from goldbach-work-10/lean. I checked the whole [ProductWords.lean](../../ramsey/ProductWords.lean) with Lean 4.36.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9. Exit status 0. The four diagnostics were
+
+    'Ramsey.Products.equalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'Ramsey.Products.liftMatched' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'Ramsey.Products.liftBalanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'Ramsey.Products.signedList' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+In particular the last statement quantifies over a nonempty family of projections and a balanced integer vector. Its conclusions include all projected free products, total sign zero and the individual signed counts with one common positive multiplier. This matches the interface below. The intermediate formal equalizer uses weaker syntactic multiplicity conditions and tag tests, so the endpoint matters. The analytic argument is outside this replay. No Host verification.
+
+## 3. From a signed list to an analytic family
+
+I rechecked [Costa v2, Proposition 3.2 and Lemma 3.1](https://arxiv.org/pdf/2612.39308v2#page=6) against the interface. Proposition 3.2 is stated for arbitrary finite projection families, even though the main theorem there concerns three positions. [Round 5 §3](round5-four-hit.md) checked the reduction used inside that proposition. After clearing finitely many denominators, the signed lists supply its directions. The polydisc at each real interior law is uniform over lengths and separated tests. Restricting to the specified line and taking the union gives a connected neighbourhood of the positive interval containing parameter one. Zero need not belong to it.
+
+If the hit probabilities tend to zero, pass to a locally uniform subsequence. To prove the limit nonzero somewhere, [density Hales–Jewett, Theorem 1.4](https://arxiv.org/pdf/0910.3926v2#page=2) applies to the random pullback on a fixed cube. For each fixed input every selected row letter has the common marginal independently over destination columns. A line with \(k\) active coordinates in dimension \(D\) has image law at the **positive** parameter \(k/D\). Thus a finite sum of values stays bounded below, with no passage to parameter zero. The order \(q\) of the zero at one is finite.
+
+## 4. Pins, coalescing zeros and deletion
+
+The random partition must be averaged in the first-moment formula. Conditional on it, the inside and outside parameters differ by block. After averaging, each column has parameter \(((p-1)w+t)/p\) independently. For complex \(w\) freeze the inside completions with their common pins and integrate outside pins. Each outside row sees one product of bounded tests. For a single complex inside parameter, freeze the outside array. All the other inside probabilities depend on the inside only through the one pinned row word. Its law cancels the denominators and the additional factor can be absorbed into that row test. Both bounds use real probability weights on the frozen data. No assertion of joint complex boundedness is required.
+
+For distinct inside parameters the real upper bounds by each first moment force at least order \(q\) at each distinct zero of every outside subsequential limit. A fixed enclosing circle gives a quotient bound independent of their separations. For any fixed real \(s\) take the subsequence realizing the limsup before allowing the parameters to coalesce. Separate Cauchy estimates give uniform real Lipschitz bounds for this last step. Each distance tends to \(p|s-1|/(p-1)\), yielding the stated \(O(H(s)^h)\) estimate for any fixed moment \(h\). Only the second is needed.
+
+In [Tao, Corollary 1.14](https://arxiv.org/pdf/math/0503572v2#page=6) the \(p\) finite parts can have different sizes. Each face omits one whole variable given the pins, including an empty block represented by a singleton part. With rational weights choose one clone per vertex shared by all faces. Any surviving simplex would lift, and expected deletion cost equals the cloned cost. Rational approximation with density slack and a recurring finite deletion pattern suffices at each fixed environment. The threshold is independent of the environment. The bad environments cost at most \(pH_j(s)/\eta\) in expectation. Applying Cauchy to face indicators and the corresponding conditional probabilities, then taking the limit at fixed \(s\ne1\), gives \(1\le p C(\epsilon+pH(s)/\eta)\). Let \(s\to1\) before choosing a contradiction with small \(\epsilon\). The moment constant is independent of the deletion budget.
+
+## 5. Varying columns and support inclusion
+
+The bounded alphabet permits a single finite source. Subtract the fixed diagonal fraction first. Each residual is a convex combination of finitely many vertices of the unfixed-margin polytope. Their joint independent product mixed with its own diagonal has the required full diagonal. Projecting one shared component per column restores the desired distribution after averaging. A positive fraction of choices have pullback density at least half the target, so the fixed-law lower bound is uniform.
+
+For the boundary comparison, with probability \(t<\min(1,\tau)\) copy one entire reference tuple to every slot. Otherwise sample the residual target tuple and condition each independent reference tuple on its own specified slot. Matching respective margins guarantee that all conditionals used exist and each reference tuple retains its original law. The common event on tuple words tests all projections. Its success in every copy implies success on the own-slot projection, whose law is exactly the target product. No conditioning on global success and no correlated removal principle enter this step. For one slot the result is immediate and two slots can be duplicated.
+
+[Scope] This yields the stated fixed finite arity implications with the cited inputs. Neither a uniform bound in unbounded alphabet size nor cubic counts in arbitrary Latin squares follow. The proof check makes no novelty claim.

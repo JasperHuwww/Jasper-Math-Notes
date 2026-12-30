@@ -1,0 +1,47 @@
+# Independent audit of the p1085 common-restriction drafts
+
+Review date 2026-12-27. This is a second-agent local paper audit, with a separate kernel check of the box inequality. No remote verification or literature priority assessment was performed.
+
+## Verdict and scope
+
+I found no blocking mathematical error in the three drafts after tracing the arguments under their stated model assumptions. The two digit conclusions need **every distinct pair to have a handler in the allowed prime set**. This assumption is inherited from D53 and P1 and is worth making explicit directly beside the theorem statements. The finite-word variant uses a common available length per coordinate, so after deleting a cell prefix the remaining coordinates are well defined. Theorem 3 uses the full infinite-word model. In a finite-word adaptation one can shorten the label window at an exhausted coordinate, which then cannot handle at a later digit.
+
+The grid argument needs all lattice points of the cube for its forbidden-incidence implications, as well as a positive constant lower bound on spacing within parallel families. No transfer to arbitrary point sets, general unit spheres, or any particular live ProofMesh node has been checked or established by this review. A posting should describe these as manuscript arguments under review.
+
+## Digit theorem
+
+* The density maximization is over the original family and all prescribed prefixes. A child fixing a joint class of product d costs at most d label choices. Its density comparison gives d^(1−2α) when d≤√B. For small primes one must replenish only the label window at the changed prime. The old window and the classes specify a true cell there. The cost of the new window is at most d, while windows elsewhere need no further splitting. If d>√B the raw capacity gives at most 2C₀, with no density comparison below scale one.
+* The stopping-list argument charges each ordered list separately. No permutation factor is missing. For a terminal product d in (√B,Q√B], each list contributes at most 2C₀ times s raised to minus its length. The sum of reciprocal products of ordered lists of length j is at most h^j. The exceptional fraction is O(P^(β/2)Q^(−1) B^(−β/4)), uniformly small since P≤Q.
+* In the spread step the replacement S_j∖W lies in S_i. Its union with all prior rounds and W covers some original list because the invariant applies to j. The counting witness S(V) need not be the minimizing list. For fixed V, deletion implies the canonical witness shares more than half the round's size bound with the current S_i, so the spread union bound applies to the **original unrenormalized index weights**. In the change of law V=W∪S_i the density is exactly 1_{S_i⊆V} u^{−|S_i|}. It multiplies the spread estimate once. The number of rounds times 2/(u√r) tends to zero.
+* The flow deficit is the maximum over subsets of indices, including repeated lists with different indices. Uniformity in the hitting bound allows the whole min-cut step without any union bound over random subsets. A separate high-probability statement for simultaneous hitting of all subfamilies is unnecessary.
+* The two-point proof works for nonnegative functions, including vanishing values, by continuity of the strongly convex lower bound at zero. With unit t-norms the deficit bound has coefficient (t−1)(1−q)q^(2/t)/2. This dominates q² for sufficiently small q at fixed t>1. The covariance is exactly −q² Δf Δh. Iterating on the remaining atoms applies the bound to the single-coordinate t-norms. Pairwise estimates need private independent sampling on the two sides. With t<3/2 the small windows cost O(P^(1−4(2/t−1)))=o(1).
+* The result is an exponent statement A^(1/2+o(1)) for fixed C, C₀. It provides neither a uniform polylogarithmic factor over √A nor a finite threshold usable in numerical testing.
+
+## Joint rank and obstruction
+
+* In a maximizing cell, K equal to a positive d forces simultaneous class-and-label agreement at that divisor for the row in question. Grouping by d gives the row bound. Exact validity is needed for the rank estimate. The merging argument on adjacent positive weights keeps their diagonal plus mutual mass fixed and can only reduce the remaining mass.
+* For m=⌊L^.01⌋ the spread base is O((log L)L^(−.07)). The two-side error of order L^(−.039) still permits the union over m² pairs. At a free prime a split into p initial labels and p^h new window vectors costs p^(h+1) as required.
+* **Redundancy.** The extracted set with all handlers confined to first digits on F∪J already injects into the first-label vector on F∪J. Hence its size is ≤L^.005, strengthening the L^.008 rank deduction. The rank deduction is correct but is not essential to this finish. The main new issue resolved is the extraction.
+* The near-complete counterexample has slack at d=√A since 2/3+.033−.8<−.09, leaving room for the floor and tuple union bound. The class-and-label expectations are at most d^(−1.5) per vertex, with uniform positive Chernoff margin to the exponent 1.32. At a block, conditional degrees are binomial even though different degrees are dependent. A union bound suffices. The small fraction of discarded vertices removes o(n²π_i) edges by the simultaneous maximum-degree bound. The example only attacks capacity, root caps and almost-everywhere validity together. It does not attack an estimate assuming exact validity.
+
+## Grid transfer
+
+* A shortest lattice vector can be completed to a planar basis, and reducing the second vector along the first gives transverse spacing ≥√3 λ/2. This controls both row counts and the coordinates in the later sieve. Within an edge box of dimensions O(√S), O(√S), O(K), projection onto the coordinate plane with the largest normal component loses at most √3. Thus there are O(K) incidences per plane in all such boxes. Away from the edge boxes a single sign of the assigned vector stays in the cube. Counting these vectors forces S=K^(.8+o(1)). The discarded near-face directions and near-boundary strips save a power for each fixed η. The sequence of η can be made to tend to zero slowly.
+* Inside the chosen cap, the small angle upper bound makes |x×y|<D/20. Above angle 100/D the common line comes within D/8 of the interior location and has enough length in the cube for two lattice points if one exists anywhere. The other pairs are controlled by a disk bound in the anchor lattice. The cross map has bounded multiplicity since x is primitive and |y|≍|x|. In a cell, the close-pair count scales with M, so the ratio of that count to n remains small even for B near its lower cutoff.
+* The projective congruence uses proportionality by units prime-power by prime-power. These combine by CRT for composite Mp, even if p divides M. The triple product (t×(V/g))×w=V/g holds for t·w=1. The equation z×(x×y)=V then gives the desired offsets because x,y are independent.
+* The density lower bound gives B≥A^(.019607…−o(1)) and hence the weaker stated B≥A^.018. The medium-band cost is B^(.6544575+o(1)) versus B^.66. For the private sample, log m=O(log B loglog L/log L)=o(log B). The tail exponent m r^(−k) dominates the logarithm of the number of tuple tests. Conditional on the colors the samples remain independent and a selected member must occur in the corresponding sample. This gives the point mass bound without conditioning on successful selection.
+* At any anchor, a high content prime is unique since 2·.305>.5. The tail deletion costs B^(.655−.66+o(1)) in mass. Projection to v divides out M q only. For a fixed vector the multiplicity across q is O(B^.345), giving maximal pushed mass B^(−.315+o(1)). Equal-q pairs are charged as errors without deleting them by a joint conditioning that would destroy independence. Every nonzero good determinant lacks a divisor in the sieve interval since .090+.305>.390.
+* Zero determinants contribute O(B^(.095+.195−.315+o(1)))=o(1) even after summing primes. The zero residue can be assigned a fixed projective direction since a match is used only as a sufficient condition for determinant divisibility. The squared bias from the unequal bin sizes is 1/(ℓ³(ℓ+1)). Distinct scalar rational frequencies have separation ≥H^(−2), including wraparound. Enlarging to the Cartesian product bounds the Gram row sums as claimed, and the total projected variance has exponent −.090+.390−.315=−.015. The Chebyshev bound across a power interval supplies a constant main term. These strict margins survive the K^o(1) factors.
+
+## Lean check
+
+[review-lean/P1085Box.lean](review-lean/P1085Box.lean) was checked locally with Lean 4.36.0 (commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9) against an existing compiled Mathlib. The declarations prove the arbitrary normalized-weight box bound and its empirical-marginal specialization, P1 equation (2). The compiler exited successfully and reported
+
+    'P1085Review.weighted_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'P1085Review.marginal_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Only this finite inequality and its specialization were kernel checked in this file. The asymptotic, selection and geometric arguments above were audited on paper.
+
+[review-lean/P1085FreeLabels.lean](review-lean/P1085FreeLabels.lean) separately checks the direct free-label injection above under its precise separation hypothesis. It does not formalize extraction. The compiler reported
+
+    'P1085Review.freeLabelBound' depends on axioms: [propext, Classical.choice, Quot.sound]

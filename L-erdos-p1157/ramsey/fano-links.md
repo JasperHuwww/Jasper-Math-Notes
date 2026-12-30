@@ -1,0 +1,49 @@
+# Six relations on a link and a one-point improvement for seven relations
+
+[PROOF, provisional hand proof using partite removal] This transfers [Fano roots §§1–3](fano-roots.md) to links of higher block size. The five auxiliary relations need not come from a design. The normalization is $n^3$ per link and the conclusion is for four blocks. Compare [grid Ramsey](grid-ramsey.md), whose $3$-by-$3$ test uses $n^4$ per link and gives many other block counts as well. The later [Pasch grids](pasch-grids.md) now deduces the mixed grid test from these six relations via the BES session’s three-bracket transfer.
+
+## 1. Mixed relations
+
+Fix $2\le t<r$, and let $\mathcal H$ have $r$-element blocks on $n$ points, at most $\Lambda$ containing any given $t$-set. For each $(t-2)$-set $R$ the link has block size $l=r-t+2$. Let the main ternary relation consist of ordered triples $(x,y,s)$ of distinct points of one link block. One may restrict to arbitrary marks on the original blocks and use only their triples in this main relation. For each $R$, take five additional ternary relations on the indicated positions, each with at most a fixed $L$ completions after any two coordinates are fixed. Use the pattern
+$$
+                 acs,\quad axp,\quad cxd,\quad cpy,\quad ady,
+                    \qquad xys\ \text{(main)}.                    \tag{1}
+$$
+Optionally add a sixth auxiliary relation $pds$ under the same bound. The seven variables have domains of size at most $n$, with $x,y,s$ ranging over link points. Equal values in different roles are allowed, apart from the distinctness required in the main relation. Let $Q_R$ count satisfying assignments, or any chosen subset of them.
+
+If $\sum_R Q_R\ge\delta n^{t+1}$ for fixed $\delta>0$, then there is a family of $\Omega(n^t)$ marked blocks every subset of which of size at least $\eta n^t$ for fixed $\eta>0$ has
+$$
+       \Omega_{\eta}(n^{t+1})\ \text{four-block sets spanning at most}\
+            4(r-t)+t+1\ \text{points}.                             \tag{2}
+$$
+With the $pds$ condition, the bound is **one point smaller**, $4(r-t)+t$. The constants may depend on all fixed parameters. In particular every fixed finite colouring of the marks gives the corresponding monochromatic result by taking a largest colour class of this family.
+
+## 2. Transfer
+
+The main relation has pair load at most $\Lambda(l-2)$, meaning the number of possible completions of two prescribed positions. Put $K=\max(1,L,\Lambda(l-2))$. For each $a,c,x$ one can recover $s,p,d,y$ in order in at most $K^4$ ways. Hence a positive fraction of roots have $\Omega(n^3)$ assignments. At each such root assign one witnessing marked block to each main triple, random-partition the link points in three classes and require $x,y,s$ in the three different classes in that order. This retains at least a $1/27$ fraction for some partition. Now split each relation separately into boundedly many partial Latin tables by greedy conflict colouring, declaring a conflict for agreement in two positions, and in the main relation also for having the same assigned block. The maximum conflict degree is at most $3(K-1)+l(l-1)(l-2)$ in each. Fix one piece per relation retaining $\Omega(n^3)$ assignments. Each main triple now has a distinct witnessing block.
+
+For a fixed main triple, fixing $a$ determines $c$ from $s$, and $p,d$ from $a,c,x$. Thus each main triple occurs at most $n$ times. Keep the $\Omega(n^2)$ main triples with at least $\kappa n$ occurrences for a sufficiently small fixed $\kappa>0$. Any linear fraction of these main triples still gives cubic count by restricting **only the main relation**.
+
+Take four independent variables $a,c,p,d$. Write $x_1=x(a,p)$ from $axp$, $x_2=x(c,d)$ from $cxd$, $y_1=y(c,p)$ from $cpy$, $y_2=y(a,d)$ from $ady$. Test the two diagonal cells $(x_i,y_i)$ of the restricted main relation for having symbol $s(a,c)$ from $acs$. Test both cross cells for membership in that same restricted main relation, additionally imposing symbol $s(p,d)$ from $pds$ in the seven-relation version. Each face requires precisely the steps it uses. On every retained assignment the four cells coincide. Each diagonal face recovers the missing variable from its $x$ value, and each cross face recovers the other of $a,c$ from $x$ and the remaining $p$ or $d$. For example $(a,p,d)$ gives $x$ from $axp$, then $c$ from $cxd$. Thus the roots are face-disjoint.
+
+By [Tao, Corollary 1.14](https://arxiv.org/pdf/math/0503572v2#page=6) there are $\Omega(n^4)$ accepted tuples, padding domains by isolated points. Exclude $x_1=x_2$ at cost at most $n^3$ since $a,c,p$ determine $d$ then. Distinct first coordinates force distinct second coordinates by the common diagonal label. Thus four distinct cells use at most seven points, or six if the cross labels agree. For given ordered output and $a$, recover $p$ from $x_1$, $c$ from $y_1,p$, then $d$ from $x_2,c$. This gives $\Omega(n^3)$ distinct outputs back in the selected blocks per retained link.
+
+Take the union of the assigned high-incidence blocks over the retained roots. Each block contains at most $\binom{r}{t-2}$ roots. Therefore the family has size $\Omega(n^t)$, and any subset in (2) has $\Omega(n^2)$ assigned blocks on each of $\Omega(n^{t-2})$ roots. Each lift adds at most $t-2+4(l-3)$ points to the triple span, with bounded multiplicity over roots. This proves (2) and the stronger bound.
+
+## 3. Other sufficient conditions and examples
+
+* One may use the actual link triples in every relation of (1). In particular a total of $\Omega(n^{t+1})$ injective Fano-minus-line assignments with an incident marked block suffices, by permuting the degree-three points as in Fano roots §2 and choosing the main block as the hit. Complete Fano assignments give the stronger bound. These are counts of point assignments. There is no assumption of six or seven distinct witnessing blocks in the link.
+* A different sufficient hypothesis uses any chosen linear triple system of **traces** on each link, each triple assigned to one witnessing block. Give a trace the mark and colour of its witness. To avoid collisions simply append its index within that block to the colour, with at most $\binom l3$ choices. A four-set of a single augmented colour lifts to distinct blocks. Apply [Fano roots (20)](fano-roots.md) for complete trace systems or [Pasch holes (7)](pasch-holes.md) for arbitrary ones. It suffices that the sum over links of the respective score minus the threshold has a fixed positive multiple of $n^{t+1}$ as lower bound, using the unnormalized scores and multiplying the per-link thresholds by the appropriate cubic denominator. Each excess is $O(n^3)$, giving the required positive fraction of links. For $r=t+1$ one may take the actual links of an $S(t,t+1,n)$ without any choices. There is no assertion that arbitrary designs meet these count hypotheses.
+* An abelian chart $y=x+s$ of size $\Omega(n^2)$ in the main relation, with coordinates injectively reindexed in a group of order $O(n)$, supplies (1) by $p=a+x$, $d=c+x$, $s=a+c$, $y=c+p=a+d$. Use any $a$ and set $c=s-a$. Domains of size $O(n)$ are harmless by rescaling the size parameter in the single-link proof. In exponent two we also have $p+d=s$, giving the stronger span. These structured examples overlap earlier additive methods.
+* For $S(2,5,(4^m-1)/3)$ of projective lines over $\mathbb F_4$, **every** fixed positive density of marked lines gives cubic monochromatic four-sets on at most **14** points in a fixed palette. For each marked line choose two spanning representatives $v,w$, and a point off the line with representative $z$. The seven nonzero binary sums of $v,w,z$ represent distinct projective points by linear independence over $\mathbb F_4$. Each binary line is contained in an ambient line. This supplies a full seven-relation assignment with the binary line on $v,w$ in the main role, taking $z$ in a fixed role off it. The marked line and extra point are recovered from those roles. There are $\Omega(n^3)$ assignments. This also follows by the binary chart on an affine patch. The argument works for each fixed projective line size $2^h+1$. The numerical bound 14 is for this structured five-point family, not the general $S(2,5,n)$ question.
+
+## 4. Literature scope
+
+The $t=2$ target in (2) at four blocks is the span in [Shapira–Tyomkyn, Problem 1.1](https://arxiv.org/pdf/1910.13546#page=2) attributed there to Conlon and Nenadov. The present test adds a structural hypothesis and a cubic count. The projective example is a direct local application, with no priority claim. Compare the earlier examples in [grid Ramsey §2](grid-ramsey.md).
+
+
+The derived systems of the subline design $S(3,5,4^m+1)$ in [grid Ramsey §2](grid-ramsey.md) are affine lines over $\mathbb F_4$. On each derived system take $y=(1-\theta)x+\theta s$ with $\theta\in\mathbb F_4\setminus\{0,1\}$. This is an additive chart of exponent two after separate rescaling of the coordinates. Positive density of marked blocks on the original design gives a positive fraction of roots with positive density in their derived systems by summing incidences. Thus the seven-relation version gives $\Omega(n^4)$ monochromatic four-sets on at most **11** points in those marks. This is a separate three-design conclusion.
+
+
+[DATA] [Finite checker](check_fano_links.py) passed 8,163 additive chart roots and 75,452 proper tuples across its charts. It verified all 336 chosen marked-line and outside-point roots in the projective plane over $\mathbb F_4$, giving 2,352 Pasch lifts with multiplicity on 14 points. In the derived order-16 affine chart of the subline design it verified 720 distinct chart outputs with disjoint roles and distinct parent blocks lifting to at most 11 points. The checks use the finite design constructors in [the grid checker](check_grid_ramsey.py). They do not prove the asymptotic removal step.
+

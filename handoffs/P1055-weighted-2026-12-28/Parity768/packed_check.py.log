@@ -1,0 +1,6 @@
+Band tests passed 1193512
+extra 74 63736 1248 64984
+upper 36 65268 608 65875
+Valid phase transitions below the tail bounds 5793
+Cutoffs [(12, 58), (44, 779), (132, 7289), (388, 48984), (478, 74187), (644, 152761), (760, 183407), (764, 185047), (768, 187254)]
+PASS

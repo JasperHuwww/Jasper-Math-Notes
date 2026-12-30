@@ -1,0 +1,264 @@
+\section{Approximate abelian labels}\label{sec:metric}
+
+The argument of this section uses a different hypothesis. It gives the
+same counting conclusions and, in exponent two, full binary tables.
+Write $\|z\|$ for the distance to zero in an abelian group with a
+translation-invariant metric. The group may vary with the order $n$.
+
+\begin{theorem}\label{thm:metric}
+All the conclusions of Theorem~\ref{thm:main} hold if the permutation
+hypothesis is replaced by labels $U_s,V_x,W_y$ on the three parts
+satisfying
+\[
+             \|U_s+V_x-W_{P_sx}\|\le\epsilon
+              \quad\mbox{at every occupied cell},
+\]
+with distinct vertices in at least one of the parts having labels
+at distance at least one there. The tolerance may be decreased.
+If the group has exponent two, then for any fixed $d\ge1$ there are
+also $\Omega(n^{d+2})$ monochromatic Latin subsquares isomorphic
+to the addition table on $\mathbb F_2^d$, for sufficiently small
+tolerance and large order depending also on $d$.
+\end{theorem}
+
+We adapt the one-direction argument of \cite[\S\S2,7,8]{Metric}.
+We include the covering proof, based on the sampling method of
+Croot and Sisask \cite{CS}, to specify which constants are uniform
+in the word length. It suffices to prove the statements along every
+sequence with $\epsilon=o(1)$ and $n\to\infty$ with lower constants
+depending only on the fixed parameters. Otherwise one could take
+tolerances at most $1/i$, orders at least $i$ and normalized counts
+below $1/i$. There are finitely many requested counts.
+
+\subsection{Covers with a uniform number of balls}
+
+Pass to a largest colour class of density at least $\alpha=\kappa/c$.
+Separate all three parts as follows. In each of the two remaining
+parts discard vertices of original degree below $\alpha n/4$.
+At least $\alpha n^2/2$ cells survive. In either part a ball of
+radius $1/8$ contains at most $4/\alpha$ surviving vertices.
+Indeed their original neighbourhoods in the other remaining part
+are disjoint. A common neighbour would give labels at distance
+at most $1/4+2\epsilon$ in the separated part, hence the same
+vertex, contradicting linearity. This works for any placement
+of the minus sign. Greedily colouring the pairs at distance
+below $1/8$ with boundedly many vertex colours and taking a largest
+class combination gives separation in all parts. Rescale by eight
+and rename the error $\epsilon$. The remaining density is at
+least some $\beta>0$ depending only on $\alpha$. Identify rows
+and columns with their labels from now on.
+
+\begin{lemma}\label{lem:covers}
+There are retained positions $E_0\subset R\times B$ with
+$|E_0|\gg_\beta n^2$ such that for each fixed $p\ge1$ there
+is a set $T\subset R$ of size $\gg_{\beta,p}n$ for which both
+$R+p(T-T)$ and $B+p(T-T)$ are covered by at most $C_\beta n$
+balls of radius $o(1)$. Here $pH$ denotes the set of sums of
+$p$ elements of $H$.
+\end{lemma}
+\begin{proof}
+Delete rows of degree less than $\beta n/2$. Call a pair of rows
+poor if they have fewer than $\xi n$ common columns, with $\xi$
+sufficiently small in terms of $\beta$. The number of incidences
+of ordered poor pairs with common columns is at most $\xi n^3$.
+At least $\beta n/4$ columns have degree at least $\beta n/4$.
+One such column of degree $a$ sees at most $4\xi n^2/\beta$ poor
+pairs. In its neighbourhood retain the rows with at most $a/4$
+poor partners there. At least $a/2$ rows remain, forming a set $A$.
+
+Any two rows of $A$ are joined by $\gg_\beta n^3$ walks of length
+four in the incidence graph of positions. Choose a middle row good
+with both in the original neighbourhood and then the two columns.
+The alternating sum of the four output labels differs from the
+difference of the end rows by at most $4\epsilon$. At a fixed first
+row the four outputs recover the walk by the partial Latin property.
+A maximal set of differences at mutual distance greater than
+$8\epsilon$ therefore has disjoint lists of output quadruples
+for fixed representatives. There are at most $n^4$ quadruples.
+This covers $A-A$ by $Cn$ balls of radius $8\epsilon$.
+
+Assign each pair to a covering centre. At least half the pairs
+belong to classes of size at least $c_0 n$ for small $c_0>0$.
+Choose $a_*\in A$ with $\gg_\beta n$ partners in these classes.
+Write $R$ for these partners. Each $r-a_*$ for $r\in R$ has
+at least $c_0 n$ representations by $x-y$, $x,y\in A$, to accuracy
+$16\epsilon$. For every fixed $j$ this gives
+\[
+ j(R-R)\ \mbox{covered by } C_j n\mbox{ balls of radius }96j\epsilon .
+\]
+Indeed represent the $2j$ signed differences from $a_*$ in a
+fixed representation of the target, switching $x,y$ for minus
+signs. Record the centres of $x_{i+1}-y_i$ cyclically. Their sum
+is within $48j\epsilon$ of the target. For a fixed list of targets
+for the individual terms, a record and $x_1$ recover all choices
+by separation, alternately recovering $y_i$ and $x_{i+1}$.
+So there are at least $(c_0n)^{2j}/n$ records per target, out
+of at most $(Cn)^{2j}$. Take a maximal separated set as before.
+
+Retain the columns $B$ of degree at least $\beta|R|/4$ on $R$.
+The resulting positions $E_0$ have the desired size by the
+minimum row degree. A maximal selection $P$ of these columns with
+pairwise disjoint output sets on $R$ has bounded size. Sharing
+an output with such a column gives
+\[
+                 B\subset P+R-R+\mathrm{Ball}(2\epsilon),
+\]
+where a ball in a sum is centred at zero.
+
+Fix $p$, let $\lambda=\sqrt\epsilon+1/n$ and put
+\[
+ f(z)=\max\{0,1-\mathrm{dist}(z,R-R)/\lambda\},
+ \qquad h(z)=\E_{r\in R} f(z-r).
+\]
+We have $h=1$ on $R$. For a uniform independent list
+$\mathbf r\in R^l$ let $h_{\mathbf r}$ be the empirical mean.
+Use the cover at $j=p+1$, translated by a fixed element of $R$,
+as a net for $R+p(R-R)$. At each centre the expected squared
+estimation error is at most $1/l$. For at least half the lists
+the total squared error on the net is at most $2C_{p+1}n/l$.
+For any such list and simultaneously for all $z\in p(R-R)$,
+\[
+ \E_{a\in R}|h(a+z)-h_{\mathbf r}(a+z)|
+ \le\sqrt{2C_{p+1}n/(l|R|)}+192(p+1)\epsilon/\lambda .
+\]
+Indeed the points of $R+z$ choose distinct net points by separation.
+Use Cauchy--Schwarz and the Lipschitz bound $1/\lambda$ for
+each function. Fix $l$ large enough to give a bound of $1/(10p)$
+for large $n$.
+
+For each good list and $t\in R$ record the centres of $r_i-t$
+in the original cover of $A-A$. A record and $t$ recover the list,
+so one record among $(Cn)^l$ possibilities occurs for a set
+$T\subset R$ of at least $|R|^{l+1}/(2(Cn)^l)$ choices of $t$.
+For any $t,t'\in T$ their lists satisfy
+\[
+ |h_{\mathbf r(t')}(z+t'-t)-h_{\mathbf r(t)}(z)|
+                       \le 16\epsilon/\lambda .
+\]
+Compare $h$ with these two estimates at the ends of each step,
+starting on $R$ and using any $p$ steps from $T-T$. All partial
+displacements belong to $p(R-R)$. Telescoping gives
+$\E_{a\in R}|h(a+z)-1|\le1/5+16p\epsilon/\lambda<1$
+for each $z\in p(T-T)$. Hence $h(a+z)>0$ for some $a\in R$,
+giving
+\[
+             p(T-T)\subset 2(R-R)+\mathrm{Ball}(\lambda).
+\]
+Now use the cover at $j=3$ and the inclusion for $B$. For $R$
+one translate suffices since $R\subset r_0+R-R$ for $r_0\in R$.
+This proves the lemma with a number of balls independent of $p$.
+\end{proof}
+
+\subsection{Many directions from two independent samples}
+
+\begin{proof}[Proof of Theorem~\ref{thm:metric}]
+For fixed $D,L$ use the alphabet $\B\times\B$ of Lemma~\ref{lem:array}.
+For word length $m$ apply Lemma~\ref{lem:covers} at $p=mDL$.
+Fix $t_0\in T$. Sample $(a,b)$ uniformly in $E_0$ and $g_{ij}$
+independently uniformly in $T$, for $1\le i\le m$, $1\le j\le D$.
+Use an independent primed copy of all variables. For a word
+$\mathbf u\in\B^m$ set
+\[
+ F_g(\mathbf u)=\sum_{i,j}(u_i)_j(g_{ij}-t_0),
+ \qquad H(\mathbf u)=F_g(\mathbf u)-F_{g'}(\mathbf u).
+\]
+For a fixed pair of words, the point
+$(a+F_g(\mathbf u),b+F_g(\mathbf v))$ lies in the product of
+the two covers. Assign each coordinate to one covering ball.
+The primed point uses the same pair of bins with probability at
+least $(C_\beta n)^{-2}$ by Cauchy--Schwarz. This forces
+\[
+                 (a+H(\mathbf u), b+H(\mathbf v))
+\]
+to be within $\rho=o(1)$ in each coordinate of $(a',b')$, taking
+$\rho$ twice the maximum covering radius. Mark the word when
+there is a position of $E_0$ this close. It is unique by separation.
+Conditional on the unprimed sample and all primed generators,
+the probability of a collision is at most the mark indicator
+divided by $|E_0|$. Thus each word is marked with probability at
+least $|E_0|/(C_\beta n)^2$, bounded below independently of $m$.
+
+Fix $m$ by density Hales--Jewett at half that uniform lower
+bound. With probability bounded below the marks contain a line.
+Write $J$ for the nonempty set of wildcard positions. Substitution
+of $(u,v)$ there gives a row $s_u$ and column $b_v$, independent
+of the other letter by separation. The sum of their labels differs
+by at most $2\rho$ from a fixed offset plus
+\[
+           \sum_{j=1}^D (u_j+v_j)\sum_{i\in J}(g_{ij}-g'_{ij}).
+\]
+Thus equal index sums give output labels within $4\rho+2\epsilon$
+of one another, forcing equality. In exponent two this holds
+also for sums equal modulo two.
+
+For any fixed prospective line choose $i\in J$. Expose everything
+except $(a,b)$ and the $D$ generators $g_{ij}$ at this position.
+Prescribing $(s_0,b_0)$ determines at most one seed, and prescribing
+$b_{e_j}$ then determines at most one $g_{ij}$. Thus a prescribed
+tuple in Lemma~\ref{lem:array} costs at most
+$1/(|E_0||T|^D)=O(n^{-D-2})$. Repeated ordinary columns cost
+$O(1/n)$ in total, and distinct columns imply distinct rows.
+Summing over the bounded number of possible lines proves the
+array lemma under the new hypothesis. Section~3 gives the counts,
+including padding within the retained colour class.
+
+In exponent two take $D=d,L=1$. For any two different binary
+vectors, a repeated column forces their shift difference to have
+norm at most $2\rho$. Conditioning on all but one unprimed
+generator in a differing coordinate bounds this probability
+by $1/|T|$. A union bound gives distinct columns throughout
+the cube and hence distinct rows. The labels of the outputs
+are indexed by the binary sum, with distinct outputs for distinct
+sums by injectivity at row zero. Each subsquare accounts for
+boundedly many prescribed tuples.
+\end{proof}
+
+\subsection{Two consequences}
+
+In exponent two let $q=2^d$ with $d\ge1$ and $0\le b\le q$.
+There are $\Omega(n^{d+2})$ monochromatic sets of
+$h=q^2+3b^2$ cells on $3(q+b)$ vertices.
+Indeed use a binary table of order $2q$. For each of the three
+parts use the same subgroup of index two and the same $b$ further
+elements. The cells entirely in the subgroup number $q^2$.
+Choosing any two parts outside it gives $b^2$ more cells for each
+choice of the two parts. Take the first $d$ unit vectors inside
+the subgroup. Forgetting the last unit column loses at most a
+factor $n$ from the tuple count. Conversely the selected set
+recovers the remaining tuple up to bounded multiplicity. For
+$q^2\le h'\le4q^2$ choose $b=\lceil\sqrt{(h'-q^2)/3}\rceil$
+and retain $h'$ cells including the subgroup square. Their span
+is at most $\sqrt{12h'}+3$ by Cauchy--Schwarz.
+
+Here is a version requiring no given labels, extending the
+four-cell obstruction in \cite[\S9]{Metric}. On the disjoint
+union of parts write $e_v$ for a free abelian basis vector and
+$r_E=\sum_{v\in E} e_v$ for a cell $E$ viewed as a triple.
+
+\begin{corollary}\label{cor:relations}
+Fix $\kappa,c,k$ as in Theorem~\ref{thm:main}. There are constants
+$L,\gamma,\xi>0$ such that in every sufficiently large partial
+Latin square of density at least $\kappa$, either the conclusions
+of Theorem~\ref{thm:main} hold with constant $\gamma$ in every
+$c$-colouring, or for each prescribed part there are at least
+$\xi n^2$ relations
+\[
+               e_v-e_w=\sum_E a_E r_E,\qquad
+               a_E\in\mathbb Z,\quad \sum_E|a_E|\le L
+\]
+with disjoint cell supports, for distinct $v,w$ in that part.
+The packings for different parts are separate.
+\end{corollary}
+\begin{proof}
+Use Theorem~\ref{thm:metric} at density $\kappa/2$ and take
+$1/L$ at most its tolerance. At each stage give signed basis vectors
+cost one and signed vectors of the remaining cells cost $1/L$.
+Minimum total cost gives a translation-invariant metric.
+If there is no such relation, distinct basis vectors in the
+chosen part are separated by at least one. Use the basis vectors
+as labels, negating them in the output part. The error is at most
+$1/L$. All counts then hold in every colouring of the original
+system by restriction. Otherwise delete the support of a relation
+and repeat while at least $\kappa n^2/2$ cells remain. If the
+counts fail this yields at least $\kappa n^2/(2L)$ relations.
+\end{proof}

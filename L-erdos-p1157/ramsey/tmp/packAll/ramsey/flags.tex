@@ -1,0 +1,135 @@
+\subsection{An exact identity for the excess}
+
+Each angle of $K$ has a two-by-two array of potential joins, given
+by the two remaining points on either side. An entry is occupied
+when its pair is covered. Its completing block then belongs to
+$\mathcal H_K$. Let $Q$ count the angles with four occupied entries
+and $D$ those with exactly two occupied entries in different rows
+and columns. Here $D$ is a local count, unrelated to the shadow
+moment.
+
+\begin{lemma}\label{lem:birth}
+In a tight component $K$ with $m\ge3$, order the blocks by exploration. For
+each angle of $K$ count the joining blocks that precede the later
+of its two blocks, and let $Z$ be the number of zero counts. Then
+\[
+                       E(K)=Q-D-3Z,\qquad Z\ge1 .
+\]
+\end{lemma}
+\begin{proof}
+The initial angle contributes to $Z$. Each count is at most two,
+since the later block has at most one old point apart from the
+intersection. The sum of the counts is $2L$, since each loose
+triangle contributes at its two angles involving the last block.
+
+A fan consists of three concurrent blocks and a transversal meeting
+all three away from the centre. Count only fans in which the three
+loose triangles are in $K$. Write $F$ for their number. The last
+block in any fan must be a spoke, since a transversal listed last
+would have three old points. Its angle with the transversal has
+count two. Conversely two earlier joins at an angle meet the later
+block at the same old point, forming just such a fan. Therefore
+$2L=A-Z+F$.
+
+Each pair of occupied entries in the same row or column determines
+a fan, counted at three angles, those of its transversal with the
+three spokes. If $B$ counts the angles with exactly two such entries
+and no others, and $C$ the angles with three entries, then
+$3F=B+2C+4Q$. Substitution gives
+$E+3Z=A+3F-3L=Q-D$ by grouping angles by their number and type
+of joins. There are no angles with zero joins here.
+\end{proof}
+
+\subsection{Counting completions of the three leaves}
+
+For a loose triangle $T$ of $K$ write its blocks as
+$\{a_i,x_j,x_l\}$ for $\{i,j,l\}=\{1,2,3\}$. The $a_i$ are its
+leaves. Use the following indicators of pair coverage by
+$\mathcal H_K$,
+\[
+ f_i=\mathbf 1_{\{a_i,x_i\}\ {\rm covered}},\qquad
+ o_i=\mathbf 1_{\{a_j,a_l\}\ {\rm covered}}.
+\]
+Write $h=\sum_i f_i$, $g=g(T)=\sum_i o_i$ and $t=\sum_i f_io_i$.
+The angle between blocks $j,l$ has
+\[
+                         j_i=1+h-f_i+o_i
+\]
+joins. Indeed, relative to the join given by block $i$, the two
+neighbouring entries are $f_j,f_l$ and the opposite one is $o_i$.
+Every entry counted here completes an angle of $K$, so the formula
+also counts all its ambient joins.
+
+\begin{lemma}\label{lem:leafcost}
+Every tight component (using $Z=1$ for an isolated angle) satisfies
+\[
+                 E(K)\le -2Z+\sum_{T}(g(T)-1)_+ .
+\]
+\end{lemma}
+\begin{proof}
+Assign a score to each of the three angles at a triangle. Score
+$-1$ if $j_i=1$, zero if $j_i=2$, and $1/2$ if $j_i=4$.
+When $j_i=3$, score $1$ for $o_i=1$ and $-1$ for $o_i=0$.
+An angle with three entries has two occupied entries with occupied
+opposite, and one with empty opposite. Thus the sum of the scores
+over triangles is $E$ for any nonisolated component. The isolated
+case follows separately from $E=-2$ and $Z=1$.
+
+Call an incidence with $j_i=4$ good when $h=2,g=1$. Give a good
+incidence weight $1/2$ and every other incidence with $j_i=4$
+weight $-3/2$. Let $X$ count the good incidences and let $Y$ count
+triangles with $h=1,g=0$. The score of a triangle minus its total
+weight is at most $3(g-1)_+$, with a further saving of one for
+each triangle counted by $Y$. Here is the full arithmetic, with
+columns indexed by $g$ and entries maximized over $t$.
+\[
+\begin{array}{c|rrrr}
+ h\backslash g&0&1&2&3\\ \hline
+ 0&-3&-2&-1&0\\
+ 1&-1&0&1&2\\
+ 2&-1&0&3&4\\
+ 3&-3&0&3&6
+\end{array}
+\]
+Indeed the multiplicities of $(f_i,o_i)=(1,1),(1,0),(0,1),(0,0)$
+are respectively $t,h-t,g-t,3-h-g+t$. Substituting these into
+$j_i=1+h-f_i+o_i$ gives the table for
+$\max(0,h+g-3)\le t\le\min(h,g)$. Summing gives
+\begin{equation}\label{eq:incidence}
+ E\le 2X-6Q-Y+3\sum_T(g(T)-1)_+ .
+\end{equation}
+
+We claim
+\begin{equation}\label{eq:sidepairs}
+                       2X-4Q\le Y+2D .
+\end{equation}
+For an angle counted by $Q$, write its blocks as
+$e=\{p,u_1,u_2\}$ and $b=\{p,v_1,v_2\}$ and its joining blocks
+as $C_{ij}=\{u_i,v_j,z_{ij}\}$. The four $z_{ij}$ are fresh and
+distinct by sparsity on these six blocks. The four incidences are
+indexed by the entries of this square, with triangles $e,b,C_{ij}$.
+Count adjacent pairs of good entries in its four-cycle of rows
+and columns. Each bad entry spoils at most two pairs, so their
+total over all squares is at least $2X-4Q$.
+
+Consider a good pair in row $i$. Use the loose triangle
+$b,C_{i1},C_{i2}$ in $K$, with leaves $p,z_{i1},z_{i2}$. Its
+only fan completion is $pu_i$ in $e$. Indeed each original
+triangle $e,b,C_{ij}$ already has two fan completions via the
+neighbouring entries and an opposite completion via the diagonally
+opposite entry. Goodness excludes $pz_{ij}$ and both pairs
+from $z_{ij}$ to $u_{3-i},v_{3-j}$. Thus in the new triangle
+the only possible covered leaf pair is $z_{i1}z_{i2}$.
+If absent the new triangle contributes to $Y$. If present the
+angle $C_{i1},C_{i2}$ contributes to $D$, its joins being
+$v_1v_2$ and $z_{i1}z_{i2}$.
+
+The same applies to a column. The new triangle determines
+the original pair uniquely. Its sole fan completion identifies
+the transversal $b$ and the additional spoke $e$, hence the
+original full angle and the two entries. A $D$ angle occurs
+in only two loose triangles. This proves \eqref{eq:sidepairs}.
+By \eqref{eq:incidence} we have
+$E\le 2D-2Q+3\sum_T(g(T)-1)_+$. Add twice the identity in
+Lemma~\ref{lem:birth} and divide by three.
+\end{proof}

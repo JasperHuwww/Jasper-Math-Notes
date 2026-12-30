@@ -1,0 +1,1 @@
+k=5 Z9 (order 9): max tri = 9  (10732s)

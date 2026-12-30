@@ -1,0 +1,96 @@
+\subsection{Unbalanced colourings with any fixed number of blocks}
+
+We can improve the dependence on $k$ under a degree imbalance.
+The following bound uses only the projection estimates and
+a second application of the component argument after deleting
+blocks with a private point.
+
+\begin{lemma}\label{lem:peel}
+Let $\alpha=(5-\sqrt{21})/2$. Every bow-tie component of a linear
+triple system with $v(\mathcal H_K)=m+3$ satisfies $E(K)\le\alpha A$.
+\end{lemma}
+\begin{proof}
+Induct on $m$. The result holds if $E=E(K)\le0$, in particular
+for $m\le 9$ by Lemma~\ref{lem:fan} and the singleton case.
+Assume $E>0$. Call a block outer if it has a private point.
+Write $A_0,A_1,A_2$ for the numbers of angles in $K$ with exactly
+zero, one or two outer blocks. Let $L_0$ count loose triangles of
+$K$ consisting entirely of internal blocks and set $E_0=3L_0-2A_0$.
+
+Restrict the triple system to the internal blocks of $\mathcal H_K$.
+Its angles that were in $K$ form a union of whole components in the
+restricted system, since every triangle step was present before
+the restriction. Each such component spans its number of blocks
+plus three points, by exploration and Lemma~\ref{lem:glue}. There
+are $m-p\ge E+6$ outer blocks by Lemma~\ref{lem:fan}. Hence induction
+on the restricted components, including singleton angles, gives
+$E_0\le\alpha A_0$.
+
+For each outer block $f$ its projection from
+Lemma~\ref{lem:projectionfan} is a forest of maximum degree two.
+Indeed no other block of $\mathcal H_K$ can meet its private point.
+Thus it is a union of paths, with $d_f-c_f$ intersecting pairs
+of edges. Set $C_*=\sum_{f\ {\rm outer}}c_f\ge m-p\ge E+6$.
+There are $A_1+2A_2$ projected edges summed over these forests.
+An angle of two outer blocks has just one joining pair, since it
+has at most one and is not isolated. A triangle with three outer
+blocks would therefore form a whole component by itself.
+Consequently exactly $A_2$ loose triangles have two outer blocks.
+Subtracting the double counts gives
+\[
+ L-L_0=A_1+2A_2-C_*-A_2,\qquad
+ E-E_0=A-A_0-3C_* .
+\]
+
+The total of $2-j$ over angles incident to an outer block, counted
+once for each outer endpoint, equals $2C_*$ by the same path count.
+All these terms are nonnegative since $j\le2$. Thus $A_2\le C_*$
+and the sum with each angle counted just once is
+$2C_*-A_2\ge C_*$. On the internal angles $j\le4$. We obtain
+$E\le 2A_0-C_*$, in particular $A_0\ge E$.
+Now
+\[
+ A=A_0+E-E_0+3C_*\ge (1-\alpha)A_0+E+3C_*
+ \ge (5-\alpha)E .
+\]
+The proof follows from $\alpha(5-\alpha)=1$.
+\end{proof}
+
+\begin{corollary}\label{cor:bias}
+Let $N$ count the monochromatic $k$-sets on at most $k+3$
+vertices in a two-coloured partial Steiner triple system, $k\ge4$.
+Put $\eta=1-\E_v(d_{\rm red}(v)+d_{\rm blue}(v))$, the
+fraction of uncovered ordered pairs including the diagonal, and
+$V=\E_v(d_{\rm red}(v)-1/2)^2$. Write $v_*=(2\sqrt{21}-9)/12$.
+Then
+\[
+ 2(2-\alpha)\binom k2\,\frac{N}{n^3}
+ \ \ge\ \frac{4-\alpha}{2}(V-v_*)-3\eta
+          -\frac{(2-\alpha)(k-2)}{6n}.
+\]
+In particular for each $\varepsilon>0$ there is $c>0$ such that
+if $V\ge v_*+\varepsilon$ and $\eta\le c$, then
+$N\ge c n^3/k^2$ for every $4\le k\le cn$.
+\end{corollary}
+\begin{proof}
+Complete the shadows by assigning all missing entries to blue.
+The sum of the two squared degree moments after completion is
+$D'=1/2+2V$. Goodman's identity for three independent samples
+now holds exactly, including repetitions. Completion changes
+at most a $3\eta$ fraction of samples, so
+$T_1+T_2\ge 3D'/2-1/2-3\eta$.
+
+Let $M$ be the total number of blocks and let $B$ count angles
+in either colour whose components fail the size or span condition
+in Lemma~\ref{lem:tight}. Then $B\le\binom k2 N+(k-2)M/2$.
+There are at most $n^3D'/8-3M/2$ monochromatic angles, by summing
+$\binom{\deg(v)}2$ in each colour before completion. Use
+Lemma~\ref{lem:peel} on retained components and $j\le4$ elsewhere.
+The ordered triangle identity gives
+\[
+ n^3(T_1+T_2)\le6M+2(2+\alpha)(n^3D'/8-3M/2)+2(2-\alpha)B.
+\]
+Use $M\le n^2/6$, drop the term $-3\alpha M$, and substitute
+$v_*=\alpha/(4(4-\alpha))$ to obtain the result. For the last
+assertion one can take $c=\varepsilon/4$, since $0<\alpha<1$.
+\end{proof}

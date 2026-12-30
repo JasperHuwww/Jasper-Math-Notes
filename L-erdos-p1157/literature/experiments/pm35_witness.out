@@ -1,0 +1,5 @@
+min slack A+ = 0  min slack A- = 0  (A+ tight at theta=1/5)
+mean = 0  MAD = 3/5
+V_T = 3/5 - T/5 verified for T = 0, 0.1, ..., 1
+min over xi grid of E|nu-xi| = 3/5
+t=3/5+1/1000 slack A+ = -0.001000625

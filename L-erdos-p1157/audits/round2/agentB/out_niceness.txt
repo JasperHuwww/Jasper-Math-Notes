@@ -1,0 +1,4 @@
+degree distribution [(1, 35), (2, 13), (3, 7), (4, 2), (5, 4), (6, 3), (10, 4), (12, 2)] | vertices of degree>1: 35 | JMMS (iii) bound e/4-k = 10
+edges with >=2 degree-1 vertices: 0
+NICE A = [10, 12, 18, 22, 23, 29, 42]
+tried 1 first-failure statistics {'NICE': 1}

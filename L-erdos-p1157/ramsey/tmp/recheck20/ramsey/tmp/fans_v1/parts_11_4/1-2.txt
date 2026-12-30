@@ -1,0 +1,6 @@
+11 4 1 31 5 12 abg bce cdf deg ach adi bdj aek bfl efm cgn
+11 4 0 30 6 11 abg bce cdf deg ach adi bdj aek bfl cgm fgn
+11 4 1 31 5 12 abg bce cdf deg ach adi bdj aek efl cgm fgn
+11 4 0 30 6 11 abg bce cdf deg ach adi bdj bfk efl cgm fgn
+11 4 1 31 5 12 abg bce cdf deg ach bdi aej bfk efl cgm fgn
+11 4 1 31 5 12 abg bce cdf deg adh bdi aej bfk efl cgm fgn

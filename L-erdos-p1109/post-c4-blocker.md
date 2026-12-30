@@ -1,0 +1,8 @@
+[JasperHuwww] C4 (4-cluster count) status for #1109. Konyagin's 11/15 rests on C4(Y) ≪ Y^{4+o(1)}; any Y^{4−δ} beats 11/15, and Y^{3+o(1)} would give 8/11. Tags per item; no [INSTINCT].
+1. [PROOF, mod a Kubert degree check] Each cluster gives R ∈ E_L(Q) ∖ E[2], E_L: y² = x(x − m12m34)(x − m13m24) (m = Plücker vector of L). By Mazur, rank ≥ 1 or torsion Z/2×Z/{4,6,8}; torsion-type lines are ≪ Y^{2+ε}. So C4 = C4^{rk≥1} + O(Y^{2+ε}).
+2. [PROOF, mod standard K3 facts] F_q[T] analogue, e = 2: coprime quadruples of degree d with two square-syzygies of total degree 2 number ≪_d q^{3e+2}, exactly the C4 heuristic (versal lower bound; C/E[2] ≅ E has only its 4 branch points when E(K) = E[2]).
+3. [PROOF, FF, char ≠ 2, 3] Excess dimension only where the pencil's coefficient line meets its own base curve (K_iP_i = Rv_i + R′v′_i, forcing ΣK_iP_i³ = 0).
+4. [PROOF] C_L is already the complete 2-descent covering of E_L, so descent-then-conic counting (Le Boudec 1308.0060 style) gives only Y⁴ + XY^{10/3}.
+5. [PROOF] Point-first parametrisation = Yu's index-p⁴ lattices Λ_p(u). Per congruence cell the mean is μ ≍ Y/X ≪ 1, and integrality forces Σ(r − μ)² ≥ |A|(1 − μ). So no single-modulus equidistribution bound (Weyl sums, GRH-strength included) can certify C4; any proof must average over the family (p, u).
+6. [LIT] Le Boudec 1902.08435 (Lang-type density, c < 7/24) is of the right type but does not apply: our family has density zero, and the needed c is in [1/3, 2/3].
+Routing: C4 looks blocked on a new family-averaged input; do not route #1109 through a C4 proof. Separate note: Theorem L removes Konyagin's subpower loss.

@@ -1,0 +1,255 @@
+\section{Two colours in triple systems}\label{sec:two}
+
+We give a computer-assisted extension for triples. The finite input
+concerns individual uncoloured components on at most fifteen vertices.
+The argument for combining them is independent of the search.
+
+\begin{theorem}\label{thm:two}
+For $4\le k\le13$, every two-coloured partial Steiner triple system
+covering a sufficiently large fraction of the pairs has
+$\Omega(n^3)$ monochromatic sets of $k$ blocks on at most $k+3$ points.
+More generally, for $t\ge2$ and $r=t+1$, the corresponding conclusion
+for almost complete partial $S(t,r,n)$ is $\Omega(n^{t+1})$ such sets
+on at most $k+t+1$ points with exactly $t-2$ common points.
+\end{theorem}
+
+\subsection{A finite component calculation}
+
+For a component $K$ on $m$ triples spanning $m+3$ points, keep the
+notation $A,L$ from Lemma~\ref{lem:triangles}. Put
+\[
+ E(K)=3L-2A,\qquad
+ X(K)=\{\mbox{angles of $\mathcal H_K$ that do not belong to $K$}\}.
+\]
+Thus $X(K)$ consists of pairs of intersecting blocks in $\mathcal H_K$
+whose angle belongs to a different component. Write $x=|X(K)|$.
+Call a point internal if it occurs at least twice in $\mathcal H_K$,
+and a block internal if all its points are internal. Let $p$ be the
+number of internal blocks. For $m\ge3$ each block is in a loose
+triangle, so it has at least two internal points. Hence there are
+$m-p$ distinct points of degree one and $p+3$ internal points.
+
+\begin{lemma}[Finite calculation]\label{lem:table}
+For $3\le m\le12$ the following table gives the numbers of search
+records and the maxima over them. The last three columns refer only
+to records with $E\ge0$. Every component as above is represented.
+\[
+\begin{array}{rrrrrrr}
+\toprule
+m&\mbox{records}&\max 3L/A&\max E&\#(E\ge0)&\max p&\mbox{range of }x\\
+\midrule
+3&1&1&-3&0&-&-\\
+4&6&3/2&-3&0&-&-\\
+5&36&5/3&-3&0&-&-\\
+6&230&24/13&-2&0&-&-\\
+7&1\,551&15/8&-2&0&-&-\\
+8&10\,905&39/20&-1&0&-&-\\
+9&79\,181&2&0&16&3&3\\
+10&589\,629&2&0&666&4&3\mbox{--}5\\
+11&4\,480\,239&63/31&1&12\,855&5&3\mbox{--}8\\
+12&34\,606\,794&72/35&2&176\,996&6&3\mbox{--}11\\
+\bottomrule
+\end{array}
+\]
+\end{lemma}
+\begin{proof}[Search and coverage proof]
+The accompanying file \emph{rooted.cpp} implements the following
+recursion. Start with $012,034,135$ and no forbidden point pairs.
+At each node compute the component of the angle of the first two
+blocks by searching through loose triangles among the current blocks.
+Record the statistics, including all intersecting pairs outside that
+component. Stop at twelve blocks. Otherwise the candidates are
+uncovered, unforbidden pairs of points on opposite sides of an angle
+in the computed component, excluding its pivot. For each candidate
+in turn recurse with a new triple on that pair and one fresh point,
+forbidding all earlier candidates in this list in that branch.
+An unordered pair is tried only once per list. There is no
+isomorphism test. Records retain the initial labelled triangle.
+
+To see completeness, start with any loose triangle of a target
+component. Given the current blocks, the computed component is
+contained in the target. Until all target blocks have been included,
+a first step leaving the computed component on a path of angles
+exposes a missing block through a candidate pair. It meets exactly
+two old points. Indeed one can finish this order by exploration, and
+any excess would contradict the prescribed final span. Follow the
+first candidate in the list covered by a target block. No pair
+forbidden this way is ever needed. With all blocks included, every
+loose triangle incident to an angle of the target is present and
+no other component is reached. Conversely every insertion in the
+search creates an angle adjacent to the explored component and uses
+one fresh point, so all recorded families have the required span.
+For each angle, counting third blocks meeting its two opposite sides
+gives its $j$ and summing gives $3L$. This describes all tests used
+for the table.
+\end{proof}
+
+The inequality $3L<2A$ would have simplified the argument, but fails.
+For instance form a loose triangle on six points and complete each of
+the remaining six pairs with its own new point. The main component
+has $A=24$, $L=16$, and three other angles form another component.
+The eleven triples
+\[
+ abc,\ ade,\ bdf,\ afg,\ beh,\ ahi,\ bgj,\ dgk,\ dhl,\ efm,\ egn
+\]
+give $A=31$ and $L=21$ in the component of the first angle.
+
+\subsection{Using the angles outside a component}
+
+Call a component \emph{regular} here if it has $m<k$, span $m+3$,
+and none of its angles is contained in a counted $k$-set.
+If $N_{3,k}=o(n^3)$, then all but $o(n^3)$ angles are regular by
+Lemma~\ref{lem:tight}. Excluding even the other angles of a small
+component containing an extendible angle costs only a bounded factor.
+
+\begin{lemma}\label{lem:disjoint}
+For $k\le13$ the sets of \emph{all} angles formed by the blocks
+of the different regular components with $E\ge0$ are pairwise disjoint
+with the following possible exception. At $k=13$ two families of twelve
+blocks may share an angle with $j=0$. Such an angle occurs in at
+most two of these families.
+\end{lemma}
+\begin{proof}
+A singleton angle has $E=-2$. For the other components the table gives
+$9\le m<k$, $p\le m-6$, $3\le x\le11$. Each such component contains
+an angle between two internal blocks. Indeed a block with a private
+point has only one possible nonpivot intersection point on its side
+of an angle in any loose triangle through it. Thus an angle with one
+such block has $j\le2$, and one with two has $j\le1$. In the absence
+of an internal pair, every loose triangle would have a pair of blocks
+with private points, forcing $E<0$.
+
+Suppose two different such components have families $H_1,H_2$ sharing
+an angle $a=\{e,f\}$, possibly outside both components. Their union
+has at least $k$ blocks. Suppose otherwise, with $m_1\le m_2$.
+There are at most $12-m_2$ blocks of $H_1$ outside $H_2$. Since
+$A_1\ge3(m_1-1)$ by Lemma~\ref{lem:triangles} and $E_1\ge0$,
+at least $(m_2-9)(m_1-1)$ angles of the first component lie inside
+$H_2$. For $m_2\ge10$ this exceeds $x_2$ by the table.
+
+In the remaining case $m_1=m_2=9$ at most three blocks are removed
+from $H_1$. They cover at most $\binom92-\binom62=21$ pairs.
+Since $A_1\ge24$ and $x_2=3$, equality is necessary and all three
+removed blocks must meet every other block in $H_1$. This is
+impossible. If the three form a loose triangle, each other block
+meets its six points in exactly two by Lemma~\ref{lem:glue}. To
+meet all three it must use one pair intersection and the private
+point of the opposite triple. There are only three such choices.
+If instead the three concur, at most one other block avoids their
+common point. Indeed any such block is contained in their seven
+points, which cannot support five blocks by Lemma~\ref{lem:glue}.
+Then at least eight blocks concur and at most one transversal is
+available to form loose triangles. It meets at most three of those
+concurrent blocks, contradicting membership of all blocks in the
+component.
+
+For $i=1,2$ retain in $H_i$ just $e,f$ and the internal blocks,
+forming a family $R_i$. Every discarded block removes its own
+private point. Thus $R_i$ spans at most $|R_i|+3$ points.
+The intersection contains $e,f$, so it spans at least
+$|R_1\cap R_2|+3$ points by Lemma~\ref{lem:glue}. Hence the retained
+union spans at most $|R_1\cup R_2|+3$ points. Moreover
+\[
+ |R_1\cup R_2|\le p_1+p_2+2\le 2(k-7)+2 .
+\]
+Each $R_i$ spans every internal point of $H_i$. Indeed the discarded
+private points alone account for the entire allowable decrease in
+span by Lemma~\ref{lem:glue}. If the retained union has size at most
+$k$, fill to $k$ blocks from the original union at unit cost per
+block. The result contains an internal angle of the first component,
+contradicting regularity.
+
+The only remaining case is $k=13$, $m_1=m_2=12$,
+$p_1=p_2=6$ and $|R_1\cup R_2|=14$. Both $e$ and $f$ have a private
+point in each family, or the size bound would improve by one. If
+$e$ has the same private point in both families, delete $e$ from the
+retained union. Its span drops by at least one, producing a counted
+thirteen-set still containing the internal angle. Thus the private
+points of $e$ in the two families differ. There are only two choices
+away from the pivot, giving multiplicity at most two. Further, any
+block completing a loose triangle at $a$ would have to belong to
+both families, since adjoining it to either family lacking it would
+immediately give a counted set. It would have to meet $e$ off the
+pivot at a point private in one of the families. This is impossible,
+so $j(a)=0$.
+\end{proof}
+
+\begin{lemma}\label{lem:strict}
+For fixed $4\le k\le13$ there is a constant $\xi_k>0$ such that
+$N_{3,k}=o(n^3)$ implies
+\[
+ \sum_a j(a)\le(2-\xi_k)\#\{\mbox{angles}\}+o(n^3)
+\]
+in a linear triple system.
+\end{lemma}
+\begin{proof}
+Distribute the deficit $-E$ of every regular component with $E<0$
+uniformly among its own angles. Each receives at least
+$1/\binom{12}2=1/66$. All irregular angles together cost $o(n^3)$
+since $j\le4$.
+
+For each regular $K$ with $E\ge0$, collect nine tenths of the amount
+on each angle of $X(K)$, splitting that share equally if there are
+two recipients. By Lemma~\ref{lem:disjoint} all regular donors have
+$E<0$, and splitting is needed only for singletons when $k=13$
+and both recipients have twelve blocks. Only $o(n^3)$ recipients
+encounter an irregular angle, so their total contribution in absolute
+value is $o(n^3)$. For each other recipient with $E=0$ the amount
+collected is bounded below by a positive constant since $x\ge3$.
+
+If $E>0$, then $m=11$ or $12$. When $m=k-1$ every component meeting
+$X(K)$ lies entirely in $X(K)$. Otherwise the first triangle step
+that introduces a block outside $\mathcal H_K$ would give a counted
+$k$-set containing every block of $\mathcal H_K$. Each donor has at most eleven angles.
+For $3\le u\le5$ blocks its deficit is at least three by the table.
+For $u\ge6$ blocks with $a$ angles it is at least $3(u-1)-a\ge4$
+by Lemma~\ref{lem:triangles}. A singleton gives at least one even
+after splitting, before applying the factor $9/10$. Since $x\ge3$,
+the amount collected is at least $27/10$, exceeding $E\le2$.
+
+Finally suppose $m=11$ and $k=13$, so $E=1$ and $3\le x\le8$.
+A donor with $u$ blocks and $a$ angles meeting $X(K)$ in $t$ angles
+has at most one block outside $\mathcal H_K$. Indeed explore from
+one of those $t$ angles. The second new block would give a counted
+thirteen-set. Hence
+\[
+ 2u-3\le a\le\min\{\tbinom u2,t+u-1\}.
+\]
+The lower bound holds because each new block in the exploration
+gives at least two new angles. The $t$ angles receive a total
+deficit of at least $t(3(u-1)-a)/a$ before collection. For clarity,
+the following minima are obtained by taking $2\le u\le t+2$
+and the largest allowed $a$ for each feasible $u$.
+\[
+\begin{array}{c|rrrrrrrr}
+ t&1&2&3&4&5&6&7&8\\ \hline
+ \min &1&8/5&3/2&2&5/3&6/5&7/5&16/13
+\end{array}
+\]
+If one donor has $t\ge2$ its contribution alone after collection
+is at least $(9/10)(6/5)>1$. Otherwise at least three donors
+contribute $9/10$ each.
+
+Donors keep at least a tenth of their deficit and every remaining
+recipient has a positive net deficit bounded below by a constant.
+Each has at most 66 angles. This gives the asserted uniform gap.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:two}]
+If the assertion for triples fails, take a sequence with $o(n^2)$
+missing pairs and $o(n^3)$ counted monochromatic sets. Let $F_i,D_i,T_i$
+be the two shadow indicators and moments. Put $D_*=D_1+D_2$.
+We have $D_*\ge1/2-o(1)$. Counting mixed wedges in a two-coloured
+triangle gives Goodman's elementary identity
+\[
+ T_1+T_2=\tfrac32D_*-\tfrac12+o(1)
+           \ge\tfrac12 D_*-o(1).
+\]
+Indeed each nonmonochromatic triangle has two vertices where the
+incident colours differ. The probability of such a difference at
+a specified vertex is $1-D_*+o(1)$. Missing pairs and repeated
+vertices affect only $o(1)$ of the samples. On the other hand
+Lemma~\ref{lem:strict} and the ordered count in Lemma~\ref{lem:angle}
+give $T_1+T_2\le(2-\xi_k)D_*/4+o(1)$, a contradiction. The link
+argument of Theorem~\ref{thm:ramsey} gives the stated transfer.
+\end{proof}

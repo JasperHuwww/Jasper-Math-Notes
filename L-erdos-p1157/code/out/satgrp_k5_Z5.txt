@@ -1,0 +1,1 @@
+k=5 Z5 (order 5): max tri = 8  (2s)

@@ -1,0 +1,8 @@
+q, scale, label(1), transitions, M caps 15 27 2744 25 [0, 0, 0, 0, 3, 4, 5, 6]
+q, scale, label(1), transitions, M caps 165 16 4608 259 [0, 0, 0, 0, 0, 3, 5, 7, 9, 11, 13]
+q, scale, label(1), transitions, M caps 2145 32768 21233664 2431 [0, 0, 0, 0, 0, 0, 0, 0, 0, 10, 12, 14, 16, 18, 20, 22, 24, 26]
+final expansion 47 64190 119241 793
+Traceback (most recent call last):
+  File "make_grid.py", line 18, in <module>
+    assert tt[start]+prod(extra).bit_length()-1>=64984
+AssertionError

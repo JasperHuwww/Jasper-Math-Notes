@@ -1,0 +1,70 @@
+\section{Bounds uniform in the number of blocks}\label{sec:growing}
+
+We make explicit a consequence of the finite estimates. The constants
+in this section are independent of $k$.
+
+\begin{theorem}\label{thm:growing}
+In either of the following settings there are constants
+$\lambda>1$, $\delta>0$ and $n_0$ such that for $n\ge n_0$ and
+$4\le k\le\delta n^2$ the number of monochromatic $k$-block sets
+spanning at most $(r-2)k+3$ points is at least $\delta n^3\lambda^k$.
+\begin{enumerate}
+\item A linear $r$-uniform hypergraph in one colour has
+$\rho(H)\ge d_0>d_\infty=(r-1)/(r(r-2))$.
+Here one may prescribe any $1<\lambda<d_0/d_\infty$.
+\item A two-coloured partial Steiner triple system satisfies
+$V\ge v_*+\varepsilon$ and $\eta\le\varepsilon/32$ in the notation
+of Corollary~\ref{cor:bias}, for a fixed $\varepsilon>0$.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+First suppose $k\le n/(r-2)$ in the first case.
+Keep each block independently with probability $p=1/\lambda$.
+With probability tending to one the retained density is at least
+$(pd_0+d_\infty)/2$, by the variance bound for a binomial variable.
+Apply Proposition~\ref{prop:projection} to the retained system.
+Both terms in its maximum are at most $n/(r-2)$, whereas the first
+term $r^2|H'|/n=r(n-1)\rho(H')/(r-1)$ for the retained family $H'$
+exceeds this by $\Omega(n)$. Since $h\le r^2-r+1$, the retained
+count is $\Omega(n^3)$. Its expectation is $p^k$ times the original
+count, as desired.
+
+In the second case assume $k\le\varepsilon n/8$. The hypotheses
+are vacuous if $\varepsilon>1/4$. Keep blocks independently with
+probability $p=1-\varepsilon/32$, preserving the colours.
+The expected new missing fraction $\eta'$ is at most
+$\eta+1-p\le\varepsilon/16$, so with probability at least $1/2$
+we have $\eta'\le\varepsilon/8$. On this event $V'\ge V-\eta'$,
+since $x\mapsto(x-1/2)^2$ is $1$-Lipschitz on $[0,1]$ and the mean
+loss of red degree is at most $\eta'$. Apply Corollary~\ref{cor:bias}
+with $\varepsilon/2$. Taking expectations gives at least
+$\varepsilon n^3p^{-k}/(16k^2)$ sets in the original system.
+Take any $1<\lambda<1/p$ and use the positive infimum of
+$(p\lambda)^{-k}/k^2$ over positive integers.
+
+In either case the remaining range starts above $c n$ for a fixed
+$c>0$. There is a colour with $\Omega(n^2)$ blocks. A uniform set
+of $\lfloor cn/2\rfloor$ points contains at least $\gamma n^2$
+blocks of this colour for some choice of the set and a fixed
+$\gamma>0$, by averaging. These points fit within the allowed span.
+For $k\le\gamma n^2/(2\lambda)$ the number of choices of $k$ blocks
+is at least $(\gamma n^2/k)^k\ge (2\lambda)^k$. This suffices since
+$k>cn$. Decreasing $\delta$ handles all ranges simultaneously.
+\end{proof}
+
+\begin{corollary}
+For fixed $2\le t<r$, let $a=r-t+2$. In any colouring with at most
+$a-2$ colours of a partial $S(t,r,n)$ of sufficiently high coverage,
+there are at least $\delta n^{t+1}\lambda^k$ monochromatic
+$k$-block sets on at most $(r-t)k+t+1$ points for $4\le k\le\delta n^2$,
+for some $\lambda>1$, $\delta>0$ and all sufficiently large $n$.
+One can require exactly $t-2$ common points.
+\end{corollary}
+\begin{proof}
+Use the links of Theorem~\ref{thm:ramsey}. In a positive fraction
+of links the largest colour has density bounded above the required
+threshold by a fixed margin, because
+$1/(a-2)>(a-1)/(a(a-2))$. Apply Theorem~\ref{thm:growing}
+in each such link, decreasing $\delta$ for the link order and
+the number of links. As before the common points recover the link.
+\end{proof}

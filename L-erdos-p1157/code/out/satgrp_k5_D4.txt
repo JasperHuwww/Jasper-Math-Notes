@@ -1,0 +1,1 @@
+k=5 D4 (order 8): max tri = 13  (499s)

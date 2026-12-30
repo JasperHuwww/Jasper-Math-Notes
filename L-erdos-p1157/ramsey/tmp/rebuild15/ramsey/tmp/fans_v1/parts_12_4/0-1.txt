@@ -1,0 +1,9 @@
+12 4 2 35 8 14 abe bcd ceg def ach adi afj bfk cfl agm bgn dgo
+12 4 1 34 10 13 abe bcd ceg def ach adi afj bfk cfl agm bgn fgo
+12 4 1 34 10 13 abe bcd ceg def ach adi afj bfk cfl agm dgn fgo
+12 4 2 35 8 14 abe bcd ceg def ach adi afj bfk cfl bgm dgn fgo
+12 4 1 34 10 13 abe bcd ceg def ach adi afj bfk agl bgm dgn fgo
+12 4 1 34 10 13 abe bcd ceg def ach adi afj cfk agl bgm dgn fgo
+12 4 2 35 8 14 abe bcd ceg def ach adi bfj cfk agl bgm dgn fgo
+12 4 1 34 10 13 abe bcd ceg def ach afi bfj cfk agl bgm dgn fgo
+12 4 1 34 10 13 abe bcd ceg def adh afi bfj cfk agl bgm dgn fgo

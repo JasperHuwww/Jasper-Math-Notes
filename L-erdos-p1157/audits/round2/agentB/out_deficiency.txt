@@ -1,0 +1,10 @@
+# output of: python3 deficiency.py 5   (runtime ~2.5 min)
+k=1: distinct closures 70, max cells E_k=0 (on 1 vertices), min deficiency among k-closures=1
+k=2: distinct closures 2287, max cells E_k=1 (on 3 vertices), min deficiency among k-closures=2
+k=3: distinct closures 46543, max cells E_k=3 (on 6 vertices), min deficiency among k-closures=3
+    top (|W|, e(W)) : count -> [((6, 3), 66), ((5, 2), 245), ((4, 1), 2714), ((3, 0), 43518)]
+k=4: distinct closures 665046, max cells E_k=9 (on 13 vertices), min deficiency among k-closures=3
+    top (|W|, e(W)) : count -> [((13, 9), 18), ((12, 8), 6), ((11, 7), 12), ((10, 6), 16), ((9, 5), 119), ((8, 4), 264)]
+k=5: distinct closures 7134644, max cells E_k=25 (on 30 vertices), min deficiency among k-closures=4
+    top (|W|, e(W)) : count -> [((30, 25), 6), ((24, 19), 2), ((23, 18), 1), ((20, 15), 4), ((19, 14), 2), ((18, 13), 6)]
+# also: loose triangles 66; minimum span of 4 cells = 8, attained 2201 times; level sub-diagrams (6,3),(13,9),(30,25),(70,64)

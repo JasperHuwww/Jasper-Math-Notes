@@ -1,0 +1,450 @@
+\section{Joining components through small subfamilies}\label{sec:clusters}
+
+We first bound the size of entire unions of overlapping component
+families for arbitrary $k$. We then verify the required strict deficit
+in those unions for $k\le17$.
+
+Build a graph on all tight components with fewer than $k$ blocks.
+We allow components containing extendible angles, but only as
+targets of directed edges. Draw a directed edge $K\to J$ between
+distinct vertices if $K$ is regular as in Section~\ref{sec:two},
+$E(K)\ge0$ and some
+$\mathcal S\subseteq\mathcal H_K$ satisfies
+\[
+ 2\le |\mathcal S|\le5,\qquad v(\mathcal S)=|\mathcal S|+3,
+ \qquad \mathcal S\mbox{ contains an angle of }K
+             \mbox{ and an angle of }J.
+\]
+Use connectivity ignoring directions. Call each connected class
+a cluster, and let $U$ denote the union of its block families.
+Each angle of a member will be called a member angle. A pair of
+blocks of $U$ can form an angle without being a member angle.
+
+\begin{theorem}\label{thm:clusters}
+Every cluster satisfies $|U|<k$. Apart from clusters with a total
+of $O_k(n^2)$ member angles, $v(U)=|U|+3$ and every subfamily of
+$j\ge2$ of its blocks spans at least $j+3$ points.
+\end{theorem}
+
+\subsection{Deletion and growth}
+
+\begin{lemma}\label{lem:cover}
+If $E(K)\ge0$ and $\mathcal H_K$ is tight, every set of blocks
+meeting every angle of $K$ in at least one of its two blocks has
+size at least five.
+\end{lemma}
+\begin{proof}
+Suppose four blocks $C$ suffice, enlarging a smaller set if necessary.
+Let $a$ be the number of angles of $K$ within $C$ and $l$ the number
+of loose triangles of $K$ within $C$. Every triangle of $K$ uses
+at least two blocks of $C$. By Lemmas~\ref{lem:triangles}
+and~\ref{lem:fan},
+\[
+ 9\le m,\qquad 2(m-1)\le L,\qquad
+ L+2l=\sum_{b\in K:\ b\subseteq C}j(b)\le4a\le24.
+\]
+Thus $m\le13$. If $a\le4$, equality must hold throughout the
+bounds $16\le L\le 4a\le16$. Then $m=9$, so at most three blocks
+are internal. Every one of the four angles has $j=4$ and so has
+both blocks internal, which is impossible.
+
+If the four blocks are concurrent, each triangle uses exactly one
+outside block. Such a block gives at most three triangles, and at
+most one if it has a private point, since it then meets at most
+two of the four away from the centre. There are at least six blocks
+with private points, hence at least two outside $C$. This gives
+$L\le3(m-4)-4<2(m-1)$ for $m\le13$.
+
+For $a=5$ the graph of the five angles on $C$ has two triangles
+sharing an edge. At most one is concurrent. For $a=6$ at most one
+of the four triangles is concurrent for the same reason. Thus
+$l\ge1$ or $l\ge3$, respectively, so $L\le18$ and $m\le10$.
+Any block of $C$ with a private point would cost at least four
+in the bound $4a$, since it is in at least two angles with $j\le2$.
+Hence all four blocks are internal. Now $m=10$, $p=4$, $L=18$,
+and exactly one of the graph triangles on $C$ is concurrent.
+The three concurrent triples cover all seven internal points.
+The fourth internal triple meets each on a different point away
+from the centre. An outside triple cannot use the centre, all
+its pairs with other internal points being covered. It cannot
+use two points of the fourth triple either. Thus it meets at
+most three blocks of $C$. Its projection is a union of paths
+with at most three edges, so it gives at most two triangles.
+This yields $L\le l+12\le15$, the final contradiction.
+\end{proof}
+
+Start with any angle of a component and explore it by single
+insertions as in Section~\ref{sec:many}. To pass along $K\to J$
+one can explore $J$ from the angle already in $\mathcal S$.
+To pass in reverse, first adjoin the missing blocks of $\mathcal S$,
+then explore $K$ from its angle there. In this procedure one may
+already have other blocks of the target component. Always skip
+any block already present.
+
+\begin{lemma}\label{lem:jump}
+When adjoining $\mathcal S$ in reverse one can use single
+insertions meeting at least two old points, with the following
+possible exception. Three triples must be inserted together.
+They form a loose triangle whose three intersection points are
+fresh and whose other points belong to the initial angle of $J$.
+For any family $P$ built from a member angle by these single
+insertions and three-triple steps,
+\[
+ v(P)\le |P|+3,\qquad
+ v(P)-v(B)\le |P|-|B|\quad (B\subseteq P,\ |B|\ge2).
+\]
+\end{lemma}
+\begin{proof}
+Insert singly as long as possible within $\mathcal S$. If $b$ triples
+remain, there are at most $b$ fresh points, by the inherited span
+bound on the $|\mathcal S|-b$ present triples. Each remaining triple
+requires at least two fresh points. By linearity this is impossible
+for $b=1,2$. When $b=3$, each triple uses a different two of three
+fresh points. Together with the initial angle they already account
+for $|\mathcal S|=5$ triples. Their remaining points must belong to
+that angle by tightness and are distinct by linearity.
+
+Each step adds at most as many points as blocks, so $h(P)=|P|+3-v(P)$
+is nonnegative and nondecreasing. To prove the second assertion,
+consider the first stage containing at least two blocks of $B$.
+If there are two or three retained blocks at that stage they span
+at least their size plus three points by linearity. Four are possible
+only if a three-triple step follows one retained old block. That
+old block cannot contain all three old points of the triangle.
+Indeed a block other than the two of the initial angle of $J$ meets
+their union at most twice. For either block of that angle, containing
+all three would violate the inherited span bound on four triples of
+$\mathcal S$. Thus the four retained blocks span at least seven points.
+
+At each later single insertion the number of points lost by omitting
+the block is at most one in the increment. In a three-triple step
+each new point is used twice, so omitting $d$ triples loses at most
+$\binom d2\le d$ of the three fresh points. Retained blocks may
+also recover earlier points. It follows that
+$v(B)\ge |B|+3-h(P)$, as claimed.
+\end{proof}
+
+\begin{lemma}\label{lem:fill}
+For every $2\le t\le |U|$ there exists a $t$-block subfamily of $U$
+containing a member angle and obtainable by the steps of
+Lemma~\ref{lem:jump}.
+\end{lemma}
+\begin{proof}
+Choose a tree of cluster members with as few vertices as possible
+whose union has size at least $t$. If it is a single vertex take an
+exploration prefix. For two vertices joined by $K\to J$, start with
+$\mathcal H_K$ and extend from the shared angle of $J$. Both are
+single-step procedures, so there is no overshoot.
+
+Suppose there are at least three vertices. Removing any leaf leaves
+a union of size less than $t$. If this union contains an angle of
+the removed component we can build the union by traversing the
+remaining tree, then explore from that angle until size $t$.
+In particular this works if the edge points towards the leaf.
+Thus assume every leaf is a source and no angle of the leaf is in
+the remaining union. The blocks exclusive to the leaf meet every
+angle of its component. By Lemma~\ref{lem:cover} there are at least
+five such blocks.
+
+Remove two leaves. The remaining nonempty tree has union of size
+at most $t-6$, since putting one leaf back adds at least five
+blocks and still leaves fewer than $t$. Traverse this tree and
+adjoin the two witnessing families $\mathcal S$ in reverse, adding
+at most three blocks each. The size is still at most $t$. Now
+both leaves have a starting angle present. Explore them in turn
+by single insertions and stop at size $t$.
+\end{proof}
+
+\subsection{Excluding small unions with too few points}
+
+\begin{proof}[Proof of Theorem~\ref{thm:clusters}]
+If $|U|\ge k$, apply Lemma~\ref{lem:fill} with $t=k$ and use
+Lemma~\ref{lem:jump}. The resulting set contains an angle of a
+regular source. Indeed a single vertex is too small. On two
+vertices we included the whole source. For larger trees the
+one-leaf deletion leaves an edge with a source, and the two-leaf
+construction includes a starting angle of each source leaf.
+This contradicts regularity. For the remaining clusters the two inequalities
+of Lemma~\ref{lem:jump} apply to $U$ itself. It remains to exclude
+clusters with $v(U)\le |U|+2$.
+
+Fix the union size $m<k$ and restrict to such clusters of that size.
+For each, fix one family $P_t$ as in Lemma~\ref{lem:fill}
+for each $2\le t\le |U|$. In it designate one member angle and
+one of its two blocks as root. For any one size $t$ the designated
+angles are distinct across clusters. Call a root frequent for $t$
+if it is designated by at least $k-1$ of these clusters for that size.
+Clusters with any infrequent designation number at most
+$k(k-2)|H|=O_k(n^2)$, each with at most $\binom{k-1}2$ member angles.
+
+Suppose a cluster has every designation frequent. Begin with its
+whole union $U$ and keep the bound of size plus two on the span
+until the last step. At current size $s<k$ choose
+\[
+ t=\min\{|U|,k-s+1\}
+\]
+and use the original root for that $t$. At least one of the $k-1$
+designations at this root has its partner outside the current family.
+Adjoin its $P_t$. The size increases without passing $k$. If two or
+more blocks were shared, Lemma~\ref{lem:jump} preserves the span
+bound. If just the root was shared and the new size is below $k$,
+then $t=m$ and the attached family is a whole union of that same
+size, with at most $t+2$ points. Thus it too preserves the bound.
+Finally, at size $k$ a single shared block costs at most one extra
+point, again by Lemma~\ref{lem:jump} and the three points in a block.
+This gives a counted set containing the whole of $U$. A union with
+positive slack has more than one member and hence contains a regular
+source, a contradiction. Summing over the fewer than $k$ possible
+values of $m$ completes the proof.
+\end{proof}
+
+\subsection{A finite sufficient condition}
+
+For a finite linear triple system $F$ with $v(F)=|F|+3$ and
+$v(B)\ge |B|+3$ whenever $B\subseteq F$, $|B|\ge2$, use the same
+directed edges on its bow-tie components but allow \emph{every}
+component with $E\ge0$ as a source, without the regularity test.
+There is no size cutoff in this finite graph. Its components in
+the original bow-tie graph are tight, by exploration and the
+hypothesis on subfamilies.
+
+\begin{proposition}\label{prop:finitecluster}
+Suppose for every such $F$ with $2\le |F|<k$ each nonempty set $\mathcal C$
+of vertices closed under outgoing edges satisfies
+\[
+                        \sum_{K\in\mathcal C} E(K)<0 .
+\]
+Then the conclusion of Theorem~\ref{thm:two} holds at $k$.
+\end{proposition}
+\begin{proof}
+Suppose $N_{3,k}=o(n^3)$ in a colour class. Use Theorem~\ref{thm:clusters}
+and discard the exceptional clusters there. Also discard every cluster
+having a member containing an extendible angle or an angle with
+exceptional closure as in Lemma~\ref{lem:tight}. This discards
+$o(n^3)$ angles since clusters have bounded size and member angles
+are disjoint. The angles outside the original graph likewise account
+for $o(n^3)$ by Lemma~\ref{lem:tight}.
+
+For each remaining cluster take $F=U$. Every member is a full
+bow-tie component in $F$, and all the original links remain.
+Moreover, any outward link in the finite graph from a member $K$
+is to another member. Its target angle is made of two blocks in
+$\mathcal H_K$. Exploring from an angle of $K$ first reaches all
+of $\mathcal H_K$ and its closure then contains the entire ambient
+target component. The closure has fewer than $k$ blocks and is
+tight, so this target component is tight by inherited sparsity.
+It was therefore a vertex in the original graph, and $K$ was
+regular, so the link was already present.
+
+Hence the members form a nonempty set closed under outgoing edges.
+Inward links from other components of $F$ are immaterial. The total
+excess is at most $-1$ on at most $\binom{k-1}2$ angles in each
+retained cluster. This proves the strict mean bound of
+Lemma~\ref{lem:strict} at $k$, and the same two-colour and link
+arguments apply.
+\end{proof}
+
+The finite condition does not require the sum over \emph{all} angles
+of $F$ to control a smaller sum. Equivalently, one only needs to test
+each nonempty subset of nonnegative components together with all
+its targets, requiring that any nonnegative target also be included
+in the subset. Extra negative components only lower the sum.
+We verify the condition through sixteen blocks below.
+
+\subsection{The cost of a repeated block}
+
+Fix a set $\mathcal C$ as in Proposition~\ref{prop:finitecluster}.
+We can work separately with each connected part, which is still
+closed under outgoing edges. Let $U$ be the union of the block
+families in such a part, and put $u=|U|$. This union is tight.
+Indeed, each successive family in a connected traversal shares
+at least two blocks with the preceding union. Their intersection
+spans at least its size plus three points. By inclusion--exclusion
+the new union spans at most its size plus three points, and the
+reverse bound holds by hypothesis on $F$. This also proves that
+the intersection is tight.
+
+Suppose the total excess is nonnegative. Then some member has
+nonnegative excess. Every block in $U$ occurs in a loose triangle,
+since a singleton component in a nontrivial connected part must
+be a target and both its blocks already belong to a source.
+Write $p_U$ for the number of blocks with no private point in $U$.
+There are $p_U+3$ internal points. Let
+\[
+ R=\sum_{K\in\mathcal C}|\mathcal H_K|-u,\qquad
+ E_{\mathcal C}=\sum_{K\in\mathcal C} E(K),
+\]
+now using $\mathcal C$ for the connected part.
+
+\begin{lemma}\label{lem:repeat}
+In this setting
+\[
+ E_{\mathcal C}\le u-p_U-6-R,\qquad
+ u+2p_U\le\binom{p_U+3}2.
+\]
+If $u\le16$, then $R\le5$. Equality $R=5$ forces
+$u=16$, $p_U=5$ and $E_{\mathcal C}=0$.
+\end{lemma}
+\begin{proof}
+Sum \eqref{eq:fan} over the members. Each block gives at least
+one projected component in each member where it appears, giving at
+least $u+R$ in all. A pair $(e,z)$ with projected degree three can be counted in at most one member.
+The three blocks through $z$ meeting $e$ are unique by linearity,
+so the three angles with $e$ determine that member. Applying the
+star bound in Lemma~\ref{lem:projectionfan} in the union, with its
+hereditary lower bound on spans, gives at most $2u-3-(p_U+3)$
+such pairs in total. Subtraction gives the first inequality.
+Count pairs of internal points for the second bound.
+For $p_U\le4$ the pair bound gives $u-p_U-6\le3$,
+and for $p_U\ge5$ use $u\le16$.
+\end{proof}
+
+\subsection{Five-block witnesses}
+
+Take a loose triangle in $K$ with blocks $e_1,e_2,e_3$.
+Let $z_i$ be the point of $e_i$ in neither of the others.
+Whenever two of the three pairs on $\{z_1,z_2,z_3\}$ have
+completing blocks $f,g$ in $\mathcal H_K$, call $\{f,g\}$ a
+witness. The blocks are distinct and the five triples span exactly
+eight points, by the inherited span bound. Indeed a single triple
+covering all three pairs would already violate that bound on four
+blocks. The witnessing angle cannot belong to $K$. Otherwise
+explore $K$ starting from that angle and restrict the order to
+the five triples. As in Lemma~\ref{lem:glue}, tightness implies
+every insertion in this restricted order meets exactly two old
+points. None of the three triangle blocks can be inserted first.
+Thus a witness supplies an outgoing edge, and each block occurring
+in any witness is repeated in the union of a closed set containing
+$K$. Let $w(K)$ count the distinct blocks in these witnesses.
+In particular $R\ge w(K)$.
+
+\begin{lemma}[Finite calculation]\label{lem:witness}
+Suppose $K$ is tight, $E(K)\ge0$ and $m\le16$.
+Then $w(K)\ge3$. When $E(K)>0$ we have
+\[
+                w(K)\ge5 \qquad\mbox{or}\qquad p+w(K)\ge11 ,
+\]
+where $p$ counts the internal blocks of $\mathcal H_K$.
+In a tight union with $u=16$, $p_U=5$ as in
+Lemma~\ref{lem:repeat}, every nonempty selection of nonnegative
+components, together with all targets of their witnesses, has
+negative total excess if every nonnegative target is selected.
+\end{lemma}
+\begin{proof}[Finite verification and coverage]
+We give the algorithm and totals. The programs are
+\emph{cores.py}, \emph{starcheck.cpp} with \emph{fancheck.cpp},
+\emph{witness.cpp}, \emph{covercheck.py} and \emph{clustercheck.py}.
+The detailed rows split by $p$ are in \emph{support-table.txt}.
+Records use a representative internal family and all choices of
+its labelled outer pairs, without dividing by automorphisms.
+\[
+\begin{array}{rrrrrr}
+\toprule
+ m & E=0 & \min w\ (E=0) & E>0 & \min w\ (E>0) & \max E\\
+\midrule
+ 9 &1&3&0&-&0\\
+ 10&32&3&0&-&0\\
+ 11&220&3&13&5&1\\
+ 12&2756&3&172&5&2\\
+ 13&19201&3&3259&5&3\\
+ 14&148529&3&30319&5&3\\
+ 15&1189191&3&297826&4&4\\
+ 16&9608691&3&2871360&4&5\\
+\bottomrule
+\end{array}
+\]
+The two minima of four at positive excess occur only with
+$p\ge8$.
+
+By Lemma~\ref{lem:fan}, $3\le p\le m-6\le10$.
+The internal triples cover all $p+3$ internal points by inherited
+sparsity. Explore from an angle of two internal triples and
+restrict to the internal triples. Each later triple meets at most
+two old points, hence exactly two by tightness.
+Starting with two intersecting triples, add a triple on any
+uncovered pair and one new point at a time. Merge identical
+outputs under canonical relabelling. The counts at sizes two
+through ten are
+\[
+                   1,1,2,4,19,115,1095,13695,209420 .
+\]
+The relabelling procedure refines vertex colours by the multiset
+of pairs of opposite colours, branching on individualizations in
+a nonsingleton class until all colours are distinct. Every output
+is a permutation of the input, so no merger can lose a type.
+
+For each internal family choose $m-p$ uncovered pairs of its points,
+giving each its own private point. The following restriction speeds
+up this search. At each internal point $z$ let $d_z$ be its final
+degree, and let $f_z$ count internal triples whose three vertices
+are all adjacent to $z$ in the shadow of the completed family.
+By the star bound each $d_z-2-f_z$ is nonnegative for a target.
+By \eqref{eq:fan} at least $m$ such fans in total are necessary.
+Hence only choices satisfying
+\[
+ d_z\ge2,\qquad
+ \sum_z (d_z-2-f_z)\le m-p-6
+\]
+are needed. Process the points in a fixed order. At $z$ try all
+possible sets of new neighbours consistent with earlier decisions.
+This determines $d_z$ and $f_z$ immediately. Discard a choice if
+the local deficit is negative, the remaining budget is exceeded,
+or the remaining pairs cannot cover the remaining degree-one
+points. Each completed choice is reached along its own sequence
+of decisions.
+
+Require at least $3m-3$ angles by Lemma~\ref{lem:triangles}.
+Explore every component through an internal pair, keeping those
+using all blocks with nonnegative excess. The target component is
+visible since its triangle steps are internal to $\mathcal H_K$.
+The program checks that the total number of angles is less than
+$6(m-1)$ for every recorded family, so there is at most one such
+component. Recompute it and inspect every internal loose triangle
+for the witnesses above. All three triangle blocks of a witness are
+internal, as their third points occur among the two completing
+blocks. This gives the first two claims.
+
+For the last check, the five internal blocks on eight points
+can also be generated by the first step of the search. They are
+tight. A tight family of $j\le5$ triples has a point of degree
+one since $3j<2(j+3)$. Deleting its triple for $j>2$ preserves
+tightness by inherited sparsity, so the order follows by reversal.
+For each of four internal families choose eleven of thirteen
+uncovered pairs. This gives $312$ cases. Enumerate the components,
+then each nonempty selection in the statement and its required
+targets. There are $271$ tested selections and the maximum total
+excess is $-2$.
+\end{proof}
+
+
+\begin{proof}[Verification of Proposition~\ref{prop:finitecluster}'s
+hypothesis through $k=17$]
+Suppose $E_{\mathcal C}\ge0$ for a connected part as above, so
+$u\le16$. The equality case $R=5$ of Lemma~\ref{lem:repeat}
+is impossible by the last part of Lemma~\ref{lem:witness}.
+Indeed all member components stay whole when restricting to $U$,
+and all their witness targets are members. Other negative members
+can only decrease the total. Thus $R\le4$.
+
+If a member has positive excess then $p_U\ge p$ and
+$R\ge w(K)$. By Lemma~\ref{lem:witness} we must have
+$p_U+R\ge11$, contradicting Lemma~\ref{lem:repeat}.
+Consequently every member has zero excess. There are at most two
+members since each has at least nine blocks and their sizes sum
+to $u+R\le20$. Each has an outgoing edge by
+Lemma~\ref{lem:witness}, so there must be two, pointing to one another.
+
+Their common block family is tight, has size $R\le4$, and contains
+an angle of each member. This is impossible since all angles
+of a tight family of two to four triples with the inherited span
+bound are connected. For three triples tightness gives a loose
+triangle. For four triples the degree sum is twelve on seven
+points, giving at least five intersecting pairs. Among the two
+graph triangles sharing an edge at least one must be loose, as
+four concurrent blocks would span nine points. The fourth triple
+meets the loose triangle at two points. They are either two of
+its degree-one points, or one intersection point and the degree-one
+point opposite. In both cases each angle involving the fourth
+triple belongs to a loose triangle with two of the old triples.
+This proves the assertion and finishes the contradiction.
+\end{proof}

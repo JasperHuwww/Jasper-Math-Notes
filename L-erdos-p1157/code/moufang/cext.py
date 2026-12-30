@@ -1,0 +1,98 @@
+# random nilpotent Malcev algebras over F_p via iterated central extensions with random Malcev 2-cocycles
+import numpy as np, sys
+p=int(sys.argv[1]); TRIALS=int(sys.argv[2]); seed=int(sys.argv[3]); MAXD=int(sys.argv[4]) if len(sys.argv)>4 else 11
+rng=np.random.default_rng(seed)
+def rref(M):
+    M=np.array(M,dtype=np.int64)%p; r=0; piv=[]
+    R,Cn=M.shape
+    for c in range(Cn):
+        if r==R: break
+        nz=np.flatnonzero(M[r:,c])
+        if len(nz)==0: continue
+        k=r+nz[0]; M[[r,k]]=M[[k,r]]; M[r]=M[r]*pow(int(M[r,c]),-1,p)%p
+        col=M[:,c].copy(); col[r]=0
+        M=(M-np.outer(col,M[r]))%p; piv.append(c); r+=1
+    return M[:r],piv
+def nullspace(M):
+    Rm,piv=rref(M); n=M.shape[1]; free=[c for c in range(n) if c not in piv]; B=[]
+    for f in free:
+        v=np.zeros(n,dtype=np.int64); v[f]=1
+        for i,c in enumerate(piv): v[c]=(-Rm[i,f])%p
+        B.append(v)
+    return np.array(B,dtype=np.int64).reshape(-1,n)
+def brf(C): return lambda x,y: np.einsum('...i,...j,ijk->...k',x,y,C)%p
+def cocycles(C):
+    d=C.shape[0]; br=brf(C); E=np.eye(d,dtype=np.int64)
+    J=lambda x,y,z:(br(br(x,y),z)+br(br(y,z),x)+br(br(z,x),y))%p
+    iu,ju=np.triu_indices(d,1)
+    def coef(u,v): # rows: coefficient vector of theta(u,v) in theta_{ij}, i<j
+        O=np.einsum('...i,...j->...ij',u,v); A=O-np.swapaxes(O,-1,-2); return A[...,iu,ju]
+    Xs=[E[i] for i in range(d)]+[(E[i]+E[j])%p for i in range(d) for j in range(i+1,d)]
+    rows=[]
+    Y=np.repeat(E,d,axis=0); W=np.tile(E,(d,1))
+    for x in Xs:
+        X=np.broadcast_to(x,Y.shape)
+        xw=br(X,W)
+        r=coef(br(X,Y),xw)+coef(br(Y,xw),X)+coef(br(xw,X),Y)-coef(J(X,Y,W),X)
+        rows.append(r%p)
+    Mx=np.concatenate(rows)
+    Mx=Mx[Mx.any(1)]
+    return nullspace(Mx) if len(Mx) else np.eye(len(iu),dtype=np.int64), iu, ju
+def extend(C,r):
+    d=C.shape[0]; Z,iu,ju=cocycles(C)
+    if len(Z)==0: return None
+    Cn=np.zeros((d+r,d+r,d+r),dtype=np.int64); Cn[:d,:d,:d]=C
+    for k in range(r):
+        th=(rng.integers(0,p,len(Z))@Z)%p
+        for t,(i,j) in enumerate(zip(iu,ju)):
+            Cn[i,j,d+k]=th[t]; Cn[j,i,d+k]=(-th[t])%p
+    return Cn
+def analyze(C):
+    d=C.shape[0]; br=brf(C); E=np.eye(d,dtype=np.int64)
+    Jt=(np.einsum('abk,kcl->abcl',C,C)+np.einsum('bck,kal->abcl',C,C)+np.einsum('cak,kbl->abcl',C,C))%p
+    lie=not Jt.any()
+    Zb=nullspace(np.transpose(C,(0,1,2)).reshape(d,-1).T)  # z with C[z,j,k]=0 for all j,k
+    Nb=nullspace(Jt.reshape(d,-1).T)
+    # LCS
+    L=[E]
+    while True:
+        prods=np.einsum('ai,bj,ijk->abk',L[-1],E,C).reshape(-1,d)%p
+        nx,_=rref(prods) if len(prods) else (np.zeros((0,d)),[])
+        nx=nx[nx.any(1)] if len(nx) else nx
+        if len(nx)==len(L[-1]): break
+        L.append(nx)
+        if len(nx)==0: break
+    c=len(L)-1 if len(L[-1])==0 else None
+    filt=True
+    if c:
+        for i in range(1,c+1):
+            for j in range(i,c+1):
+                tgt=L[i+j-1] if i+j-1<len(L) else np.zeros((0,d),dtype=np.int64)
+                prods=np.einsum('ai,bj,ijk->abk',L[i-1],L[j-1],C).reshape(-1,d)%p
+                if not prods.any(): continue
+                if len(tgt)==0: filt=False; break
+                r0=len(rref(tgt)[0]); r1=len(rref(np.vstack([tgt,prods]))[0])
+                if r1>r0: filt=False; break
+            if not filt: break
+    return lie,len(Zb),len(Nb),c,filt,[len(x) for x in L]
+stats={}; examples=[]; cls={}
+for t in range(TRIALS):
+    k=int(rng.integers(2,4)); C=np.zeros((k,k,k),dtype=np.int64)
+    while C.shape[0]<MAXD:
+        r=int(rng.integers(1,3)); r=min(r,MAXD-C.shape[0])
+        Cn=extend(C,r)
+        if Cn is None: break
+        C=Cn
+    lie,dz,dn,c,filt,lcs=analyze(C)
+    br=brf(C); dd=C.shape[0]; okM=True
+    for _ in range(20):
+        x,y,z=rng.integers(0,p,(3,dd))
+        Jf=lambda a,b,e:(br(br(a,b),e)+br(br(b,e),a)+br(br(e,a),b))%p
+        if ((Jf(x,y,br(x,z))-br(Jf(x,y,z),x))%p).any(): okM=False
+    cls[c]=cls.get(c,0)+1
+    if not okM: print('NOT MALCEV'); 
+    key=(lie, dn>dz, filt)
+    stats[key]=stats.get(key,0)+1
+    if (not lie and dn==dz) or not filt: examples.append((C,lcs,dz,dn)); print("!!",lie,dz,dn,c,filt,lcs,flush=True)
+print("(Lie, Nuc>Z, LCSfilt): count",stats,"classes",cls)
+import pickle; pickle.dump(examples,open(f'cext_ex_{seed}.pkl','wb'))

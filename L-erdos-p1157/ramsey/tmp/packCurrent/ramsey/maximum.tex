@@ -1,0 +1,447 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.1in]{geometry}
+\usepackage{amsmath,amsthm,amssymb,booktabs,microtype}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\gen}{\operatorname{gen}}
+\newcommand{\FF}{\mathbb F}
+\newcommand{\ex}{\operatorname{ex}}
+\newcommand{\eclass}{\mathcal H}
+\title{Maximum counts for the Brown--Erd\H os--S\'os\\problem in linear triple systems}
+\author{Local research draft}
+\date{Unrefereed working version}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let $k$ be fixed and count sets of $k$ triples spanning at most
+$k+3$ points in a linear triple system of order $n$. We bound the
+exponent of $n$ in the maximum count by
+$2k/3-4\sqrt{k}/3+\frac12\log_2 k+O(1)$.
+For tripartite systems the subtracted term is $\sqrt{8k/3}$.
+Both bounds are attained to within an additive constant in the
+exponent on infinite sequences of $k$, even when any fixed number
+of colours is used adversarially on the examples. For every $k$
+we match the first two terms from below to within a constant
+under any fixed number of colours. The examples can be taken
+to be complete Steiner triple systems and Latin squares. The proof bounds generating sets by separating the
+edges with private points, pruning to high minimum degree, and
+analysing growth in nearly complete systems.
+\end{abstract}
+
+\section{Counts and exponents}
+
+A linear triple system consists of three-element subsets of a
+vertex set, called blocks, with each pair covered at most once.
+A tripartite system has three vertex classes and each block uses
+one vertex from each. We use $n$ for the total number of vertices
+in either case. Let $N_k(H)$ count unordered sets of $k$ distinct
+blocks of $H$ whose union has size at most $k+3$. No connectedness
+or minimality condition is imposed. This convention is important
+in the Brown--Erd\H os--S\'os counting question, since a small
+dense configuration can be enlarged by arbitrary outside blocks.
+
+Use the parameter $a=6$ for general systems and $a=9$ for tripartite
+systems. Write $M_a(n,k)$ for the maximum of $N_k$ over the specified
+class and define
+\[
+  \mu_a(k)=\limsup_{n\to\infty}\log_n M_a(n,k),\qquad
+  Q=\sqrt{2ak/3},\qquad f_a(k)=\frac{2k}3-\frac{2Q}3 .
+\]
+When $k$ is fixed, isolated points can be added to any example.
+
+\begin{theorem}\label{thm:maximum}
+For both classes, as $k\to\infty$,
+\[
+ f_a(k)-O(1)\le \mu_a(k)\le f_a(k)+\tfrac12\log_2 k+O(1).
+\]
+The upper bound holds in the stronger form
+$N_k(H)\le C_k n^{f_a(k)+\frac12\log_2 k+C}$ with an absolute $C$.
+For each class there are infinitely many $k$ for which the
+right-hand bound is attained up to $O(1)$ in the exponent.
+In fact for each fixed number $c$ of colours both lower bounds
+hold for the number of monochromatic sets under the worst
+$c$-colouring of suitably chosen hosts. For every sufficiently
+large $k$ the bound is $\Omega_{k,c}(n^{f_a(k)-C})$, and on
+the indicated sequences it is
+$\Omega_{k,c}(n^{f_a(k)+\frac12\log_2 k-C})$.
+The hosts can be Steiner triple systems at all sufficiently
+large $n\equiv1,3\pmod6$ for $a=6$, or Latin squares of order
+$n/3$ at all sufficiently large multiples of three for $a=9$.
+\end{theorem}
+
+The extremum here is a maximum over hosts. The theorem does not
+imply a positive lower bound in every dense system. Our upper
+bound uses the standard enumeration principle of determining
+an embedding by the images of a generating set, as used for example
+by Heinlein and \"Osterg{\aa}rd \cite[\S3]{HO}. We optimize this
+principle over all possible patterns with a joint restriction
+on their numbers of points and blocks.
+
+\section{Generating dense systems}
+
+For a triple system $F$ the closure of a set of points is obtained
+by repeatedly adding the third point of any block with two points
+already present. It is the least closed superset, independent
+of the order of the steps. Let $\gen(F)$ be the minimum size
+of a set generating all the points of $F$. For a fixed $F$ there
+are at most $n^{\gen(F)}$ embeddings into any linear triple system
+on $n$ points, by uniqueness of the point completing a pair.
+In what follows $\log$ denotes $\log_2$.
+
+\begin{lemma}\label{lem:crude}
+If $F$ has $q\ge2$ points and minimum block degree at least
+$\theta q$ for fixed $\theta>0$, then $\gen(F)=O_\theta(\log q)$.
+\end{lemma}
+\begin{proof}
+Begin a stage with any closed set $K$ different from the whole
+set. Add one seed outside it and close, writing $S$ for the newly
+covered points outside $K$. Continue to enlarge $S$ with $K$
+fixed. While $0<|S|<\theta q/2$, each $x\in S$ is in at most
+$|S|-1$ blocks internal to $K\cup S$. Indeed such a block must
+use another point of $S$ because $K$ is closed. Every other
+block through $x$ uses two points outside $K\cup S$, by closure
+of the latter. Thus $x$ has at least $\theta q$ neighbours outside.
+By averaging some outside point is adjacent to at least
+$\theta|S|$ points of $S$. Adding it produces this many distinct
+further points by linearity. Therefore each stage costs
+$O_\theta(\log q)$ seeds and acquires at least $\theta q/2$ points.
+There are at most $2/\theta$ stages.
+\end{proof}
+
+\begin{lemma}\label{lem:sharp}
+Suppose in the specified class $F$ has $q$ vertices, minimum degree
+at least $\theta q$ and at least $q^2/a-O(q\log q)$ blocks. Then
+\[
+                         \gen(F)\le \log q+O(1)
+\]
+with constants depending only on $\theta$ and the constant in
+the block bound.
+\end{lemma}
+\begin{proof}
+Consider first $a=6$. The number of missing pairs is $O(q\log q)$.
+Call a point good if at most $q^{2/3}$ incident pairs are missing.
+There are $O(q^{1/3}\log q)$ other points. Each good point $x$
+has all but $O(q^{2/3})$ of the points $y$ as good neighbours
+in a block with good third point. Indeed each bad third point
+can rule out at most one neighbour of $x$.
+
+Start with a good seed. In each closure let $S$ be the set of good
+points reached and $s=|S|$. While $s<3q/5$, each $x\in S$ has at
+least $q-s-O(q^{2/3})$ good neighbours outside $S$ with good
+third point. This third point is also outside $S$ by closure.
+Averaging over at most $q-s$ choices provides one new seed
+yielding at least $(1-O(q^{-1/3}))s$ further good points.
+It takes at most $\log q+O(1)$ seeds to reach $3q/5$, since
+$\log(2-O(q^{-1/3}))=1-O(q^{-1/3})$. At that point any good
+point still outside would have a pair of reached neighbours in
+one of its blocks, by the matching of its other points and the
+bound on missing pairs. Hence all good points are reached.
+The minimum degree then forces every remaining point, since
+each of its incident blocks would otherwise have to use a
+different bad neighbour.
+
+Now take $a=9$ and put $t=q/3$. The number of possible cross-part
+pairs is $(q^2-\sum_i q_i^2)/2$, where $q_i$ are the three part
+sizes. Three pairs per block show that the total number missing
+is $O(q\log q)$ and $q_i=t+O(\sqrt{q\log q})$. Use the same
+definition of good points, counting only possible pairs.
+Each good point is in at least $t-O(q^{2/3})$ blocks with both
+other points good.
+
+Begin with one all-good block, using two seeds. Write $x,y,z$
+for the counts of reached good points in the three parts $X,Y,Z$
+after closing. Any two counts differ by $O(q^{2/3})$. For example,
+fix one reached good point of $Z$. All but $O(q^{2/3})$ reached
+good points of $X$ pair with it to give distinct reached good
+points of $Y$, and conversely.
+
+While the maximum of the three counts is below $3t/5$, add seeds
+only in $X$. Each reached good point of $Y$ lies in at least
+$t-x-O(q^{2/3})$ all-good blocks with first point outside the
+closure. Their third points are outside by closure. Average over
+at most $t-x+O(q^{2/3})$ unreached good points of $X$, counting
+also the analogous blocks from reached points of $Z$. No block
+is counted on both sides. A single new seed therefore gains
+at least $(1-O(q^{-1/3}))(y+z)$ further points of $Y,Z$ in total,
+as its incident pairs are disjoint. The same doubling estimate
+gives the claimed cost. Once the maximum reaches $3t/5$, all
+counts exceed $11t/20$ for large $q$. Every good point must then
+be reached by its matching between the other two parts, which
+misses only $O(q^{2/3})$ good points there. Finish by the minimum
+degree as before.
+\end{proof}
+
+\section{Optimizing over all patterns}
+
+Let $F$ consist of $k$ blocks spanning $v\le k+3$ points, using
+only these points as ground set. For any ordering of the points,
+one may take as seeds the points that are not last in any of
+their incident blocks. In a uniform ordering a point of degree
+one needs a seed with probability $2/3$. For degree at least two
+this probability is at most
+\[
+             \int_0^1(1-u^2)^2\,du=8/15 .
+\]
+Indeed give the points independent uniform priorities and condition
+on the point having priority $u$. Two incident blocks use four
+different other points. Thus each point of degree at least two
+saves at least $2/15$ relative to $2/3$. If there are more than
+$20\sqrt k$ such points this already proves the desired upper bound.
+
+Call a point private if its degree is one. Let $i$ count blocks
+with three private points, $b$ count blocks with one or two of them
+and $w$ count the private points on these $b$ blocks. Thus
+$b\le w\le2b$. On the vertices of degree at least two take the
+induced triple system and repeatedly remove vertices of current
+degree below $\delta\sqrt{k}$, with $\delta=1/1000$. Write $p$ for
+the number removed, $C$ for the final system and $q$ for its
+order. We have $p+q\le20\sqrt{k}$.
+
+\begin{lemma}\label{lem:fringe}
+For the same $p,b,C$ one has
+\[
+      \gen(F)\le \frac23v-\frac23q-\frac{p+b}{15}+\gen(C).
+\]
+\end{lemma}
+\begin{proof}
+Use a uniform ordering of \emph{all} points outside $C$,
+placing $C$ first. Each of the $p$ removed vertices has original
+degree at least two. The priority estimate therefore saves
+$2p/15$ in expectation, with the baseline $2/3$ on each private
+point as well. This gives
+$\gen(F)\le 2(v-q)/3+\gen(C)-2p/15$.
+We need some further savings when many blocks are mixed.
+
+Write $b_1,b_2$ for the numbers of mixed blocks with one and
+two private points, respectively. Generate $C$, order the $p$ removed points uniformly and place
+all private points last. Two seeds per isolated block and all
+but one private point on each mixed block suffice. Hence the saving on the latter relative
+to $2w/3$ is $(2b_1+b_2)/3$. Let $r_0,r_1$ count the removed
+points in zero and one blocks, respectively, in the system
+induced on the $p+q$ points before pruning. The removed points
+of induced degree one still cost at most $2/3$ each by the
+priority bound. Those of induced degree zero cost at most one.
+Since $2r_0+r_1\le 2b_1+b_2$, the saving in this order is at least
+\[
+ \frac{2b_1+b_2}3-\frac{r_0}3
+             +\frac{2}{15}(p-r_0-r_1)
+ \ \ge\ \frac{2b_1+b_2}{6}\ \ge\ b/6.
+\]
+Use the better of these two orders, saving at least the mean
+$p/15+b/12$.
+\end{proof}
+
+Every system on $q$ points in the chosen class has at most $q^2/a$
+blocks by counting pairs. Since $i\le v/3\le k/3+1$ and the
+pruning removes at most $\delta\sqrt{k}p$ blocks,
+\begin{equation}\label{eq:capacity}
+       q^2/a\ \ge\ |C|\ \ge\ 2k/3-1-b-\delta\sqrt{k}p .
+\end{equation}
+Here $|C|$ counts blocks. If $q<Q$ then
+$Q-q\le a(1+b+\delta\sqrt{k}p)/Q$. Since
+$a\sqrt{k}/Q\le4$, Lemma~\ref{lem:fringe} gives, for large $k$,
+\begin{equation}\label{eq:budget}
+ \gen(F)\le f_a(k)+O(1)+\gen(C)
+              -(p+b)/30-\tfrac23(q-Q)_+ .
+\end{equation}
+The core has minimum degree at least $(\delta/20)q$ if nonempty.
+Thus $\gen(C)=O(\log k)$ by Lemma~\ref{lem:crude}, also true
+for an empty core. If the combined subtractions in
+\eqref{eq:budget} are at least $\gen(C)$ we are done. Otherwise
+$p+b=O(\log k)$ and $q=Q+O(\log k)$ by \eqref{eq:capacity}.
+In particular $|C|\ge q^2/a-O(q\log q)$, so Lemma~\ref{lem:sharp}
+gives $\gen(C)\le\tfrac12\log k+O(1)$ as required.
+There are only finitely many isomorphism types for fixed $k$.
+Summing the embedding bounds proves the upper part of
+Theorem~\ref{thm:maximum}.
+
+\section{Examples and colourings}
+
+\subsection{The lower bound for each large block count}
+
+Choose $u\in[Q+6,Q+12]$ congruent to $3$ modulo $6$.
+In the general case take a Steiner triple system on $u$ points.
+For completeness, write $u=3s$ with $s$ odd. On
+$\mathbb Z_s\times\mathbb Z_3$ take the vertical triples with a fixed
+first coordinate, together with the triples
+\[
+           (x,j),\ (y,j),\ ((x+y)/2,j+1)
+              \qquad (x\ne y).
+\]
+Each within-level pair is covered exactly once. For a pair in
+successive levels with distinct first coordinates, the missing
+point on the first level is determined by the displayed average.
+The remaining pairs are vertical. In the tripartite case take the
+addition table on $\mathbb Z_{u/3}$, with the three parts disjoint.
+
+Set $l=\lfloor(k+3-u)/3\rfloor$ and $h=k-l$.
+Both examples contain at least $h$ blocks for large $k$, since
+$h\le 2k/3+u/3$ and the counts are $u(u-1)/6$ and $u^2/9$,
+respectively. The examples will serve as fixed templates.
+
+In the general case, by the Ramsey theorem for Steiner systems
+of Ne\v set\v ril and R\"odl \cite{NR}, there is a fixed finite
+linear triple system $J$ such that every $c$-colouring of its
+blocks has a monochromatic copy of the template. Put copies of $J$
+on a ground set of size $m$ such that their vertex sets pairwise
+intersect in at most one point. There can be $\Omega_{k,c}(m^2)$
+copies. Indeed, for $s$ the order of $J$, a greedy selection
+among the $\binom ms$ vertex sets loses at most
+$\binom s2\binom{m-2}{s-2}$ candidates per choice. This produces a
+linear system with that many block-disjoint copies.
+
+In the tripartite case take as $J$ a sufficiently large direct
+power of the template Latin square, using coordinatewise operations.
+By Hales--Jewett \cite{HJ} applied to words on the alphabet of
+cells, every $c$-colouring contains a monochromatic copy of the
+template. Indeed in a combinatorial line the fixed coordinates
+use fixed cells and the wildcard coordinates run through the
+same cell. Each of the row, column and value lists embeds since
+there is a wildcard coordinate. Taking a product with the order-$m$
+cyclic addition table gives $m^2$ cell-disjoint copies of $J$,
+one above each cell of that table.
+
+In either construction some colour contains $\Omega_{k,c}(m^2)$
+block-disjoint copies of the template, so also that many blocks.
+From each such copy take $h$ blocks and add any $l$ other blocks
+of the colour. The span is at most $u+3l\le k+3$, and there are
+at most $\binom kh$ choices of the original set inside a resulting
+$k$-set. This gives $\Omega_{k,c}(m^{2+2l})$ sets with
+$2l=f_a(k)+O(1)$. We address the host orders below.
+
+\subsection{Examples attaining the logarithmic term}
+
+For $d$ tending to infinity use the following parameters, with
+$u$ the number of core vertices, $h$ its number of blocks and
+$r$ the dimension used to find it.
+\[
+\begin{array}{c|ccc}
+ a&u&h&r\\ \hline
+ 6 & 2^d-1 & u(u-1)/6 & d\\
+ 9 & 3\cdot 2^d & u^2/9 & d+2
+\end{array}
+\qquad
+ l=\left\lfloor\frac{h+3-u}{2}\right\rfloor,\quad k=h+l .
+\]
+Then $u+3l\le k+3$, with slack at most one, so
+\[
+     u=Q+O(1),\qquad
+     2l=f_a(k)+O(1),\qquad r=\tfrac12\log k+O(1).
+\]
+Fix $d$ sufficiently large and let the ambient dimension $m$
+tend to infinity. We use the vector space Ramsey theorem of
+Graham, Leeb and Rothschild \cite{GLR}. In any fixed finite
+colouring of the two-dimensional subspaces of $\FF_2^m$ there
+are $\Omega_{r,c}(2^{mr})$ subspaces of dimension $r$ all of
+whose two-dimensional subspaces have the same colour. Indeed
+choose a uniform subspace of a fixed dimension sufficient for
+their theorem, then a uniform $r$-space inside it. The resulting
+$r$-space is uniform by symmetry and has probability bounded below
+of being monochromatic. Counting ordered bases gives
+$\Theta_r(2^{mr})$ such spaces before imposing the colours.
+
+For $a=6$ use the nonzero vectors of $\FF_2^m$ and the triples
+$\{x,y,x+y\}$ with $x,y$ distinct and nonzero. This is a Steiner
+triple system, and its blocks are exactly the sets of nonzero
+points of two-dimensional subspaces. Each monochromatic $r$-space
+gives a distinct monochromatic core of the indicated size.
+
+For $a=9$ take the full addition table on $\FF_2^m$, with three
+different copies for rows, columns and values. Order the vectors
+by their binary integers. Colour each two-dimensional subspace
+by the colour of the cell whose row and column are its smallest
+and second smallest nonzero vectors, respectively. In each
+monochromatic $r$-space $W$ choose a basis in reduced echelon
+form with leading bits in decreasing order of significance.
+Let $x,y$ be its first two vectors and $U$ the span of the
+remaining $d$. For $s\in x+U$ and $t\in y+U$ the order is
+$t<s<s+t$, by the two leading bits. Thus all cells in
+$(y+U)\times(x+U)$ have the same colour. They form a binary
+addition table on $2^d$ rows and as many columns and values.
+The row and column vectors together recover $W$ by taking their
+linear span.
+
+In either case $n=\Theta(2^m)$. One colour supplies
+$\Omega_{d,c}(n^r)$ different cores and has $\Omega_{d,c}(n^2)$
+blocks. For the latter assertion, each block in a core determines
+a two-dimensional subspace inside $W$ and so is in at most
+$O_r(n^{r-2})$ of the selected cores, by passing to the quotient.
+Add any $l$ other blocks of that colour. This costs at most $3l$
+vertices and each resulting set has at most $\binom kh$ possible
+initial cores. Hence the number of monochromatic sets is at least
+$\Omega_{k,c}(n^{r+2l})$.
+
+\subsection{Completing the hosts}
+
+For any sufficiently large admissible target order $n$ in the
+general case, take the preceding example on between $n/5$ and
+$(n-1)/2$ points, using a binary order $2^m-1$ for the logarithmic
+bound. The embedding theorem of Bryant and Horsley \cite{BH}
+puts it in a Steiner triple system on $n$ points.
+
+For a target Latin square of order $N=n/3$, take the constructed
+square of order $s$ with $N/5\le s\le N/2$. Such an order is
+available both among the multiples of the fixed order of $J$
+and among powers of two. Complete the first $s$ rows by using
+$s$ different cyclic shifts of the $N-s$ unused symbols in
+the remaining columns. To add each next row, match columns
+to symbols unused there. The bipartite graph is regular of
+positive degree and has a perfect matching by Hall's theorem.
+Every colouring restricts to the example, and the change in
+order affects only the constant for fixed $k,c$. This proves
+Theorem~\ref{thm:maximum}.
+
+\section{A consequence for near equality}
+
+The estimates give information about the patterns responsible
+for very large counts. Fix $A>0$. If a pattern on $v\le k+3$
+vertices with $k$ blocks has generating number at least
+$f_a(k)+\frac12\log k-A$, then as $k\to\infty$ it has
+\[
+    q=Q+O_A(1),\quad b+p=O_A(1),\quad
+    v=k+O_A(1),\quad i=(k-Q)/3+O_A(1).
+\]
+Indeed the proof first puts us in the near-complete case of
+Lemma~\ref{lem:sharp}, since the target exceeds $f_a(k)+O(1)$
+for large $k$. Use that lemma again in \eqref{eq:budget}, retaining
+the additional saving $2(k+3-v)/3$ from Lemma~\ref{lem:fringe}.
+Both subtractions and this additional saving are then bounded.
+Equation~\eqref{eq:capacity} bounds $Q-q$, and $v=q+p+w+3i$
+finishes the argument. In particular $C$ misses only $O_A(q)$
+possible pairs in the general case, or cross-part pairs in the
+tripartite case. This is a statement about one pattern, without
+a stability assertion for the ambient host.
+
+\small
+\begin{thebibliography}{9}
+\setlength{\itemsep}{1pt}
+\bibitem{BH}
+D.~Bryant and D.~Horsley,
+\emph{A proof of Lindner's conjecture on embeddings of partial Steiner
+triple systems}, J. Combin. Des. 17 (2009), 63--89.
+See also \href{https://arxiv.org/abs/1911.02196}{arXiv:1911.02196},
+Section 1.
+\bibitem{GLR}
+R.~L. Graham, K.~Leeb and B.~L. Rothschild,
+\href{https://fanchung.ucsd.edu/ron/papers/72_09_ramsey_categories.pdf}
+{Ramsey's theorem for a class of categories},
+\emph{Adv. Math.} \textbf{8} (1972), 417--433.
+Errata, \emph{Adv. Math.} \textbf{10} (1973), 326--327.
+\bibitem{HO}
+D.~Heinlein and P.~R.~J. \"Osterg{\aa}rd,
+\emph{Algorithms and complexity for counting configurations in
+Steiner triple systems},
+\href{https://arxiv.org/abs/2110.00320}{arXiv:2110.00320}.
+\bibitem{HJ}
+D.~H.~J. Polymath, \emph{A new proof of the density Hales--Jewett theorem},
+\href{https://arxiv.org/abs/0910.3926}{arXiv:0910.3926}, Theorem 1.4.
+\bibitem{NR}
+J.~Ne\v set\v ril and V.~R\"odl,
+\emph{Strong Ramsey theorems for Steiner systems},
+Trans. Amer. Math. Soc. 303 (1987), 183--192.
+See also Bhat, Ne\v set\v ril, Reiher and R\"odl,
+\href{https://arxiv.org/abs/1607.02792}{arXiv:1607.02792}, Theorem 1.5.
+\end{thebibliography}
+\end{document}

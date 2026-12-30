@@ -1,0 +1,184 @@
+\subsection{Avoiding the computer search through thirteen blocks}\label{sec:analytic}
+
+Here we give a separate proof of the gap in Lemma~\ref{lem:strict}
+for $k\le13$. It uses Lemmas~\ref{lem:fan} and \ref{lem:envelope}
+but none of the search results. The case $k\le9$ follows at once
+from Lemma~\ref{lem:fan}. We will work with $10\le k\le13$.
+
+For a recipient, put $v=p+3$ and form the graph $G$ on its $v$
+internal points with edges all pairs covered by its blocks. It has
+$m+2p$ edges. Write $s_i$ for the number of internal blocks at $i$,
+$d_i$ for the total block degree there, and $b_i$ for the degree
+in the missing graph $B=\overline G$. Since the $p$ internal blocks
+span all $p+3$ internal points, we have
+\[
+ s_i\ge1,\qquad d_i\ge2,\qquad
+ d_i+s_i+b_i=v-1,\qquad \sum_i d_i=2m+p .
+\]
+Let $A_0,L_0$ count all angles and loose triangles in the family,
+including those outside $K$. Write $h=|E(B)|$ and
+$f(B)=\sum_i b_i(b_i-1)/2-\#\{\mbox{triangles of }B\}$.
+Then
+\begin{equation}\label{eq:internal}
+ A_0=\sum_i\binom{d_i}2,\qquad
+ L_0=\binom v3-p-h(v-2)+f(B).
+\end{equation}
+Indeed a triangle of $G$ either comes from one internal block or
+determines a loose triangle by pair coverage. The formula for $L_0$
+is inclusion--exclusion on the missing pairs.
+
+\begin{lemma}\label{lem:positivefull}
+For each recipient with $m\le12$ one has $2A_0-3L_0>0$.
+More precisely the following bounds hold.
+\[
+\begin{array}{rrrrrrr}
+\toprule
+m&p&h& A_0\ \mbox{at least}& f(B)\ \mbox{at most}&
+ L_0\ \mbox{at most}& x\ \mbox{at most}\\
+\midrule
+9&3&0&27&0&17&3\\
+10&4&3&30&3&19&8\\
+11&4&2&36&1&22&9\\
+11&5&7&33&12&21&15\\
+12&4&1&42&0&26&15\\
+12&5&6&39&9&24&19\\
+12&6&12&36&30&24&21\\
+\bottomrule
+\end{array}
+\]
+In the third row $x\le8$ if $E>0$. The last row cannot attain
+both the lower bound on $A_0$ and the upper bound on $L_0$.
+\end{lemma}
+\begin{proof}
+The parameter pairs follow from Lemma~\ref{lem:fan}, and the lower
+bounds on $A_0$ by balancing the $v$ integers of sum $2m+p$.
+For the missing graph use $f(B)\le\binom h2$. More precisely,
+deleting a vertex of degree $b$ increases the bound obtainable
+from the remaining graph by at most
+\begin{equation}\label{eq:delete}
+ \binom b2+(h-b).
+\end{equation}
+The exact increment is $\binom b2$ plus the number of remaining
+edges touching its neighbourhood, since an edge with both ends
+there forms a triangle with the deleted vertex.
+
+For $p=5$ the maximum missing degree is at most four.
+For $h=6$ a degree-four deletion gives $6+2+1=9$.
+A degree-three deletion gives $3+3+3=9$ if the maximum is three.
+For $h=7$ a degree-four deletion gives $6+3+3=12$.
+If the maximum is three, delete such a vertex. The remaining four
+edges have at most five intersecting pairs, as four pairwise
+intersecting edges would form a star. This gives $3+4+5=12$.
+Maximum degree at most two gives $f(B)\le h$.
+
+For $p=6$ there are twelve missing edges and the maximum missing
+degree is at most five. If it is five, delete a vertex of degree
+five. On the remaining seven edges the bound is at most thirteen
+by another such deletion or the preceding seven-edge estimate.
+Thus $f(B)\le10+7+13=30$. A missing degree of five forces $d_i=2$,
+so in this case $A_0>36$. Maximum degree at most three gives
+$f(B)\le 2h$. For maximum degree four a deletion leaves eight edges
+with bound at most sixteen. Indeed a further degree-four deletion
+gives $6+4+6=16$, and for maximum degree three the bound $2\cdot8$
+is strict since the degree sum sixteen is not divisible by three.
+This gives $f(B)\le6+8+16=30$.
+
+If equality holds in the last calculation the final four edges
+are a star, and each deletion was of a vertex of degree four.
+The three successive centres are independent since their degrees
+remain four until deletion. Equality in \eqref{eq:delete} forces the
+four leaves of the last star to be neighbours of both earlier
+centres. Thus the missing graph is $K_{3,4}$ and two isolated
+points. If also $A_0=36$, every $d_i$ is three or four. Each isolated
+point of $B$ then has $s_i\ge4$. But two points together belong
+to at most $p+1=7$ internal blocks counted with multiplicity,
+by linearity. This excludes simultaneous equality.
+Equation~\eqref{eq:internal} now gives the claimed strict deficit.
+
+To bound $x=A_0-A$, recall $A\ge3(m-1)+E$. In the first row
+the three internal triples form a loose triangle, since they span
+six points. The graph $G$ is complete, giving $A_0=27$.
+For $p=5,6$ maximize $A_0$ for the given sum
+and $2\le d_i\le v-2$ by placing all but at most one entry at
+the endpoints. This gives respectively $45,52,54$ for the rows
+$(11,5),(12,5),(12,6)$. The same bound for $(12,4)$ gives $48$.
+
+For $p=4$ on seven points, first fill in the missing pairs with
+private blocks. The degree sequence $(s_i)$ has four-block degree
+sum twelve, minimum one and maximum three. If there is a three,
+the three blocks through that point cover all seven points and
+the fourth meets each at one point. Thus the sequence is
+$3,2,2,2,1,1,1$ and every possible missing pair has $s_i+s_j\le3$,
+since the three degree-two points lie on the fourth block.
+Otherwise the sequence is $2,2,2,2,2,1,1$. The filled angle counts
+are $51$ and $50$ respectively, using $d_i=6-s_i$.
+Deleting $h$ private blocks reduces these counts by at least
+$7h-\binom h2$ and $6h-\binom h2$ respectively. Indeed the initial
+loss for a pair is $10-s_i-s_j$ and each pair of deletions can
+reduce the loss by at most one. For $h=3,2$ this gives
+$A_0\le35,39$, respectively. Subtracting $A$ proves the remaining
+bounds on $x$.
+\end{proof}
+
+\begin{proof}[Search-free proof of Lemma~\ref{lem:strict} for $k\le13$]
+The full deficit in Lemma~\ref{lem:positivefull} implies $x>0$
+for every recipient. Consider two recipients with block families
+$H_1,H_2$, $m_1\le m_2$. Their union has at least $k$ blocks.
+Otherwise at most $12-m_2$ blocks of $H_1$ are absent from $H_2$.
+For $m_2=10,11,12$ this leaves at least $9,16,24$ angles of the
+first component in $H_2$, respectively. Indeed we start with at least $3(m_1-1)$ angles.
+The first deletion loses at most $m_1-1$, the second at most $m_1-2$. Each bound exceeds $x_2$. If both sizes are nine,
+their intersection has at least six blocks and is tight by
+Lemma~\ref{lem:envelope} and inclusion--exclusion as in the
+overlap argument. A tight family of $u\ge6$ triples has at least
+$3u-9\ge9$ angles, by $\binom d2\ge2d-3$ applied at each point.
+It cannot have at most three angles outside each of two disjoint
+components.
+
+A shared angle is therefore outside both components by exploration.
+Retain in each family only the shared pair and the internal triples.
+As in \eqref{eq:join}, both retained families span their size plus
+three points, by the private points and Lemma~\ref{lem:glue}.
+Their union spans at most its size plus three points, and if
+necessary it can be filled from the two families at unit cost.
+Hence $k<p_1+p_2+2$, which is impossible if either excess is
+positive, since $p_i\le k-7-E_i$ and $k\le13$. For zero excesses
+the only possibility is $k=13$, $p_1=p_2=6$, with the two shared
+blocks private in both families and fourteen retained blocks.
+The private point on the first shared block must differ between the
+families, as deleting that block otherwise gives a counted set.
+Thus no angle is shared more than twice.
+
+As before, distribute each donor component's deficit per angle, ignoring
+$o(n^3)$ exceptional angles and the boundedly many requests per
+exception. Give nine tenths of each available amount to its
+recipients, splitting if necessary. This gives every zero recipient
+a fixed positive gain. For $E>0$ with $m=k-1$, all components
+meeting $X(K)$ already lie inside $X(K)$, since no new block can
+meet the family twice. Their total deficit is
+$2A_0-3L_0+E\ge1+E$, so the transfer exceeds $E\le2$.
+
+The only other positive case has $m=11,k=13,p=4,E=1$ and $x\le8$.
+Here $x\ge4$ as $2A_0-3L_0\ge6$ and each extra angle contributes
+at most two to the deficit. A donor on $u$ blocks with $a$ angles,
+$t$ of them in $X(K)$, has at most one block outside $\mathcal H_K$.
+Indeed exploring from a shared angle would otherwise give a
+counted thirteen-set at the second new block. Thus
+\[
+ 2u-3\le a\le\min\{\tbinom u2,t+u-1\}.
+\]
+Each insertion supplies at least two angles, giving the lower
+bound. The $t$ angles receive at least $t(3(u-1)-a)/a$ in total
+by Lemma~\ref{lem:triangles}. The minima below follow by taking
+$2\le u\le t+2$ and the largest allowed $a$ for each feasible $u$.
+\[
+\begin{array}{c|rrrrrrrr}
+ t&1&2&3&4&5&6&7&8\\ \hline
+ \min &1&8/5&3/2&2&5/3&6/5&7/5&16/13
+\end{array}
+\]
+If any $t\ge2$ its transfer is at least $(9/10)(6/5)>1$.
+Otherwise at least four donors contribute $9/10$ each. In every
+case the donors keep a positive fraction, and the same bounded-size
+argument gives the uniform gap.
+\end{proof}

@@ -1,0 +1,430 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.1in]{geometry}
+\usepackage{amsmath,amsthm,amssymb,booktabs,microtype}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\E}{\mathbb E}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\B}{\mathcal B}
+\newcommand{\A}{\mathcal A}
+\title{Counting configurations in partial Latin squares\\with approximate additive structure}
+\author{Local research draft}
+\date{Unrefereed working version}
+\begin{document}
+\maketitle
+\begin{abstract}
+\normalsize
+We consider a partial Latin square of positive density whose rows
+extend individually to permutations with small mean commutation
+error. For any fixed number of colours and fixed $k\ge4$ we obtain
+$\Omega(n^q)$ monochromatic $k$-sets of
+cells, where $q=1+\lfloor(k+6)/4\rfloor$, spanning at most $k+3$ vertices in the associated triple
+system. A second bound counts $\Omega(n^3)$ monochromatic $h$-sets
+on at most $4\lceil\sqrt h\rceil-1$ vertices. It yields an exponent
+of at least $2k/3-O(\sqrt k)$ for the first question. The hypotheses
+can be restricted to agreement of transitions at a single column.
+The arguments use density Hales--Jewett and a finite array indexed
+by exponent vectors. The counts also follow from approximate labels in a
+metric abelian group with separation in just one part. In exponent
+two we obtain monochromatic copies of every fixed binary addition table.
+\end{abstract}
+
+\section{Statements}
+
+Let $S,X,Y$ be three sets of order $n$. An occupied cell $(s,x)$
+has value $P_s x\in Y$. There are no repeated values within a row
+or column. A configuration is an unordered set of occupied cells.
+Its span counts distinct rows, columns and values separately, as
+in the tripartite linear triple system of edges $(s,x,P_s x)$.
+Colours are assigned to occupied cells. Write $d$ for normalized
+Hamming distance on permutations.
+
+\begin{theorem}\label{thm:main}
+Fix $0<\kappa\le1$, $c\ge1$ colours and an integer $k\ge4$.
+There are $\epsilon,\gamma>0$ and $n_0$ depending only on these
+parameters with the following property. Identify $Y$ with $X$ by a
+bijection. Suppose at least $\kappa n^2$ cells are occupied and
+each row has a permutation extension $T_s$ of $P_s$ satisfying
+\[
+             \Delta=\E_{s,t}d(T_sT_t,T_tT_s)\le\epsilon .
+\]
+Then every $c$-colouring for $n\ge n_0$ has at least
+$\gamma n^{1+\lfloor(k+6)/4\rfloor}$ monochromatic $k$-sets of
+span at most $k+3$. For every $2\le h\le k$ there are also at least
+$\gamma n^3$ monochromatic $h$-sets of span at most
+$4\lceil\sqrt h\rceil-1$.
+
+Consequently, for any integer $l\ge0$ with $h=k-l\ge2$ and
+\begin{equation}\label{eq:padding}
+           4\lceil\sqrt h\rceil-1+3l\le k+3 ,
+\end{equation}
+one can also use the lower bound $\gamma n^{3+2l}$ for the
+$k$-sets of span at most $k+3$, decreasing $\gamma$ if necessary.
+\end{theorem}
+
+For example, for all sufficiently large fixed $k$ one may take
+$l=\lfloor(k+4-4\lceil\sqrt k\rceil)/3\rfloor$.
+The constants can deteriorate with $k$. We do not require the
+permutation extensions to form a Latin square in the unoccupied cells.
+
+\begin{corollary}[Agreement at one column]\label{cor:anchor}
+It suffices that for some $a\in X$ there are permutations $V_b$ of
+$Y$ indexed by $b\in X$ with
+\[
+ \#\{(s,b): P_sa,\ P_sb\mbox{ defined},\ P_sb=V_bP_sa\}
+ \ge\kappa n^2,\qquad
+ \E_{b,b'}d(V_bV_{b'},V_{b'}V_b)\le\epsilon .
+\]
+\end{corollary}
+\begin{proof}
+Retain the displayed agreements. Regard the cell $(s,b)$ as
+$(b,P_sa)$ with the same value and colour. The change of row label
+$s\mapsto P_sa$ is injective where defined. After transposing,
+the new array is partial Latin with row extensions $V_b$. This
+operation preserves the span and is injective on configurations,
+so Theorem~\ref{thm:main} applies.
+\end{proof}
+
+\paragraph{Context and provenance.}
+Nenadov, Sudakov and Tyomkyn \cite{NST} and Long \cite{Long} proved
+existence results in group multiplication tables. In particular
+Long gives configurations of span $O(\sqrt h)$ in dense subsets of
+such tables. Our assumptions include addition tables of abelian
+groups, whose translations commute. We make no assertion that
+general nonabelian tables, or arbitrary partial Latin squares,
+satisfy our extension hypothesis. The four-cell input, the change
+of coordinates at one column and the smoothing argument originate
+in the parallel local note \cite{Anchor}. We give all details
+needed here. The use of several independent directions per coordinate
+will produce many simultaneous identities, including ones involving
+repeated powers. The external combinatorial theorem is density
+Hales--Jewett \cite[Theorem 1.4]{DHJ}.
+
+\section{An array with additive labels}
+
+Pass to one largest colour class, of density at least $\kappa/c$.
+Set $\alpha=\kappa/(2c)$. Discard all cells of columns with fewer
+than $\alpha n$ cells of this colour. Write $G_s(x)$ for the remaining
+indicator. Its mean is at least $\alpha$. Every column $a$ with
+$I(a)=\{s:G_s(a)=1\}$ nonempty has $|I(a)|\ge\alpha n$.
+All the counts below use only this retained set.
+
+For positive integers $D,L$, let $\B=\{0,\ldots,L\}^D$ and let
+$e_i$ be the $i$th standard unit vector for $1\le i\le D$.
+\begin{lemma}\label{lem:array}
+For $D,L$ fixed, sufficiently small $\Delta$ and sufficiently large
+$n$, there are arrays of retained cells
+\[
+                  (s_u,b_v),\qquad u,v\in\B,
+\]
+in which
+\begin{equation}\label{eq:sum}
+                 P_{s_u}b_v=P_{s_{u'}}b_{v'}
+                 \quad\mbox{whenever } u+v=u'+v'.
+\end{equation}
+The columns $b_0,b_{e_1},\ldots,b_{e_D}$ are distinct, and the same
+holds for the corresponding rows. Moreover the arrays realize
+$\Omega(n^{D+2})$ different tuples
+$(s_0,b_0,b_{e_1},\ldots,b_{e_D})$.
+\end{lemma}
+
+\subsection{Smoothing and marking}
+
+Use the self-adjoint Markov operator $M$ which idles with probability
+one half and otherwise applies a uniform $T_s$ or its inverse with
+equal probabilities. It has spectrum in $[0,1]$. For $0\le f\le1$,
+$g=M^h f$ and uniform $i\in S$, in normalized norms,
+\[
+ \E_i\|g\circ T_i-g\|_2^2=4\langle g,(I-M)g\rangle
+                    \le \frac4{2h+1}.
+\]
+Indeed $t^{2h}(1-t)\le 1/(2h+1)$ for $0\le t\le1$.
+For any product of $r$ generators, each marginally uniform, the
+expected norm difference is at most $2r/\sqrt{2h+1}$, by telescoping
+and invariance of the norm under permutations. This applies also
+to repeated factors.
+
+Choose a word length $m$ sufficient for density Hales--Jewett on
+$\B\times\B$ at density $\alpha^2/4$. Choose a fixed smoothing time
+$h$ so large that
+\begin{equation}\label{eq:smooth}
+      \alpha^{-(mD+1)}\,\frac{2(mDL+1)}{\sqrt{2h+1}}\le\alpha^2/2 .
+\end{equation}
+Here $h$ is local to the array proof. Draw uniform independent
+$a,z\in X$, ignoring inactive $a$ without renormalizing the mass.
+Given active $a$, draw $i_0$ and the $mD$ indices $i_{jt}$ for
+$1\le j\le m$, $1\le t\le D$ independently uniformly from $I(a)$.
+Let $W$ be an independent walk of $h$ steps, writing $T_W$ for
+its product. For a word $\mathbf u=(u_1,\ldots,u_m)\in\B^m$ put
+\[
+ U(\mathbf u)=\prod_{j,t} T_{i_{jt}}^{(u_j)_t},\qquad
+ z_{\mathbf u}=U(\mathbf u)z,\qquad
+ b_{\mathbf v}=T_W U(\mathbf v)T_{i_0}a ,
+\]
+using a fixed order of the factors. If $s_{\mathbf u}\in I(a)$ with
+$T_{s_{\mathbf u}}a=z_{\mathbf u}$ exists, it is unique.
+Mark the word $(\mathbf u,\mathbf v)$ if this label exists and
+$G_{s_{\mathbf u}}(b_{\mathbf v})=1$.
+
+For each word the marked mass is at least $\alpha^2/2$. Indeed,
+integrating first over $z$ and the walk, the conditional mass given
+active $a$ and the indices is
+\[
+          \E_s G_s(a)(M^hG_s)(U(\mathbf v)T_{i_0}a).
+\]
+Replacing the argument by $a$ costs at most the left side of
+\eqref{eq:smooth} in integrated absolute error. To see this,
+bound the conditional density of the indices relative to independent
+uniform choices on $S$ by $\alpha^{-(mD+1)}$, include all $a$ in
+the error bound, and apply Cauchy--Schwarz and the norm estimate.
+The resulting average $\E_s\langle G_s,M^hG_s\rangle$ is at least
+$\alpha^2$, by positivity on the orthogonal complement of the
+constants and Jensen's inequality.
+
+With mass at least $\alpha^2/4$ at least a fraction $\alpha^2/4$
+of the words are marked. In each such sample there is a marked
+combinatorial line. It has a nonempty wildcard set $J\subseteq[m]$
+and fixed letters elsewhere. Substitute a common pair $(u,v)$ at all
+wildcard positions, and abbreviate the resulting labels to $s_u,b_v$.
+
+\subsection{Reordering and multiplicity}
+
+Fix a prospective line before examining any marks. Outside an error
+of mass $O_{\alpha,m,D,L,h}(\Delta)$, whenever the indicated label
+exists we have
+\begin{equation}\label{eq:reorder}
+ T_{s_{\mathbf u}}b_{\mathbf v}
+   =T_W U(\mathbf v)T_{i_0}U(\mathbf u)z .
+\end{equation}
+For an adjacent swap of signed generators with independent
+uniform indices, the mean normalized Hamming cost is $\Delta$,
+by bi-invariance. A repeated occurrence of the same index variable
+commutes with itself and its inverse. Surrounding products may
+depend on the indices since common left and right multiplication
+preserves the distance. For \eqref{eq:reorder}, commute $T_{s_{\mathbf u}}$
+to the right and use $T_{s_{\mathbf u}}a=U(\mathbf u)z$.
+Conditional on $a$, the sampled indices and $W$, each possible
+$s_{\mathbf u}$ has mass at most $1/n$ over $z$. Thus in bounding
+failure of the swaps at $a$ one may sum over an independent
+uniform index in place of that label. Bound the tilted index laws
+as in \eqref{eq:smooth}, then average over uniform $a$.
+
+The products on the right of \eqref{eq:reorder} for two positions
+on the line with equal vector sums have identical multisets of
+indexed factors. This holds separately at every wildcard coordinate.
+Reorder one to the other, now testing at uniform $z$, with the
+same type of error. This gives \eqref{eq:sum} on marked lines.
+
+Fix $j\in J$. In the product for $b_{e_t}$, move its single
+factor $T_{i_{jt}}$ to the rightmost position. Testing at $a$ as
+above gives, apart from the same type of error,
+\[
+                     b_{e_t}=Q_t T_{i_{jt}}a .
+\]
+Here $Q_t$ is independent of all $i_{jt'}$ at this particular $j$,
+given $a$, the other coordinates, the walk and $i_0$. With these
+identities imposed, the mass of any prescribed tuple
+$(s_0,b_0,b_{e_1},\dots,b_{e_D})$ is at most
+\[
+                        n^{-1}(\alpha n)^{-(D+1)} .
+\]
+The row costs at most $1/n$ over $z$. The column $b_0$ costs at
+most $1/(\alpha n)$ over $i_0$, since the images of $a$ under
+the active labels are distinct. After fixing $i_0$, each remaining
+column costs at most $1/(\alpha n)$ independently over its own
+$i_{jt}$. We have estimated necessary conditions in the original
+sampling law. No independence after choosing a marked line is used.
+
+Summing this bound over tuples with a repeated column costs $O(1/n)$.
+Distinct columns imply distinct corresponding rows by \eqref{eq:sum}
+and injectivity. There are boundedly many prospective lines and
+swaps, with all bounds fixed before choosing $\Delta$ and $n$.
+Their combined error is less than $\alpha^2/8$ for sufficiently
+small $\Delta$ and large $n$. The union bound over the lines
+and the tuple mass estimate prove Lemma~\ref{lem:array}.
+
+\section{Configurations in the array}
+
+\subsection{Off-diagonal pairs}
+
+Write $q=\lfloor(k+6)/4\rfloor$. Use Lemma~\ref{lem:array} with
+$D=q-1$, $L=2$, except that for $k=5$ use $D=2$. Call the
+ordinary indices $0,e_1,\ldots,e_D$.
+An unordered pair of ordinary indices gives two transposed
+off-diagonal cells with identical value. Thus $b$ such pairs on
+$q$ indices with $a$ diagonal cells use at most $2q+b+a$ points
+for $2b+a$ cells. For $k=4$ use the whole two-by-two square.
+For $6\le k\le9$ use the three pairs on three indices and $k-6$
+diagonals. For $k\ge10$ take $b=\lfloor k/2\rfloor$ pairs spanning
+all $q$ indices and $a=k-2b$ diagonals. This is possible since
+\[
+              q\le 2q-3\le b\le 2q-2\le\binom q2 .
+\]
+Start with the pairs of a cycle, then add arbitrary other pairs.
+The span bound follows from $2q\le b+3$ in each case with $k\ne5$.
+Both $s_0$ and all $q$ ordinary columns appear. A given unordered
+set determines them up to boundedly many choices, proving the
+first count for these sizes.
+
+For $k=5$ start with the whole square on indices $0,e_1$.
+We have $P_{s_{2e_1}} b_0=P_{s_{e_1}} b_{e_1}$.
+The row $s_{2e_1}$ cannot be $s_{e_1}$ by row injectivity.
+If it is new, add the cell $(s_{2e_1},b_0)$ at a cost of one
+point. If it equals $s_0$, the initial square has equal diagonals
+as well as equal off-diagonals and spans just six points. Add
+$(s_{e_2},b_0)$ at a cost of at most two points. The resulting
+set always uses $s_0,b_0,b_{e_1}$, so forgetting $b_{e_2}$ loses
+at most a factor $n$ in the number of tuples. This proves the
+cubic count.
+
+\subsection{A short list with few sums}
+
+We give details to accommodate collisions of higher powers in
+the array. For $t\ge2$ take $D=t$, $L=4t$ and set $c_u=P_{s_u}b_0$
+for $u\in\B$. For $u,v,u+v\in\B$ one has $P_{s_u} b_v=c_{u+v}$.
+Equality $c_u=c_{u'}$ is equivalent to equality of the corresponding
+rows and also to equality of the corresponding columns. Thus
+\begin{equation}\label{eq:cancel}
+ c_{u+w}=c_{u'+w}\quad\Longleftrightarrow\quad c_u=c_{u'}
+\end{equation}
+whenever the arguments lie in the box. In particular, sums of
+two representatives depend only on their two labels whenever all
+mixed sums used for substitution are in the box.
+
+\begin{lemma}\label{lem:small}
+There is a list of $t$ vectors starting with $0,e_1$, with distinct
+labels $c_u$, for which the sums of two vectors in the list give
+at most $2t-1$ distinct labels.
+\end{lemma}
+\begin{proof}
+Begin with the list $A=(0)$. Maintain the following properties.
+The labels on $A$ are distinct and closed under pair sums in the
+sense that $c_{a+b}$ for $a,b\in A$ is represented in $A$.
+Every initial segment of length $s$ has at most $2s-1$ sum labels.
+Stop when a segment of length $t$ has been constructed, without
+requiring the last segment to be closed.
+
+While $a=|A|<t$, take an unused unit direction $e$ with $c_e$
+outside the labels of $A$, using $e_1$ first. There is such a
+direction since the $t+1$ initial labels are distinct and every
+previously used direction is in $A$. Form successive translated
+lists $A+je$ for $j=0,1,\dots,\lceil t/a\rceil-1$.
+Each has $a$ distinct labels by \eqref{eq:cancel}. The first
+translate meeting any preceding translate coincides in labels
+with the original list. Indeed a collision gives, by cancellation,
+$c_{x+de}=c_y$ with $x,y\in A$ and $d$ the difference of the two
+indices. Adding each $z\in A$ gives $c_{x+z+de}=c_{y+z}$.
+The labels of $x+z$ and of $y+z$ each run through all those of $A$
+by closure and injectivity. Hence the translate by $de$ has exactly
+the labels of $A$, and at the first collision $d$ must be the
+current index. In particular $c_{de}=c_w$ for some $w\in A$,
+which need not be zero.
+
+If there is a first collision before reaching the desired length,
+concatenate the $d$ preceding lists. They give a larger closed
+list. Indeed, for $x,y\in A$ first replace $x+y$ by its
+representative $z\in A$. For a sum index $d\le j\le 2d-2$,
+\eqref{eq:cancel} gives
+$c_{z+je}=c_{z+w+(j-d)e}$, and $z+w$ again has a representative in
+$A$. If no collision occurs, take the first $t$
+entries and stop. All representatives have coordinates at most
+$t$, and the substitutions and reductions just used have coordinates
+at most $4t$.
+
+For an initial segment of length $s=ba+r$ with $0\le r<a$,
+the sums when $r=0$ occupy at most $(2b-1)a\le2s-1$ labels.
+When $r>0$, all sums except those within the last partial translate
+use at most $2ba$ labels by closure of $A$. The remaining ones
+use at most $2r-1$ by the previous initial-segment property and
+translation. This proves the induction. Every completed stage
+at least doubles the length, since $c_e$ was outside the old list.
+\end{proof}
+
+\begin{proof}[Completion of Theorem~\ref{thm:main}]
+For $2\le h\le k$ put $t=\lceil\sqrt h\rceil$.
+The square on the list of Lemma~\ref{lem:small} has $t^2$ cells
+and span at most $4t-1$. Select any $h$ cells including
+$(s_0,b_0)$ and $(s_0,b_{e_1})$. The array count gives
+$\Omega(n^3)$ choices of the triple $(s_0,b_0,b_{e_1})$ even
+after all other coordinates are forgotten. Each selected set
+accounts for boundedly many such triples.
+Finally add $l=k-h$ arbitrary other retained cells. There are
+$\Omega(n^{2l})$ choices for each initial set, since the retained
+colour class has density at least $\alpha$. Each final set arises
+from at most $\binom kh$ initial sets and the span grows by at
+most $3l$. Apply \eqref{eq:padding} and take the minimum of the
+finitely many required tolerances and constants.
+\end{proof}
+
+\input{metric}
+
+\section{Structured Steiner systems}
+
+\begin{corollary}
+Fix $2\le t<r$, $c,k,\kappa$ as in Theorem~\ref{thm:main}. Consider
+partial $S(t,r,n)$ systems, in which every $t$-set belongs to at most
+one block. Suppose that for $\Omega(n^{t-2})$ sets $R$ of $t-2$
+points the following holds. In the link at $R$, select a subfamily
+of blocks and one triple from each selected block, so that the
+triples form a partial Latin square on three disjoint parts of
+equal order $N=\Omega(n)$. Require the extension hypothesis
+of Theorem~\ref{thm:main}, including density, the agreement
+hypothesis of Corollary~\ref{cor:anchor}, or the label hypothesis of
+Theorem~\ref{thm:metric} including density, with the corresponding
+tolerance in each square.
+
+Then every $c$-colouring of the blocks has
+$\Omega(n^{t-1+\lfloor(k+6)/4\rfloor})$ monochromatic $k$-sets
+of blocks of span at most $(r-t)k+t+1$. The exponent may also
+be replaced by $t+1+2l$ whenever \eqref{eq:padding} holds with
+$h=k-l\ge2$.
+\end{corollary}
+\begin{proof}
+Delete $R$ from each block containing it. These link blocks have
+size $a=r-t+2$ and form a linear system. The chosen triples inherit
+the colours of different blocks and each $k$-set lifts injectively
+within the link. Restoring the omitted points and $R$ costs at
+most $(a-3)k+t-2$ points, giving the asserted span. In the link
+the $k$ blocks span at most $(a-2)k+3$. A common point would give
+exactly $(a-1)k+1$ points by linearity, too many. Thus the original
+intersection is precisely $R$, so no set is counted at two links.
+\end{proof}
+
+For instance, on $\mathbb F_3^d$ take all triples of distinct
+points with sum zero. Each pair of distinct points determines a
+unique third point distinct from both. The triples crossing the
+three classes of the first coordinate form an addition table on
+$\mathbb F_3^{d-1}$ after negating the remaining coordinates in
+the third class. Translations commute, so the conclusions hold
+for this family of Steiner triple systems for every fixed $c,k$.
+The link hypothesis is an additional condition. The argument
+does not establish these counts for arbitrary Steiner systems.
+
+\begin{thebibliography}{9}
+\bibitem{Anchor}
+Parallel local BES research project,
+\emph{A single-step overlap obstruction for arbitrary partial Latin
+squares}, unpublished working note, \emph{commuting-overlap.md},
+research log \S12.132.
+\bibitem{Metric}
+Parallel local BES research project, \emph{Approximate abelian labels
+on dense partial Latin squares}, unpublished working note,
+\emph{binary-labels.md}, research log \S\S12.136, 12.138.
+\bibitem{CS}
+E.~Croot and O.~Sisask,
+\emph{A probabilistic technique for finding almost-periods of convolutions},
+\href{https://arxiv.org/abs/1003.2978}{arXiv:1003.2978}.
+\bibitem{Long}
+J.~Long, \emph{A note on the Brown--Erd\H os--S\'os conjecture in groups},
+\href{https://arxiv.org/abs/1902.07693}{arXiv:1902.07693}.
+\bibitem{NST}
+R.~Nenadov, B.~Sudakov and M.~Tyomkyn,
+\emph{Proof of the Brown--Erd\H os--S\'os conjecture in groups},
+\href{https://arxiv.org/abs/1902.07614}{arXiv:1902.07614}.
+\bibitem{DHJ}
+D.~H.~J. Polymath, \emph{A new proof of the density Hales--Jewett theorem},
+\href{https://arxiv.org/abs/0910.3926}{arXiv:0910.3926}.
+\end{thebibliography}
+\end{document}

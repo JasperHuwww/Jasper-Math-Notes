@@ -1,0 +1,265 @@
+\section{More than four edges}\label{sec:many}
+
+Write $N_{r,k}$ for the number of unordered sets of $k$ distinct blocks
+on at most $(r-2)k+3$ points, so that $N_{r,4}=N_r$. Fix $k\ge4$.
+An angle with $k-2$ joining pairs already gives one such set. The simple
+local bound $j\le k-3$ outside exceptional angles therefore extends the
+argument, but one can lower the average cost of the joining pairs. We use
+the bow-tie graph of Shapira and Tyomkyn \cite{ST}. The growth of large
+components is also used in Lemma 8 of Keevash and Long \cite{KL}.
+We give the details to keep track of the number of witnesses and the
+effect of overlaps when gluing small components.
+
+\begin{theorem}\label{thm:many}
+Let $q=r-1$, and put
+\[
+ \tau_{r,k}=\min\left(3-\frac6{k-1},\frac{3r}{r+1}\right),\qquad C_k=\frac{k-3}{2(q-1)},\qquad
+ B_{r,k}=\frac{\min(1,C_k)+\tau_{r,k}/q}{r}.
+\]
+For fixed $r\ge3$, $k\ge4$ we have
+\[
+ N_{r,k}(H)=o(n^3)\quad\Longrightarrow\quad
+ \rho(H)\le B_{r,k}+o(1).
+\]
+In particular, for fixed $2\le t<r$, $a=r-t+2$ and $c B_{a,k}<1$,
+every $c$-colouring of a partial $S(t,r,n)$ covering at least
+$1-\eta$ of the $t$-sets, for sufficiently small fixed $\eta>0$,
+has $\Omega(n^{t+1})$ monochromatic $k$-block sets spanning at most
+$(r-t)k+t+1$ points. Their common intersection can be required to have
+size $t-2$.
+\end{theorem}
+
+For example, $B_{5,5}=17/120<1/7$. Thus for seven colours on
+$S(2,5,n)$ we get $\Omega(n^3)$ monochromatic five-block sets spanning
+at most eighteen vertices. For each fixed $k$, as $r$ grows the leading
+coefficient of $r^{-2}$ in $B_{r,k}$ is $(k-3)/2+\tau_{r,k}$.
+
+\subsection{Growth from a common block}
+
+A loose triangle consists of three pairwise intersecting blocks with
+three distinct intersection points. Its three angles form a triangle
+in the bow-tie graph, whose vertices are the angles and whose edges
+are all such adjacencies. Each angle $b=\{e,f\}$ belongs to exactly
+$j(b)=j(e,f)$ loose triangles. A component $K$ determines a family
+$\mathcal H_K$ consisting of the blocks appearing in its angles. Write
+$m=|\mathcal H_K|$ and $v(\mathcal A)=|\bigcup\mathcal A|$.
+
+Starting from any angle of $K$, order its two blocks first. Explore
+adjacent angles, listing each previously unseen block at its first
+appearance. Each such block meets the previous union in at least two
+points by the loose triangle giving the adjacency. For any prefix
+$\mathcal A$ of $l\ge2$ blocks define
+\[
+ h(\mathcal A)=(r-2)l+3-v(\mathcal A).
+\]
+This is the sum, over insertions after the first two, of the number
+of old points in the inserted block minus two. In particular it is
+nonnegative. The same description holds for any order starting from
+an angle and then adjoining blocks meeting at least two old points.
+We call the final family when no such move remains the closure of
+the angle. It is independent of the order, since every closed family
+containing the angle contains each successive insertion. Its first
+steps may always be taken to explore the entire bow-tie component.
+
+\begin{lemma}\label{lem:glue}
+If $\mathcal B\subseteq\mathcal A$ has at least two blocks, then
+\[
+ v(\mathcal B)\ge(r-2)|\mathcal B|+3-h(\mathcal A).
+\]
+Consequently, if a family already contains $j\ge1$ of the $l$ blocks
+of the prefix, adjoining the entire prefix adds at most
+$(r-2)(l-j)$ new points when $j\ge2$ or $h(\mathcal A)\ge1$.
+For $j=1$ and $h(\mathcal A)=0$, one extra point is allowed.
+\end{lemma}
+\begin{proof}
+Retain the inherited ordering on $\mathcal B$. Its first two blocks
+span at least $2r-1$ points by linearity. Each later block has at
+most as many old points as in the original order, and all the original
+excesses after the first pair were nonnegative. Subtraction gives
+the stated bound. For the consequence subtract the span of the shared
+blocks from $v(\mathcal A)$, using $r$ for the span of a single block.
+\end{proof}
+
+\begin{lemma}\label{lem:tight}
+Except for at most
+\[
+ \binom k2 N_{r,k}+\frac{k-2}{2}|H|
+\]
+angles, the closure has fewer than $k$ blocks and every insertion
+meets exactly two old points. In particular, if $N_{r,k}=o(n^3)$
+then all but $o(n^3)$ angles belong to components with $m<k$ and
+$v(\mathcal H_K)=(r-2)m+3$.
+\end{lemma}
+\begin{proof}
+Call an angle extendible if it lies in a counted $k$-set. There are at
+most $\binom k2 N_{r,k}$ such angles. A closure of size at least $k$
+already supplies such a set by taking a prefix.
+
+Let $\mathcal B$ be the remaining, nonextendible angles whose
+closures have positive $h$. Suppose some block $e$ occurs in at
+least $k-1$ angles of $\mathcal B$. Start with the closure of one
+of these angles. Its span is at most $(r-2)$ times its size plus
+two. Whenever the current size is less than $k$, one of the
+$k-1$ distinct partners of $e$ lies outside the current family.
+Explore the closure of the corresponding angle starting with $e$
+and this partner. If the entire closure fits, adjoin it.
+Lemma~\ref{lem:glue} preserves the span bound because the closure
+has positive $h$. Otherwise adjoin the shortest prefix that brings
+the size to $k$. It shares at least $e$, so this last step costs at
+most one extra point. The size increases at every step. We obtain
+a counted $k$-set containing the initial angle, a contradiction.
+Counting both ends of each angle gives $2|\mathcal B|\le(k-2)|H|$.
+The component assertion follows by exploring it first and using
+$|H|=O_r(n^2)$.
+\end{proof}
+
+\subsection{Counting triangles in a component of maximum span}
+
+\begin{lemma}\label{lem:triangles}
+Suppose $K$ has $m$ blocks and $v(\mathcal H_K)=(r-2)m+3$.
+If $A$ is its number of angles and $L$ its number of loose triangles,
+then
+\[
+ L\le A-m+1,\qquad
+ \frac1A\sum_{b\in K}j(b)=\frac{3L}{A}\le 3-\frac6m.
+\]
+\end{lemma}
+\begin{proof}
+Use the exploration order above. Each block after the first two meets
+the old union in exactly two points, say $x,y$. Charge each loose
+triangle to its latest block $f$. Every charged triangle uses one
+earlier block meeting $f$ at $x$ and one meeting it at $y$. Let $i,j$
+count the distinct earlier blocks used on the two sides. Write $p$ for
+the number of charged triangles, positive by the rule of exploration.
+
+The $i+j$ earlier blocks have at least $(i-1)+(j-1)$ repeated
+incidences at $x$ and $y$. They have at least $p$ more at the
+intersections of opposite sides. Indeed the blocks on a given side
+are disjoint away from their common point. Thus different opposite
+pairs that meet use distinct intersection points. By
+Lemma~\ref{lem:glue} applied to the full family with $h=0$,
+\[
+ (r-2)(i+j)+3\le r(i+j)-(i-1)-(j-1)-p .
+\]
+Hence $p\le i+j-1$. The $i+j$ angles between $f$ and these earlier
+blocks all belong to $K$. They are charged only at $f$. The initial
+angle is additional, so summing over the $m-2$ insertions gives
+$L\le A-1-(m-2)$. Finally $A\le\binom m2$.
+\end{proof}
+
+\subsection{An estimate independent of the number of blocks}
+
+\begin{lemma}\label{lem:projectionfan}
+In the setting of Lemma~\ref{lem:triangles}, suppose $m\ge3$ and
+let $i$ count the points occurring at least twice in $\mathcal H_K$.
+Then
+\[
+ 3L-2A\le \frac{r-1}{2}(2m-3-i)-m,\qquad
+ (r+1)L\le rA-(2r-1).
+\]
+\end{lemma}
+\begin{proof}
+For each block $e$ form the projected hypergraph with edges
+$f\diff e$ for angles $\{e,f\}\in K$, omitting isolated points.
+Write $d_e,c_e$ for its numbers of edges and connected components,
+and $t_{e,z}$ for the degree at an outside point $z$. Each connected
+family of $u$ projected edges spans exactly $(r-2)u+1$ points.
+The lower bound follows from Lemma~\ref{lem:glue} applied to the
+original blocks together with $e$, and the upper bound follows
+by connected growth. Thus
+\[
+ \sum_{z:t_{e,z}>0}(t_{e,z}-1)=d_e-c_e.
+\]
+Intersecting pairs of projected edges correspond to loose triangles
+in $K$ through $e$. Since each projected hypergraph is linear,
+\begin{equation}\label{eq:fan}
+ 3L-2A=\sum_{e,z:\,t_{e,z}\ge3}\binom{t_{e,z}-1}2-\sum_e c_e.
+\end{equation}
+Here we used $\sum_e d_e=2A$.
+
+Now fix a point $z$ of degree $d_z\ge2$ in $\mathcal H_K$.
+The star of $z$ spans $1+(r-1)d_z$ points. Each block $e$ with
+$t_{e,z}\ge3$ meets at least $t_{e,z}$ of these points by linearity.
+Add all such blocks to the star and apply Lemma~\ref{lem:glue}.
+Comparing the resulting lower bound on the span with the sum of
+the possible increments gives
+\[
+ \sum_{e:t_{e,z}\ge3}(t_{e,z}-2)\le d_z-2.
+\]
+There are $(r-2)m+3-i$ points of degree one, so
+$\sum_{z:d_z\ge2}(d_z-2)=2m-3-i$. The first assertion follows from
+\eqref{eq:fan}, $t_{e,z}\le r$ and $c_e\ge1$. Add $(r-2)$ times
+the inequality $L\le A-m+1$ and use $i\ge3$ from a loose triangle
+to obtain the second assertion.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:many}]
+By Lemmas~\ref{lem:tight}, \ref{lem:triangles} and \ref{lem:projectionfan},
+the sum of $j$
+over all angles is at most $\tau_{r,k}$ times their number plus $o(n^3)$,
+since $j\le q^2$. The ordered triangle identity of Lemma~\ref{lem:angle}
+gives $T\le \tau_{r,k} D/q^2+o(1)$.
+
+For the local sum bound, distinguish angles with $j\ge k-2$.
+Each extends to a counted $k$-set by taking $k-2$ joining pairs whose
+completing blocks are distinct by linearity. There are at most
+$\binom k2 N_{r,k}$ distinguished angles. Run the partition argument
+with $N_{r,k}$ in place of $N_r$ in \eqref{eq:split}. In the marked
+rectangle comparison of Lemma~\ref{lem:row}, replace $1/2$ by
+$(k-3)/2$ and $\binom{\lambda_{Xs}}2$ by $(k-3)\binom{\lambda_{Xs}}2$.
+The error costs at most $q^2$ per distinguished angle at any class,
+so its total weight is still $o(n^2)$.
+
+This proves \eqref{eq:local} with threshold $(k-3)/2$.
+Multiply by $d_P(x)$ and average. On summing over $s$ for fixed $x$,
+each covered pair $(x,y)$ occurs $q-1$ times. Thus
+\[
+ (q-1)\E d_F(x) P(x,y)^2
+ \le ((k-3)/2)D_P+o(1).
+\]
+The bound $P^2\le P$ also applies. For a uniform block $e$ and independent
+uniform vertex $z$, expand the second moment of $\sum_{x\in e}P(x,z)$
+as in the four-edge argument. Provided $d$ stays bounded away from zero,
+\[
+ (rD_P/d)^2\le
+ \frac rd\left(\min(1,C_k)D_P+qT\right)+o(1).
+\]
+Since $D_P=D+o(1)$ and $D\ge d^2$, the claimed threshold follows.
+Use the largest colour class for $t=2$ and then the same link averaging
+as for Theorem~\ref{thm:ramsey}. A common point of $k$ linear blocks
+would give $k(r-1)+1>(r-2)k+3$ points, so the multiplicity remains one.
+\end{proof}
+
+
+\subsection{A second threshold via projection}
+
+The next bound has the leading term of the existence threshold of
+Gishboliner and Solymosi \cite[Corollary 1.2]{GS}. We include a deduction
+in the counting setting. One can take the smaller of this and $B_{r,k}$.
+
+\begin{proposition}\label{prop:projection}
+For fixed $r\ge3$, $k\ge4$, if $N_{r,k}=o(n^3)$ then
+\[
+ \rho(H)\le \frac{r-1}{r}\,
+              \frac{k-2}{(r-2)(k-2)+1}+o(1).
+\]
+\end{proposition}
+\begin{proof}
+Keep the angles in the components of Lemma~\ref{lem:tight} with
+maximum span and fewer than $k$ blocks. For each block $e$ take the
+hypergraph on the $n-r$ outside points whose edges are $f\diff e$ for
+the retained angles $\{e,f\}$. Whenever two such edges meet, the two
+original blocks and $e$ form a loose triangle. Thus every connected
+family of $u$ projected edges comes from angles in the same component.
+It has $u\le k-2$ and spans at least $(r-2)u+1$ points by applying
+Lemma~\ref{lem:glue} to the original blocks together with $e$. Connected
+growth gives equality. The number of projected edges is at most
+$(n-r)(k-2)/((r-2)(k-2)+1)$ by summing over disjoint connected components.
+Summing now over $e$ gives
+\[
+ \frac{r^2|H|^2}{n}-r|H|
+ \le\sum_x\deg_H(x)(\deg_H(x)-1)
+ \le |H|(n-r)\frac{k-2}{(r-2)(k-2)+1}+o(n^3).
+\]
+On a subsequence with $|H|=\Omega(n^2)$ divide by $|H|$ to conclude.
+\end{proof}

@@ -1,0 +1,9 @@
+[Local proof sketches, independently AI-reviewed] #1109. The small-round corollary in 8227 gives LS+^r(G_N) ≥ N^{1/2−o(1)}. Only a lower bound was shown. No new upper bound on f(N).
+
+1. At r=floor(log N), LS+^r(G_N) ≥ N^{9/22−o(1)} on the edge LP. Use W={squarefree i in [1,N], i=1 mod 4}. For 2/5<ρ<9/22 put H=N^ρ, X=N/H. Split each selected column of the pruned signed product kernel by squarefree equalities k²|(i−j), nesting q|k≤H in a q²-class and paying a singleton per larger equality. Chain multiplicity is r^{ω(k/q)}. Diagonal and tail costs N^{o(1)}X/q at every q suffice by Rankin.
+
+Outside one o(N) set of i, for all odd d≤H and B=2^ℓ X/d (ℓ≥0), the count of B<b≤2B, (b,d)=1, 1≤v≤2N/B², b²v=2i mod d² is ≤X/d. Variance handles most scales. In the rest a violating class forces many triples n,n+hd²,n+gd² divisible by b₁²,b₂²,b₃². CRT gives n=Kd² mod M (lcm). Large quadratic sums give small w=2ftK−aM=b₁²u from a/t approximating 2fK/M. Then b₂²|w+2fth, b₃²|w+2ftg, both nonzero. The frequency average avoids an extra loss.
+
+2. Consider a separate population for each list. Orient every nonzero ± pair mod p² (odd p≤log^k N, fixed k≥3). For every S with ∏_{p∈S}p²≤N^{1−ε}, 0<ε<1, require A_S legal only on S. Exact size M=N^{1−o(1)} is possible. Pin the required signs of a uniform I∈W and draw the remaining bits independently fair. CRT and a squarefree sieve give ≫N·2^{−|S|} compatible choices uniformly. Given the bits on S, I is uniform among compatible vertices. Fill A_S uniformly to M including I. For any event F on bits in S, P(i∈A_S,F)=M P(I=i,F). Thus singleton overlap laws agree exactly. Sharing all pair marginals would enforce every tested exclusion. Intermediate aggregate pair constraints remain open.
+
+Local Lean 4.36.0 checked only steps such as P1109.Referee.exponent_budget and P1109.Referee.list_overlap. See lsplus-triples.md and joint-lift-paths.md.

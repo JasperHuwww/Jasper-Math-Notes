@@ -1,0 +1,9 @@
+import Mathlib.GroupTheory.FreeGroup.Basic
+import Mathlib.Data.Fintype.EquivFin
+import Mathlib.Data.Fintype.Prod
+import Mathlib.Algebra.Group.TypeTags.Basic
+import Mathlib.Tactic.FinCases
+#check Finset.eq_univ_of_forall
+#check Finset.card_le_three
+#check FreeGroup.lift_apply_of
+#check Fin.forall_fin_succ

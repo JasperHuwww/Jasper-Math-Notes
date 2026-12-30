@@ -1,0 +1,27 @@
+# Conditional extremal-strip transfer, §§12.708–709
+
+[HAND CHECK, 2026-12-30] I found no gap in [extreme transfer §§1–7](../../extreme-transfer.md). The construction takes a hypothetical dense free input. Its converse reads off a dense free system by summing degrees. Neither implication supplies such an input. Failure of BES here means a sequence with positive quadratic density and **zero** witnesses.
+
+## 1. Sizes and minimum degrees
+
+A fixed pair in four different triples gives a witness even before linearization. Thus the original pair codegrees are at most three, and choosing a triple deletes at most six other triples in the greedy linearization. Uniform assignment to three roles keeps a fraction \(2/9\) on average. Deleting vertices of degree below \(\lambda T\) loses at most \(\lambda T^2\) edges altogether. After choosing \(\lambda\) sufficiently small this leaves a nonempty linear system, with each part of size at least \(\lambda T\).
+
+For prescribed sizes \(b,b,a\) the sampling probabilities including the \(T^{3/4}\) buffer are below one eventually. At any vertex the other-end samples use disjoint pairs, so their incident count has variance at most \(T\). For fixed positive \(\alpha,\beta\) all three lower bounds on the means are linear, giving \(O(1)\) expected deficient vertices. By Markov the probability of more than \(T^{1/2}\) deficient vertices is \(O(T^{-1/2})\). The three size deviations exceeding \(T^{2/3}\) have total probability \(O(T^{-1/3})\). Enough good vertices remain in every part. Trimming to the target sizes deletes only \(o(T)\) incident edges per retained vertex by linearity. Uniformity as \(\alpha\) decreases is asserted for the degree coefficient after normalization, while the required starting size may depend on \(\alpha\).
+
+## 2. Gluing
+
+The six constituent group triples in §2 share no pair of groups in matching roles. Hence any two matched edges from the same constituent can have both crosses only internally. At an old column, two different old groups would need both orientations of a directed cycle edge. At a row or symbol, the one old and one new possibility misses a cross using the new column. Each new column has a single group triple. In §7 at a listed pivot the two required shifts are \(1+(r-r')\) and \(1-(r-r')\). One is absent modulo three for different groups. At a core pivot, opposite list roles require a pair of listed points. A dense and a listed edge require a core pair of shift \(-1\), absent. This exhausts the mixed possibilities. All witnesses are internal because the tripartite span condition forces an occupied diagonal. A direct [finite check](round6-transfer.py) found no mixed group angle in either model and did find one for the two-copy control.
+
+## 3. Exact equality and profiles
+
+For the specific construction of [extreme rectangles §5](../../extreme-rectangles.md), the prefix flow and exponential bound are checked also in [the shadow audit](round6-shadow.md). At a given state the opposite positive sets are strictly nested along the whole order. For an active column its opposite set includes itself, all later active columns and all inactive ones. These data survive restriction to a sublist. For two common active columns the opposite crosses then differ. For a common active label on two matched edges, two positive crosses would force the two opposite sets to strictly contain each other by comparing them in the two rows. For negative labels, use the reversed order with the two colours exchanged. The nested complement sets give the same obstruction. This proves zero count for each mark without needing the full converse classification of equality cases. Uniform position of zero gives the stated two-colour second moment. Each sublist retains its suffix rule at both sides. Isolated vertices make no contribution to its distinct-position deficit.
+
+Take \(m\) a sufficiently small positive multiple of \(\log T\) rounded down to a multiple of six, so \(n_m\le\sqrt T\). Rounding \(b\) to a multiple of this height costs \(o(T)\). The equal-parts correction \(a=b-m/3\) makes the third size \(3b\) exactly. With \(k\) fixed one can instead choose the height for \(km\) and use one wider strip in each role, with the opposite listed points isolated in that strip. The fraction \(3b/(2(3b+km))\) is the stated asymptotic half.
+
+For the single-set version, the uniform ambient law has a grid component of mass \(6b/N=2d\) and the remaining mass at zero. Thus
+\[
+ a_{\rm moment}/d=(2m+1)/(3m),\qquad b_{\rm moment}/d=(m+1)/(2m).
+\]
+Distinct sampled columns have no shadow edge. The reciprocal diagonal contributes \(P=d/m\), yielding \(\Gamma=3d/(2m)\). The independent checker verifies these identities for \(1\le m\le150\). Since \(N=6b+3a+m\), the choice \(\alpha=1/d_0-2\) is exact in the limit. The worst core degree for \(0<\alpha\le1\) is bounded below in normalized units by a common positive constant times \(\alpha/(2+\alpha)=1-2d_0\). For a diagonal argument choose the system sufficiently large at each fixed \(\alpha\), including for errors relative to \(\alpha\). No assertion at the endpoint \(d_0=1/2\) with positive minimum degree is obtained.
+
+[Consequence] Independent sampled columns can coexist conditionally with a dense core. The path test from pinned columns requires a different law or additional structure. Excluding the entire prescribed-strip subclass would itself imply BES.

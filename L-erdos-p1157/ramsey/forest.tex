@@ -1,0 +1,121 @@
+\subsection{The forest of components}
+
+Work first in any finite sparse linear triple system $F$.
+Every component is tight by exploration. For a triangle $T$ of
+$K$ with $g(T)\ge2$, call the blocks of $\mathcal H_K$ completing
+its covered leaf pairs the \emph{arms}. Any two of them form
+an angle. There cannot be a single triple on all three leaves,
+by sparsity on four blocks. Each of the two arms adds one point
+to the triangle, since the five triples span at least eight points.
+If there are three arms they form a loose triangle. Thus their
+angles belong to a single component $J$. Draw one arrow $K\to J$
+for each such $T$, initially allowing repeated arrows.
+
+Here and below closures in $F$ use all two-point insertions.
+Two facts about tight families will be useful. If two tight
+families have at least two blocks in common then their union
+and intersection are tight. Indeed the span of their intersection
+is at least its size plus three, which gives the reverse inequality
+for the union, with equality forced by sparsity. Also, in any
+two-point growth order starting at an angle, restriction to a
+tight subfamily containing that angle gives a growth order of
+the subfamily. Each later block in the restricted order meets at
+most two old points and equality in the span bound forces exactly two.
+
+\begin{lemma}\label{lem:closures}
+The closure $C_K$ of an angle of $K$ depends only on $K$, and
+distinct components have distinct closures. Each arrow $K\to J$
+satisfies $C_J\subsetneq C_K$.
+\end{lemma}
+\begin{proof}
+Every angle reaches its whole component, proving the first assertion.
+A closure is tight by growth and sparsity. In any such closure all
+angles generating it belong to one bow-tie component. To see this,
+induct on its size, the case of two blocks being immediate.
+Delete the last block $b$ of one generating order. Its new point
+is private in the closure. A generating angle avoiding $b$ still
+generates the rest after deletion, since $b$ can only have added
+its private point. From a generating angle using $b$, the first
+new block makes a loose triangle with that angle. Start instead
+from the two other blocks of the triangle. They can insert $b$,
+so this new angle generates the closure and avoids $b$. Induction
+now proves the assertion.
+
+The arm angle lies in $C_K$, so $C_J\subseteq C_K$. Equality
+would allow growth of $C_K$ from the arm angle. Restrict its order
+to the tight five blocks consisting of $T$ and these arms.
+None of the three blocks of $T$ can be inserted first, since
+each meets the two arms in just one point. This proves strictness.
+\end{proof}
+
+\begin{lemma}\label{lem:forest}
+The underlying undirected graph of the arrows is a forest, with
+no multiple edges.
+\end{lemma}
+\begin{proof}
+Fix $A=C_K$. On its points take the vector space over
+$\mathbb F_2$ with one generator per point, modulo the relations
+that the three generators on each block sum to zero. Write $v_x$
+for the image of the generator of $x$. The relation vectors are
+independent before quotienting, since the first two are independent
+and each subsequent one in a growth order uses a fresh coordinate.
+The quotient therefore has dimension three. The three intersection
+points of any loose triangle $T$ of $K$ give a basis. Indeed its
+leaves are sums of pairs of these points and the triangle generates
+$A$. Consequently the leaves span a plane and their three vectors
+sum to zero.
+
+For a tight $I\subseteq A$, the analogous space formed using only
+$I$ has dimension three by independence and tightness. Its natural
+map to the space of $A$ has image the span of the labels of its points.
+Suppose $I$ contains two arms of $T$ but not all of $T$. Then it
+contains none of its blocks. Indeed the intersection with the
+five-block family is tight, and adding just one or two of the
+triangle blocks to the arms would introduce respectively two or
+three points. The rank of the map is exactly two. It is at least
+two because all leaves belong to the arms. The sum of the three
+leaf generators in $I$ gives a nonzero kernel vector, since as
+a formal vector in $A$ it is the sum of the three relation vectors
+of $T$, independent of the relations of $I$. In particular such
+an $I$ cannot contain two arms from each of two distinct triangles
+of $K$ while containing neither triangle. The two kernel vectors
+would be independent, since they correspond to distinct nonempty
+sets of blocks outside $I$ in an independent family over $\mathbb F_2$.
+
+Now suppose there is a cycle, allowing a pair of parallel arrows
+as a cycle of length two. Choose $K$ on it with closure maximal
+under inclusion on the cycle. Both incident arrows point outwards,
+from distinct triangles $T,T'$ of $K$. List the closures on the
+remaining path in order as $B_1,\ldots,B_s$, starting on the side
+of $T$. Here $s=1$ is allowed. No $B_i$ contains $A$ by maximality
+and Lemma~\ref{lem:closures}. In particular no $B_i$ contains
+a triangle of $K$. Consecutive closures are nested in one direction
+or the other, so $V_i=B_1\cup\cdots\cup B_i$ is tight by successive
+unions. The family $I_i=A\cap V_i$ is tight as it contains the initial
+arm angle.
+
+We claim that no $I_i$ contains any triangle of $K$. This holds
+at $i=1$. Given the claim at $i$, the labels of $I_i$ span a plane
+by the preceding rank argument applied to $T$. Close $I_i$ by
+two-point insertions in $F$. This stays inside $A$ since $A$ is
+closed, and stays in the plane since each new label is a sum.
+Hence this closure contains no triangle of $K$. Neither does
+its union with $B_{i+1}$. In fact any loose triangle in a union
+of two closed families is contained in one of them, since that
+family contains two of the blocks and the third meets them in
+two distinct points. This proves the claim at $i+1$.
+But $I_s$ contains two arms from each of $T,T'$ and neither
+triangle, contradicting the kernel bound.
+\end{proof}
+
+\begin{corollary}\label{cor:deficit}
+For a nonempty selection $\mathcal C$ of components of $F$, suppose
+all outgoing arrows from its members with $E\ge-1$ have their
+targets in $\mathcal C$. Then $\sum_{K\in\mathcal C}E(K)\le-2$.
+\end{corollary}
+\begin{proof}
+At a member with $E\ge-1$, Lemma~\ref{lem:leafcost} bounds $E$ by
+$-2$ plus twice its outdegree. Use $E\le-2$ directly at all other
+members. The counted arrows number at most $|\mathcal C|-1$ by
+Lemma~\ref{lem:forest}.
+\end{proof}

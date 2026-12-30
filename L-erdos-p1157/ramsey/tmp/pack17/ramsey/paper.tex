@@ -1,0 +1,493 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.1in]{geometry}
+\usepackage{amsmath,amsthm,amssymb,booktabs,microtype}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\E}{\mathbb E}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\R}{\mathbb R}
+\newcommand{\F}{\mathcal F}
+\newcommand{\cP}{\mathcal P}
+\newcommand{\cut}{\square}
+\newcommand{\td}{\widetilde d}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\diff}{\mathbin{\backslash}}
+\newcommand{\Cov}{\operatorname{cov}}
+\newcommand{\fracpart}[1]{\{#1\}}
+\DeclareMathOperator{\Var}{Var}
+\title{Supersaturation in linear hypergraphs\\and multicoloured Steiner systems}
+\author{Local research draft}
+\date{Unrefereed working version}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let $H$ be a linear $r$-uniform hypergraph on $n$ vertices. We study sets
+of four edges spanning at most $4r-5$ vertices. If their number is
+$o(n^3)$, the fraction of vertex pairs covered by $H$ is at most
+$(3r-5)/(2r(r-1)(r-2))+o(1)$. For $r>3$ we obtain an explicit improvement
+by exploiting the integrality of a rounded sum over a random edge.
+At $r=3$ we analyse the simultaneous equality conditions for three colours.
+In particular, every sufficiently large three-coloured Steiner triple
+system has $\Omega(n^3)$ monochromatic configurations on at most seven
+vertices. We also obtain a twelve-colour result for $S(2,5,n)$ and a
+general transfer to $S(t,r,n)$. A bound on the number of loose triangles
+in small bow-tie components gives extensions to any fixed number of blocks. 
+For two colours on triples a count of fans gives cubic supersaturation
+through thirteen edges. A computer-assisted proof extends this to seventeen edges. We also obtain
+bounds uniform in the number of edges. The argument uses a partition of the
+pair shadow and a local estimate for sums along the edges of a link.
+\end{abstract}
+
+\section{Results and context}
+
+A hypergraph is \emph{linear} if each pair of distinct vertices lies in
+at most one edge. We work with unordered edges, also called blocks.
+Fix $r\ge 3$ and write $N_r(H)$ for the number of unordered sets of four
+distinct blocks of a linear $r$-uniform hypergraph $H$ with union of size
+at most $4r-5$. Its linear density on $n\ge 2$ vertices is
+\[
+  \rho(H)=\binom r2 |H| \big/ \binom n2 .
+\]
+This is the fraction of covered pairs. For $q=r-1$ put
+\begin{equation}\label{eq:constants}
+ C=\frac{1}{2(q-1)},\qquad b=3-\frac2q,\qquad
+ g=\frac{q-2}{q(3q^2-7q+5)},\qquad
+ \beta_r=\frac{C}{r}(b-g).
+\end{equation}
+In particular $\beta_3=1/3$. For $r\ge 4$ we have
+$\beta_r<Cb/r=(3r-5)/(2r(r-1)(r-2))$.
+
+\begin{theorem}\label{thm:density}
+For fixed $r\ge 3$ and every $\varepsilon>0$ there exist $\delta>0$
+and $n_0$ such that if $H$ is linear and $r$-uniform on $n\ge n_0$
+vertices with $\rho(H)\ge \beta_r+\varepsilon$, then $N_r(H)\ge\delta n^3$.
+\end{theorem}
+
+A Steiner system $S(t,r,n)$ is a family of $r$-subsets of an $n$-set
+covering each $t$-subset exactly once. Allowing at most one covering
+block gives a partial system. We colour blocks throughout.
+\begin{theorem}\label{thm:ramsey}
+Let $2\le t<r$ and put $a=r-t+2$. Let $c\ge 1$ be an integer satisfying
+$c\beta_a<1$, or let $(a,c)=(3,3)$. There exist $\eta,\delta>0$
+and $n_0$ depending only on $t,r,c$ such that the following holds for
+$n\ge n_0$. In every $c$-colouring of a partial $S(t,r,n)$ covering at
+least a $1-\eta$ fraction of the $t$-sets, at least $\delta n^{t+1}$
+unordered sets of four distinct blocks are monochromatic and span at most
+$4(r-t)+t+1$ points. They can all be required to have exactly $t-2$
+points common to the four blocks.
+\end{theorem}
+
+In particular we can take
+\[
+ c=\left\lfloor\frac{2a(a-1)(a-2)}{3a-5}\right\rfloor .
+\]
+For $S(2,3,n)$ the three-colour existence question is the instance
+$(c,r,k)=(3,3,4)$ of the problem of Conlon and Nenadov singled out by
+Shapira and Tyomkyn after their Theorem 1.3 \cite{ST}. For $S(2,5,n)$
+we have $\beta_5=31/375<1/12$, giving twelve colours with span at most
+fifteen. For $S(4,5,n)$ we have $a=3$, giving three colours with span
+at most nine and $\Omega(n^5)$ configurations. All assertions concern
+sufficiently large orders and are conditional on having the indicated
+host.
+
+The Brown--Erd\H os--S\'os conjecture predicts existence of a
+configuration at every fixed positive linear density. We focus on four
+edges and obtain a counting conclusion above an explicit threshold.
+For comparison, Corollary 1.2 of Gishboliner and Solymosi \cite{GS}
+gives existence for four edges at linear density
+$2(r-1)/(r(2r-3))+O_r(1/n)$. That result also treats arbitrary numbers
+of edges. Shapira and Tyomkyn \cite{ST} and Keevash and Long \cite{KL}
+established Ramsey and density results, respectively, in the regime of
+large uniformity. Santos and Tyomkyn \cite{SaT} use the bow-tie
+graph in the dense triple case, including the analysis of many small
+components of average degree at least six. Theorem~\ref{thm:many}
+below treats all fixed $k\ge4$. Theorem~\ref{thm:two} gives a
+result for triples with two colours and $k\le17$, with a computer-assisted
+step needed only for $k\ge14$.
+Section~\ref{sec:growing} gives counts uniform in $k$ under additional
+density or degree assumptions.
+Our four-edge bound scales as $3/(2r^2)$ as
+$r\to\infty$, with $n$ sufficiently large in terms of $r$.
+
+\section{The shadow and its incidence counts}\label{sec:angle}
+
+Take any sequence with $n\to\infty$ and $N_r(H)=o(n^3)$. We suppress
+$n$ in the notation. All implicit constants may depend on fixed $r$.
+Let $F(x,y)$ be the indicator that $x,y$ are distinct and covered by
+an edge, and let $e(x,y)$ denote this unique edge when it exists.
+For a matrix $U$ on $V^2$ put $d_U(x)=\E_y U(x,y)$, where vertices
+are sampled uniformly and independently unless specified otherwise.
+Write
+\[
+ d=\E_x d_F(x)=\frac{rq|H|}{n^2},\qquad
+ D=\E_x d_F(x)^2,\qquad
+ T=\E_{x,y,z} F(x,y)F(x,z)F(y,z).
+\]
+In particular $d=(1-1/n)\rho(H)$. For a fixed $s$, two distinct
+incident edges $e,f$ form an \emph{angle}. Write $j(e,f)$ for the
+number of covered pairs between $e\diff\{s\}$ and $f\diff\{s\}$.
+
+\begin{lemma}\label{lem:angle}
+Summing over unordered angles, we have
+\[
+ \sum_{\{e,f\}}\binom{j(e,f)}2\le 6N_r(H),\qquad
+ T\le \frac{D}{q^2}+o(1).
+\]
+\end{lemma}
+\begin{proof}
+A block covering a joining pair meets each of $e,f$ in precisely one
+point. In particular it differs from $e,f$ and cannot cover another
+joining pair. Two such blocks together with $e,f$ span at most
+$2r-1+2(r-2)=4r-5$ points. Given the four blocks and the choice of
+the unordered angle among them, the joining pairs are recovered. This
+gives the first inequality.
+
+Count ordered shadow triangles by their first vertex $s$. If the two
+pairs at $s$ come from the same block, all three points lie in that
+block. Otherwise the triangle chooses a joining pair and one of its
+two orders. Thus
+\[
+ n^3T=|H|rq(q-1)+2\sum_{\{e,f\}}j(e,f).
+\]
+Use $j\le 1+\binom j2$ and
+$2\sum_s\binom{\deg_H(s)}2\le \sum_s(nd_F(s)/q)^2$.
+Since $|H|=O(n^2)$ this proves the second inequality.
+\end{proof}
+
+\section{A local estimate for sums along a block}\label{sec:local}
+
+For a partition $\cP$ of $V$ write $P$ for the matrix of averages of
+$F$ on the ordered rectangles $X\times Y$ of parts of $\cP$. The
+matrix $P$ is symmetric. We include all diagonal entries in the
+averages. Use the normalized norms
+\[
+ \|U\|_1=\E_{x,y}|U(x,y)|,\qquad
+ \|U\|_2^2=\E_{x,y}U(x,y)^2,\qquad
+ \|U\|_\cut=\max_{A,B\subseteq V}|\E_{x,y} U(x,y)\one_A(x)\one_B(y)|.
+\]
+The cut norm also bounds the test with any two $[0,1]$-valued
+functions of $x$ and $y$, by integration over their level sets.
+
+\begin{lemma}\label{lem:partition}
+For any fixed finite list of shadows, each with $o(n^3)$
+configurations, there are common partitions $\cP$ and refinements
+$\cP'$ with $m=|\cP|$ such that, for the corresponding averages of
+each shadow,
+\begin{equation}\label{eq:split}
+ \|P'-P\|_1=o(1),\quad m^2\|F-P'\|_\cut=o(1),\quad
+ m/n=o(1),\quad mN_r(H)/n^3=o(1).
+\end{equation}
+In particular $\|F-P\|_\cut=o(1)$.
+\end{lemma}
+\begin{proof}
+Fix $0<\xi<1$. Starting from the trivial partition, use the sum of
+squared $L^2$ norms of the block averages as energy. It is at most
+the number $h$ of matrices. At the start of a stage, freeze the number
+$m$ of parts and use tolerance $\xi/m^2$ throughout the stage. While
+a residual has cut norm larger than this, refine all current parts by
+the two sides of a witnessing rectangle. The number of parts increases
+by a factor of at most four. The difference of the new and old averages
+of that matrix has inner product with the indicator of the rectangle
+of absolute value more than $\xi/m^2$. By Cauchy--Schwarz and
+orthogonality of successive projection increments, the energy increases
+by more than $\xi^2/m^4$. Thus the number of refinements during the
+stage is bounded in terms of $m,h,\xi$.
+
+A stage with energy gain at most $\xi^2$ occurs within
+$\lfloor h/\xi^2\rfloor+1$ stages. Use its starting and ending
+partitions. Their sizes are bounded in terms of $h,\xi$ alone.
+For each matrix $\|P'-P\|_1\le\|P'-P\|_2\le\xi$ and
+$m^2\|F-P'\|_\cut\le\xi$. For $\xi=1/j$, $j\ge2$, first choose
+a size bound $M_j$, then an increasing threshold for $n$ beyond which
+$M_j/n$ and all $M_j N_r(H)/n^3$ are at most $1/j$.
+Using the largest applicable $j$ proves \eqref{eq:split}.
+\end{proof}
+
+\begin{lemma}[Local sum bound]\label{lem:row}
+For a covered ordered pair $(x,s)$ put
+\[
+ L(x,s)=\sum_{y\in e(x,s)\diff\{x,s\}}P(x,y),
+\]
+and put $L=0$ elsewhere. Then
+\begin{equation}\label{eq:local}
+ \E_{x,s} F(x,s)(L(x,s)-1/2)_+=o(1).
+\end{equation}
+\end{lemma}
+\begin{proof}
+Fix $\tau>0$. Mark covered pairs for which $L(x,s)>1/2+\tau$.
+For each $X\in\cP$ and each $s$, take the blocks through $s$ with a
+marked pair $(x,s)$ for some $x\in X$. Choose one such $x_e$ per
+block. Put $Y_e=e\diff\{s,x_e\}$, and write
+\[
+ A_{Xs}=\{x_e\},\qquad B_{Xs}=\bigcup_e Y_e,\qquad
+ \lambda_{Xs}=|A_{Xs}|.
+\]
+The sets $e\diff\{s\}$ are disjoint. Since all the selected rows
+belong to $X$, the marked condition gives
+\[
+ \sum_{A_{Xs}\times B_{Xs}}P
+ =\lambda_{Xs}\sum_e L(x_e,s)
+ \ge(1/2+\tau)\lambda_{Xs}^2 .
+\]
+On replacing $P$ by $F$, the same-block terms contribute
+$(q-1)\lambda_{Xs}$. For two different selected blocks the terms
+from $x_e$ to $Y_f$ and from $x_f$ to $Y_e$ are disjoint subsets
+of the joining pairs. Hence
+\[
+ \sum_{A_{Xs}\times B_{Xs}}F
+ \le (q-1)\lambda_{Xs}+\binom{\lambda_{Xs}}2
+    +\sum_{\{e,f\}\ {\rm selected}}\binom{j(e,f)}2 .
+\]
+
+Give this comparison weight $1/w_X$, where $w_X=\max(|X|,n/m)$.
+We bound the total errors over $X,s$.
+\begin{itemize}
+\item The same-block terms sum to $O_r(mn)$ since
+$\lambda_{Xs}\le |X|$. An angle determines $s$. For it to be selected, both blocks must meet $X$ away from $s$.
+There are at most $q$ such disjoint classes $X$, giving by Lemma~\ref{lem:angle} total error at
+most $6qmN_r(H)/n=o(n^2)$.
+\item For $F-P'$ the cut bound on each rectangle costs in total at most
+$m^2 n^2\|F-P'\|_\cut=o(n^2)$.
+\item For $P'-P$ fix a cell $(x,y)$ of a rectangle. Its row fixes
+$X$. Every possible $s$ uses a chosen representative $x_e\in X$
+whose block contains $y\in Y_e$. Given $x_e,y$, linearity determines
+that block, and there are at most $r-2$ possibilities for $s$.
+The total weight of the cell is at most $(r-2)|X|/w_X\le r-2$.
+Thus the error is at most $(r-2)n^2\|P'-P\|_1=o(n^2)$.
+\end{itemize}
+Consequently
+\[
+ \tau\sum_{X,s}\frac{\lambda_{Xs}^2}{w_X}=o(n^2).
+\]
+Since $\sum_{X,s} w_X\le 2n^2$, Cauchy--Schwarz gives
+$\sum_{X,s}\lambda_{Xs}=o(n^2)$. At most $q$ marked pairs for a
+given $X,s$ are represented by any one selected block. This proves
+that the marked fraction vanishes. Now use $L\le q-1$ and let $\tau$
+decrease to zero.
+\end{proof}
+
+When $r=3$, \eqref{eq:local} gives
+$\E_{x,y} F(x,y)(P(x,y)-1/2)_+=o(1)$ by exchanging the two other
+vertices in each block. Block averaging replaces the first factor by
+$P$, so $\|(P-1/2)_+\|_1=o(1)$. For larger $r$ the local bound
+controls a sum of $r-2$ entries. Individual entries may differ,
+which is why we use a weighted second moment.
+
+\section{Weighted moments and the integer constraint}
+
+Let $Y=P/C$, with $C$ as in \eqref{eq:constants}. Write $D_P=\E_x d_P(x)^2$.
+The estimates in \eqref{eq:split} imply
+\begin{equation}\label{eq:telescope}
+ D_P=D+o(1),\qquad
+ \E_{x,y,z} F(x,y)P(x,z)P(y,z)=T+o(1).
+\end{equation}
+Indeed, telescope one replaced factor at a time, freezing the third
+vertex. The remaining factors separate into two bounded tests against
+the residual. The same argument applies to two-edge paths.
+
+\begin{lemma}\label{lem:defect}
+Define
+\[
+ R=\E_{x,z}d_F(x)Y(x,z)(1-Y(x,z)),\qquad
+ R_*=\E_{x,z}d_F(x)Y(x,z)|1-Y(x,z)|.
+\]
+Then $R\ge-o(1)$ and $R_*\le (2q-3)R+o(1)$.
+In particular $\E d_F(x)P(x,z)^2\le C D_P+o(1)$.
+\end{lemma}
+\begin{proof}
+For a block $e$ and $x\in e$, list $y_i=Y(x,z_i)$ over the $q$
+vertices $z_i\in e\diff\{x\}$. Set $h_i=1-y_i$ and $G=\sum_i h_i$.
+Then
+\[
+ h_i-G=\sum_{j\ne i}y_j-(q-1)=\frac{L(x,z_i)-1/2}{C}.
+\]
+Put $E=\sum_i(h_i-G)_+$. Summing $h_i\le G+(h_i-G)_+$
+gives $G\ge-E/(q-1)$. If any $h_i$ is negative then the positive
+terms sum to at most $(q-1)G_++E$. Thus
+\[
+ \sum_i |h_i|\le (2q-3)G+4E.
+\]
+For $G\ge0$ this follows by subtracting $G$ from twice the positive
+sum, and for $G<0$ by using $-G\le E/(q-1)$. When all terms are
+nonnegative the estimate holds as $q\ge2$.
+
+Multiply by $d_P(x)$, sum over all $(e,x)$, and divide by $n^2$.
+The terms involving $E$ give $o(1)$ by Lemma~\ref{lem:row}.
+For either $\phi(u)=1-u$ or $\phi(u)=|1-u|$ the relevant sum equals
+\[
+ \E_{x,z}d_P(x) F(x,z)\phi(Y(x,z))
+ = C\E_{x,z}d_F(x) Y(x,z)\phi(Y(x,z)).
+\]
+Here first average $F$ over the cells of $\cP\times\cP$, then use
+that $d_P$ is the class average of $d_F$.
+This proves the claims on $R,R_*$. Finally
+$\E d_F(x)P(x,z)=\E d_F(x)d_P(x)=D_P$.
+\end{proof}
+
+We give the rounding argument separately. For any nonnegative real
+numbers $u_1,\ldots,u_r$ of sum $s$,
+\begin{equation}\label{eq:round}
+ s^2-5s+6\ge -\sum_i u_i|1-u_i|.
+\end{equation}
+Independently round each $u_i$ to one of its adjacent integers
+with mean $u_i$. Its variance is $\{u_i\}(1-\{u_i\})$, with braces
+denoting fractional part. This equals $u_i(1-u_i)$ on $[0,1]$ and is
+at most $u_i(u_i-1)$ for $u_i\ge1$. The sum $Z$ is integer-valued,
+so $\E (Z-2)(Z-3)\ge0$. Expanding the second moment proves
+\eqref{eq:round}.
+
+\begin{proof}[Proof of Theorem~\ref{thm:density}]
+Consider a sequence with $N_r(H)=o(n^3)$. We may take a subsequence
+with $d$ tending to a positive limit, as a zero limit already satisfies
+our bound. Choose a uniform block $e$ and, independently, a uniform
+vertex $z$. Put
+\[
+ S=\sum_{x\in e}Y(x,z),\qquad
+ \mu=\E S=\frac{rD_P}{Cd},\qquad \Delta=\frac{rR}{d}.
+\]
+Indeed the law of a uniform endpoint of $e$ has density $d_F(x)/d$
+relative to a uniform vertex. The corresponding ordered pair of
+distinct endpoints has density $F(x,y)/d$ relative to a uniform
+ordered pair. Thus by \eqref{eq:telescope} and Lemma~\ref{lem:angle},
+\begin{align*}
+ \E S^2
+ &=\mu-\Delta +\frac{rq}{C^2 d}
+           \E_{x,y,z}F(x,y)P(x,z)P(y,z)\\
+ &\le \mu-\Delta+\frac{rD}{q C^2 d}+o(1)
+ = b\mu-\Delta+o(1).
+\end{align*}
+Here $1+1/(qC)=b$. By \eqref{eq:round} and Lemma~\ref{lem:defect},
+\[
+ \E S^2\ge 5\mu-6-\frac{rR_*}{d}
+        \ge 5\mu-6-(2q-3)\Delta-o(1).
+\]
+Pass further to limits of the bounded quantities, using the same
+notation for the limits. Jensen's inequality and the preceding
+estimates give
+\begin{equation}\label{eq:scalar}
+ 0\le\Delta\le\mu(b-\mu),\qquad
+ (5-b)\mu-6\le(2q-4)\Delta,\qquad
+ \mu\ge rd/C>0.
+\end{equation}
+In particular $\mu\le b$, giving the preliminary bound $d\le Cb/r$.
+For the improvement use
+\[
+ (b-2)(3-b)=(5-b)b-6
+ \le \big(5-b+(2q-4)b\big)(b-\mu).
+\]
+Dividing by the positive coefficient gives $b-\mu\ge g$ as in
+\eqref{eq:constants}. Hence $d\le \beta_r$. Failure of the theorem
+for any fixed $\varepsilon$ would give just such a sequence with
+$\liminf d\ge\beta_r+\varepsilon$ by taking $\delta\to0$, a contradiction.
+\end{proof}
+
+\paragraph{The role of equality.}
+The preliminary bound would require $\Delta=0$ and $\mu=b$.
+The rounding inequality then forces $(b-2)(3-b)\le0$.
+This excludes equality for $q>2$. When $q=2$ the number $b$ equals
+two. We handle simultaneous equality for three colours below.
+The quadratic inequality in \eqref{eq:scalar} can also be retained
+in place of its simpler linear consequence.
+
+\section{Simultaneous equality and derived systems}
+
+\begin{proof}[Proof of Theorem~\ref{thm:ramsey} for $t=2$]
+Suppose the conclusion fails. Choose a sequence of partial systems
+covering a $1-o(1)$ fraction of the pairs and with $o(n^3)$
+monochromatic configurations. For each colour class the density is
+at most $\beta_r+o(1)$ by Theorem~\ref{thm:density}.
+The densities sum to $1-o(1)$, impossible if $c\beta_r<1$.
+
+It remains to consider three colours of triples. Apply
+Lemma~\ref{lem:partition} simultaneously to their shadows $F_i$,
+obtaining $P_i$. Each $d_i=\E F_i$ tends to $1/3$. Put
+$W_i=\min(P_i,1/2)$. The remark after Lemma~\ref{lem:row} gives
+$\|P_i-W_i\|_1=o(1)$, so $\|F_i-W_i\|_\cut=o(1)$ and
+$\|\sum_i W_i-1\|_1=o(1)$. Indeed the sum of the $P_i$ is at
+most one pointwise and has mean tending to one.
+
+For one colour omit its index. As in \eqref{eq:telescope}, the
+edge, two-edge path and triangle densities for $W$ differ by $o(1)$
+from $d,D,T$. Thus
+\[
+ 0\le J=\E_{x,y,z}W(x,y)(1/2-W(x,z))(1/2-W(y,z))
+ =d/4-D+T+o(1)\le d/4-3D/4+o(1).
+\]
+Since $D\ge d^2$ and $d\to1/3$, we get $J=o(1)$ and $D\to1/9$.
+Set $B_i=1-2W_i$ and $K_i(x,y)=\E_z B_i(x,z)B_i(y,z)$.
+All entries are in $[0,1]$ and
+\[
+ \left\|\sum_i B_i-1\right\|_1=o(1),\qquad
+ \|d_{B_i}-1/3\|_2=o(1),\qquad
+ \E(1-B_i)K_i=8J_i=o(1).
+\]
+For $i\ne j$ the pointwise inequality
+\[
+ K_i K_j\le (1-B_i)K_i+(1-B_j)K_j+
+ \left(\sum_\ell B_\ell-1\right)_+
+\]
+follows by bounding each $K_i$ below by $K_iK_j$ on the right.
+Consequently $\E K_iK_j=o(1)$. But rearranging and applying
+Cauchy--Schwarz gives
+\[
+ \E K_i K_j
+ =\E_{z,w}\left(\E_x B_i(x,z)B_j(x,w)\right)^2
+ \ge \left(\E_x d_{B_i}(x)d_{B_j}(x)\right)^2
+ =1/81+o(1).
+\]
+This contradiction proves the assertion. Distinct blocks in a linear
+system sharing a point have all other points distinct, so four with
+a common point would span $4r-3>4r-5$ points.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:ramsey} for general $t$]
+For every $(t-2)$-set $U$, remove $U$ from the blocks containing it,
+retaining their colours. On the remaining $n'=n-t+2$ points this
+is a partial $S(2,a,n')$. Its uncovered pair fraction, averaged over
+$U$, equals the original uncovered $t$-set fraction by double counting.
+Take $\eta$ half the tolerance for the case $(2,a,c)$. At least half
+of the $\binom{n}{t-2}$ choices of $U$ satisfy that tolerance.
+Each such choice gives $\Omega((n')^3)$ monochromatic configurations,
+each spanning at most $4a-5+t-2=4(r-t)+t+1$ points upon restoration.
+The intersection of the four original blocks is exactly $U$ by the
+last observation in the preceding proof. Hence no configuration is
+counted for two different choices. This gives $\Omega(n^{t+1})$ in total.
+\end{proof}
+
+\input{many}
+\input{two}
+\input{clusters}
+
+\input{growing}
+
+\section{Scope}
+
+The estimates above stay positive at each fixed $r$. They do not
+settle the full density problem. In particular for $r=3$ the individual
+shadow inequalities permit equality in the limit. The matrix of
+weight $1/2$ between three equal classes and zero within them gives
+$d=1/3$, $D=1/9$, $T=1/36$ and $J=0$.
+This is a test of the moment constraints only. Realizability by sparse
+linear triple systems with few configurations would require additional
+information. The same issue prevents an immediate extension of our
+three-colour assertion to arbitrary fixed numbers of colours.
+
+\begin{thebibliography}{9}
+\bibitem{GS} L. Gishboliner and J. Solymosi.
+\emph{A simple counting argument for dense linear hypergraphs}.
+\href{https://arxiv.org/abs/2606.25931}{arXiv:2606.25931}, 2026.
+\bibitem{KL} P. Keevash and J. Long.
+\emph{The Brown--Erd\H os--S\'os conjecture for hypergraphs of large uniformity}.
+\href{https://arxiv.org/abs/2007.14824}{arXiv:2007.14824}, 2020.
+\bibitem{SaT} G. Santos and M. Tyomkyn.
+\emph{The Brown--Erd\H os--S\'os conjecture in dense triple systems}.
+\href{https://arxiv.org/abs/2508.09841}{arXiv:2508.09841}, 2025.
+\bibitem{ST} A. Shapira and M. Tyomkyn.
+\emph{A Ramsey variant of the Brown--Erd\H os--S\'os conjecture}.
+\href{https://arxiv.org/abs/1910.13546}{arXiv:1910.13546v3}, 2021.
+\end{thebibliography}
+\end{document}

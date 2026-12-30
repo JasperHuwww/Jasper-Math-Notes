@@ -1,0 +1,91 @@
+\section{Two colours in triple systems}\label{sec:two}
+
+\begin{theorem}\label{thm:two}
+For every fixed integer $k\ge4$, every two-coloured partial Steiner triple system
+covering a sufficiently large fraction of the pairs has
+$\Omega(n^3)$ monochromatic sets of $k$ blocks on at most $k+3$ points.
+More generally, for $t\ge2$ and $r=t+1$, the corresponding conclusion
+for almost complete partial $S(t,r,n)$ is $\Omega(n^{t+1})$ such sets
+on at most $k+t+1$ points with exactly $t-2$ common points.
+\end{theorem}
+
+In fact, count missing ordered pairs including the diagonal and let
+$\eta$ be their fraction. For triples we will prove the explicit bound
+\begin{equation}\label{eq:fixedcount}
+ N\ge \frac{n^3}{192k^4}
+ \quad\mbox{if}\quad n\ge96k^5,\quad
+ \eta\le \frac{1}{144k},
+\end{equation}
+where $N$ counts the monochromatic sets in the theorem.
+All arguments are independent of computer search.
+
+We first estimate individual components. The obstruction is that
+some small components have more than two joining pairs per angle
+on average. We will associate each such excess with links to other
+components. A binary linear algebra argument rules out cycles of
+these links in the sparse case. Section~\ref{sec:clusters} then
+justifies applying this finite argument to almost all angles of
+a putative counterexample.
+
+\subsection{Projecting from a block and from a point}
+
+For a component $K$ on $m$ triples spanning $m+3$ points, keep the
+notation $A,L$ from Lemma~\ref{lem:triangles}. Write $E(K)=3L-2A$ for the excess,
+the sum of $j-2$ over $K$.
+Call a point internal if it occurs at least twice in $\mathcal H_K$,
+and a block internal if all its points are internal. Let $p$ be the
+number of internal blocks. For $m\ge3$ each block is in a loose
+triangle, so it has at least two internal points. Hence there are
+$m-p$ distinct points of degree one, called private points, and
+$p+3$ internal points.
+
+\begin{lemma}\label{lem:fan}
+For $m\ge3$ we have
+\[
+ E(K)\le m-p-6,\qquad m+2p\le \binom{p+3}2.
+\]
+If $E(K)\ge0$, there is an angle in $K$ between two internal blocks,
+and $m\ge9$.
+\end{lemma}
+\begin{proof}
+At $r=3$ each projected hypergraph of Lemma~\ref{lem:projectionfan}
+is a forest of maximum degree three. Its vertices of degree three
+are centres of fans, namely three blocks through a point meeting
+the three points of the projecting block. With $i=p+3$ that lemma
+gives the first inequality. Counting covered pairs of internal points
+gives the second.
+
+An angle in $K$ with one block having a private point has $j\le2$,
+and with two such blocks it has $j\le1$. In the absence of an
+internal pair every loose triangle would have a pair of the latter
+kind, forcing $E<0$. Finally $E\ge0$ requires $m-p\ge6$ whereas
+$m-p\le\binom{p+3}2-3p$, forcing $p\ge3$ and $m\ge9$.
+\end{proof}
+
+A singleton angle has $E=-2$. For perspective, a strict negative
+bound proportional to $A$ cannot hold with a constant independent
+of $m$, even when all angles are in one component. The $m$ triples
+$\{i,i+2,i+3\}$, $1\le i\le m$, for $m\ge3$, span $m+3$ points.
+They intersect exactly at index differences one, two and three,
+with one point per intersection. The loose triangles have indices
+$(i,i+1,i+2)$ or $(i,i+2,i+3)$. Consecutive triangles connect all
+angles of differences one and two, and the second type brings in
+the remaining angles. Thus $A=3m-6$, $L=2m-5$ and $E=-3$.
+
+Even $E<0$ fails for individual components. A loose triangle on six
+points with every remaining pair completed by a separate private
+point gives a component with $A=24$, $L=16$ and a second one with
+$A=3$, $L=1$. The eleven triples
+\[
+ abc,\ ade,\ bdf,\ afg,\ beh,\ ahi,\ bgj,\ dgk,\ dhl,\ efm,\ egn
+\]
+give $A=31$ and $L=21$ in the component of the first angle.
+We will use the deficits of other components to pay for these excesses.
+
+Call a family of $m\ge2$ triples \emph{tight} if its span is $m+3$.
+We say it is \emph{sparse} if every subfamily of $j\ge2$ triples
+spans at least $j+3$ points. A tight component means one whose block
+family is tight. Such a family is also sparse by Lemma~\ref{lem:glue}.
+
+\input{flags}
+\input{forest}
