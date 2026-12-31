@@ -4,19 +4,31 @@ checks that the representatives are exactly the iso classes of N-vertex graphs, 
 checks each Y is PSD exactly (rational LDL^T), and checks the pointwise inequality
     beta(H) + sum_k lam_k G_k(H) + sum_b <Y_b, M_b(H)> <= bound     for every N-vertex graph H.
 Validity of each constraint family (G_k >= 0, moment blocks PSD in the limit) is proved in attack-log 11.9/11.10."""
+# Modified to validate certificate inputs and enforce checks even under python -O.
 import json, itertools, sys
 from fractions import Fraction as Fr
-D=json.load(open(sys.argv[1])); N=D["N"]; B=Fr(D["bound"])
+def require(condition, message):
+    if not condition:
+        raise SystemExit("invalid certificate: " + message)
+
+with open(sys.argv[1], encoding="utf-8") as f:
+    D=json.load(f)
+N=D["N"]; B=Fr(D["bound"])
+require(type(N) is int and N >= 4, "expected at least four vertices")
 PN=list(itertools.combinations(range(N),2))
 def adjset(edges): return {(min(a,b),max(a,b)) for a,b in edges}
 perms=list(itertools.permutations(range(N)))
 def relabel(E,p): return {(min(p[a],p[b]),max(p[a],p[b])) for a,b in E}
 def canon(E): return min(tuple(sorted(relabel(E,p))) for p in perms)
+# Orbit sizes prove coverage only for members of the intended graph family.
+require(all(type(a) is int and type(b) is int and 0<=a<N and 0<=b<N and a!=b
+            for r in D["reps"] for a,b in r), "invalid simple graph edge")
 reps=[adjset(r) for r in D["reps"]]
-cs=[canon(E) for E in reps]; assert len(set(cs))==len(cs), "duplicate classes"
+cs=[canon(E) for E in reps]
+require(len(set(cs))==len(cs), "duplicate classes")
 # all graphs covered: orbit sizes N!/|Aut(H)| must sum to 2^C(N,2) (classes already pairwise distinct)
 tot_lab=sum(len({tuple(sorted(relabel(E,p))) for p in perms}) for E in reps)
-assert tot_lab==2**len(PN), ("coverage",tot_lab)
+require(tot_lab==2**len(PN), f"coverage: {tot_lab} != {2**len(PN)}")
 print("classes ok:",len(cs))
 def pattern(roots,sp,gi):
     if gi==0: return []
@@ -34,9 +46,13 @@ def base(kind,e):
     if kind=='cut':
         if not e(2,3): return Fr(0)
         return Fr(2) if e(0,2)==e(0,3) else Fr(-1)
-lam=[Fr(v) for v in D["lam"]]; assert all(l>=0 for l in lam)
+lam=[Fr(v) for v in D["lam"]]
+require(all(l>=0 for l in lam), "negative multiplier")
+require(len(lam)==len(D["Gdesc"]), "multiplier count mismatch")
 def psd(Y):
     A=[row[:] for row in Y]; n=len(A)
+    if any(len(row)!=n for row in A): return False
+    if any(A[i][j]!=A[j][i] for i in range(n) for j in range(i)): return False
     for k in range(n):
         if A[k][k]<0: return False
         if A[k][k]==0:
@@ -48,7 +64,8 @@ def psd(Y):
                 for j in range(k,n): A[i][j]-=f*A[k][j]
     return True
 Ys=[[[Fr(v) for v in row] for row in Y] for Y in D["Y"]]
-assert all(psd(Y) for Y in Ys); print("lambda>=0 and all",len(Ys),"Y PSD: ok")
+require(len(Ys)==len(D["Bdesc"]), "block count mismatch")
+require(all(psd(Y) for Y in Ys), "expected symmetric PSD matrices")
 def code(e,roots,ex):
     cols=[e(r,v) for v in ex for r in roots]+[e(u,w) for u,w in itertools.combinations(ex,2)]
     return sum(int(c)<<i for i,c in enumerate(cols))
@@ -59,7 +76,14 @@ def gindex(roots,sp,e):
     idx=0
     for (a,b) in pairs: idx=idx*2+int(e(a,b))      # itertools.product order: first coordinate most significant
     return idx+1
-BDY=[(tuple(r),tuple(a),tuple(b),rt,{k:i for i,k in enumerate(keep)},Y) for (r,a,b,rt,keep),Y in zip(D["Bdesc"],Ys)]
+BDY=[]
+for (r,a,b,rt,keep),Y in zip(D["Bdesc"],Ys):
+    vertices=r+a+b
+    require(len(a)==len(b) and len(set(vertices))==len(vertices) and
+            all(type(x) is int and 0<=x<N for x in vertices), "invalid block vertices")
+    require(len(keep)==len(Y), "block dimension mismatch")
+    BDY.append((tuple(r),tuple(a),tuple(b),rt,{k:i for i,k in enumerate(keep)},Y))
+print("lambda>=0 and all",len(Ys),"Y PSD: ok")
 worst=None
 for H in reps:
     tot=Fr(0)
@@ -79,4 +103,5 @@ for H in reps:
     val=tot/len(perms)
     worst=val if worst is None or val>worst else worst
 print("max over classes:",worst,float(worst)," claimed bound:",B,float(B))
-assert worst<=B; print("CERTIFICATE VERIFIED: shadow edge density <=",float(B))
+require(worst<=B, f"maximum {worst} exceeds bound {B}")
+print("CERTIFICATE VERIFIED: shadow edge density <=",float(B))
