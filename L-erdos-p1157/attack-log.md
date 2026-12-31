@@ -1,5 +1,13 @@
 # BES(7,4): multi-direction attack log (from 2026-12-23)
 
+**Three-cycles and the joint use of (H), 2026-12-30.** Items 679–682, §§12.828–831. [Four-role packing](crossing-trades.md) and [oriented stars](crossing-cycles.md) give two simultaneous partial Latin tables. [Composition §7](crossing-composition.md) reduces BES to a product of two disjoint tables with hereditary (H) at all three pivots. Section 9 rules out deducing (H) itself for every such product, even at vanishing board error. Its example has many witnesses. The existence question for the product stays open. Provisional local hand proofs and finite checks.
+
+**Rank under deletion and signed crossing maps, 2026-12-30.** Items 670–678, §§12.819–827. [Catalan moments](latin-catalan.md) gives border rank at least $(2-o(1))n$ on two regular parts at ordinary scarcity. A [selected subtable](latin-thin-rank.md) exceeds twice its order by a fixed fraction, uniformly under further small deletions and bounded nonvanishing weights. [Numerical nullity](latin-small-singular.md) identifies the random label-sign defect with a robust matching deficit. [Crossing Hall](crossing-hall.md) and [crossing tree](crossing-tree.md) lift almost the whole occupied space to both spectral signs in the scarce case. Local hand proofs with finite checks. No contradictory general upper bound.
+
+**Rank tests on a regular input part, 2026-12-30.** Items 665–669, §§12.814–818. [Regular input](latin-regular-input.md) gives a same-order reduction from any dense partial table. [Commutator cover](latin-commutator-cover.md) gives a direct cubic criterion and an inequality simultaneous in every intermediary matrix. [Slice defect](latin-slice-defect.md) forces border rank $n+\Omega(\sqrt n)$ at zero count without invertibility, and a linear excess follows with an invertible linear slice. [Marked hosts](latin-border-rank.md) treat full Latin tables under a local three-slice test. The general upper bound needed for a contradiction is open. Separately [horizontal boundary](horizontal-boundary.md), items 663–664, shows why fixed-rank limiting identities alone do not control the terminal term. Local hand proofs with finite checks.
+
+**Tests on the Latin incidence tensor, 2026-12-30.** Items 659–662, §§12.808–811. [Two-step products](latin-product-space.md) of matching matrices give a test equivalent to nonvanishing ordinary octahedron density by sampling only $n$ actual products. [Weighted slices](latin-tensor-norms.md) and [realigned projections](latin-realignment.md) give sufficient criteria robust to approximation, conditional on the earlier BES inputs. The Ramsey [paired sign argument](ramsey/paired-sign-rank.md) improves the signed removal factor below to two. Provisional hand proofs with finite checks. No unrestricted BES proof.
+
 **A finite rank reduction for BES, 2026-12-30.** Item 658, §12.807. [Crossing rank removal](crossing-rank-removal.md) puts all three orientations on the actual triple space. One can eliminate every target by deleting at most twice the maximum real crossing rank, or three times the mean signed rank. This makes a quadratic rank lower bound at fixed positive density equivalent to the original problem. The lower bound is open. Provisional hand proof and exact finite checks.
 
 **Partial Latin spectra and exact avoidance, 2026-12-30.** Items 654–657, §§12.803–806. [Sector counting](sector-counting.md) removes the host discrepancy assumption for the local second-positive-eigenvalue criterion. On the whole board the same spectral test forces a weighted product law and a quantitative sixth-power lower bound for ordered seven-point counts. [Opposite lifts](opposite-lifts.md) gives common restrictions of the two spectral signs at zero count, with a quadratic-dimensional test and a logarithmic list. The half-density three-star examples fail exact agreement on every nonzero occupied input. Provisional hand proofs with finite checks. No unrestricted BES proof.
@@ -9893,3 +9901,119 @@ To replace the projections by their predictors, replace the roles by bounded ste
 ### 12.807. Finite removal from real or signed crossing rank (2026-12-30)
 
 [Crossing rank removal §§1–5](crossing-rank-removal.md). [PROOF, provisional hand proof] Put the loop-deleted occupied matrices for the three orientations on a common space indexed by the actual triples. Write $r$ for the maximum rank of a real pivot-weighted sum and $\bar r$ for the mean rank with independent fair signs at the pivots. One can delete at most $\min(2r,3\bar r)$ triples to eliminate all four-sets on at most seven points. The rank-maximizing range projection gives a fractional vertex cover by its diagonal. For signs scale on the endpoints of a matching and pair the four indices of the trace. Thus unrestricted BES is equivalent to a quadratic lower bound on either rank parameter at every fixed lower density. This lower bound remains open. Single-table deletion numbers can be one with both ranks unbounded. [Integer tests](code/check_codex_crossing_rank.py) passed on 888 tables with 66,448 sign patterns, and on seven further fans and their deletions.
+
+### 12.808. The paired-sign improvement to finite removal (2026-12-30)
+
+[Crossing rank removal §3.1](crossing-rank-removal.md). [JOINT CONSEQUENCE, provisional hand proof] The parallel Ramsey session's [sign flip](ramsey/paired-sign-rank.md) improves the factor three in §12.807 to two, including a robust threshold version. For $0\le t<1$, the mean number of singular values above $t$ in a signed occupied sum is at least $(1-t)$ times the maximum matching number, hence at least $(1-t)(|E|-f_{\rm lat}(n))/2$ with all orientations. Independently checked the projection argument and reran [integer tests](code/check_codex_crossing_rank.py) with factor two on 888 tables and 66,448 sign patterns up to reversal. The needed lower bound at fixed density is open.
+
+### 12.809. Weighted slices and approximating tensors (2026-12-30)
+
+[Latin tensor norms §§1–2](latin-tensor-norms.md). [PROOF, provisional hand proof] For the weighted incidence tensor $T$ of a partial Latin table with normalized octahedron count $\nu$, any orthonormal list satisfies $\sum_i\|T_{u_i}\|_{S_4}^8\le\nu n^5$. Remove at most $\nu n/a^8$ directions on a single axis to get the uniform bound $a\sqrt n$ in the orthogonal complement. Consequently every tensor within relative Euclidean error $\rho<1$ of a unit-modulus weighting at fixed positive density has nuclear norm $\gg n^{3/2}\nu^{-1/8}$. Bounded normalized costs therefore force the superquadratic conclusion of [ordinary scarcity §1](ordinary-scarcity.md) under its inputs. This leaves unrestricted algebraic tensor rank open.
+
+### 12.810. Octahedra via the space of two-step products (2026-12-30)
+
+[Latin product space §§1–5](latin-product-space.md). [PROOF, provisional hand proof] At density $\delta$, an $r$-dimensional span of the products $M_s^*M_t$ forces $\nu\ge\delta^4 n/r$. Even an arbitrary mark of density $\delta$ in a host with this product bound has $\nu_{\rm mark}\ge\delta^8 n/r$. There is an approximation version and a mixed test of arbitrary length. Conversely the span of $n$ independently sampled actual products captures normalized squared energy at least $\nu/2$ in expectation. [Checker](code/check_codex_latin_tensors.py) passed on 573 tables, 373,504 ordered dictionaries and 1,793 complex contractions. The BES application uses [ordinary scarcity §1](ordinary-scarcity.md), including the metric and inverse inputs.
+
+### 12.811. Projections on internal matrix coordinates (2026-12-30)
+
+[Latin realignment §§1–4](latin-realignment.md). [PROOF, provisional hand proof] On orthogonal blocks with input dimensions $a_i b_i,b_i' c_i$, allow arbitrary outer matrix entries coupled via an arbitrary $\ell_i$-dimensional subspace of the $b_i$ by $b_i'$ internal pair. The normalized squared captured energy of the weighted table is at most $(\nu\max\ell_i\sum a_i c_i\ell_i/n)^{1/4}$. This includes direct sums of matrix multiplication with arbitrary orthonormal input changes and arbitrary output maps. In the equal-order additive offset family over odd finite fields of order $p$, the deterministic offset $i^2j$ gives the exact minimum $\nu=1-(1-1/p)^3$, showing the scale of the space-dimension dependence. [Checker](code/check_codex_latin_tensors.py) passed 42 offset boards.
+
+### 12.812. An explicit nonzero boundary in the horizontal rank chain (2026-12-30)
+
+[Horizontal boundary §§1–4](horizontal-boundary.md). [PROOF, provisional hand proof] The indicator that the bivector $z$ is singular in even dimension passes the full subspace test of [horizontal grading §2](horizontal-grading.md) and has tight fixed-rank masses. Yet the adjacent term of [horizontal chain](ramsey/horizontal-chain.md) tends to a strictly negative value as rank tends to infinity after dimension. Thinning to density $1/(2p)$ gives $-1/4+O(1/p)$ at every fixed rank with an absolute constant after the dimension limit. These examples have many edges. They exclude a general argument setting the terminal term to zero by the cited tests alone.
+
+### 12.813. Asymmetric laws of pure negative horizontal fields (2026-12-30)
+
+[Horizontal boundary §§5–6](horizontal-boundary.md). [PROOF, provisional hand proof] For the same singularity indicator the limiting $P_2^-$ field takes the values $a(-1)^{d+1}p^d/(2(p+1))$ with probabilities $a/\prod_{j=1}^d(p^j-1)$ for $d\ge0$, with $a$ the limiting nonsingularity probability. Its reflection is mutually singular and has exactly the same moments. Thus the vanishing odd moments do not imply symmetry even in this class of diffuse projections of indicators. [Exact tests](code/check_codex_horizontal_boundary.py) passed, including 775 Fourier inputs, 21,024 quotient rows and 67,600 plane pairs. Independence remains an extra restriction.
+
+### 12.814. A three-slice border rank test for full hosts and marks (2026-12-30)
+
+[Latin border rank §§1–4](latin-border-rank.md). [PROOF, provisional hand proof] For a full host let $\bar k$ be the mean least excess of border rank above $n$ on three matching slices, allowing arbitrary nonzero complex weights. A density-$\delta$ mark satisfies $2\delta-\delta^2\le4\bar k/n+2\nu_{\rm mark}^{1/8}$. This follows from alternating flattening, a sparse commutator and a mixed four-table count. For a global rank bound $n+o(n)$ this gives the earlier superquadratic conclusion at every fixed marked density under the ordinary-scarcity inputs. A partial-table version gives a gap above almost all large slice degrees. [Integer tests](code/check_codex_latin_border.py) passed, including 42,784 ordered slice triples.
+
+### 12.815. Cubic output counts from a common intermediary (2026-12-30)
+
+[Latin commutator cover §§1–5](latin-commutator-cover.md). [PROOF, provisional hand proof] In a partial table of minimum input degree $\alpha n$, if $\operatorname{rank} K\ge(1-\alpha/4)n$ and $\sum_{s,t}\operatorname{rank}(M_s K M_t-M_t K M_s)\le\alpha^7 n^3/16384$, there are at least $\alpha^4 n^3/128$ unordered four-sets at the output pivot for $n\ge32/\alpha^3$. Two successive basis choices control the sum of directed symbol differences, giving a large set of similar rows. An invertible combination of the weighted slices and border rank $\le(1+\alpha^7/32768)n$ suffice. This finite result uses no octahedron estimate. [Tests](code/check_codex_commutator_cover.py) passed on 576 boards.
+
+### 12.816. A uniform rank inequality for every intermediary (2026-12-30)
+
+[Latin commutator cover §§6–8](latin-commutator-cover.md). [PROOF, provisional hand proof] With the same minimum input degree, degree spread $\le\alpha^2 n/16$ and minimum output degree $\beta n$, subcubic output counts force $\sum_{s,t}\operatorname{rank}(M_s K M_t-M_t K M_s)\ge(\alpha^4\beta^2/1024)n^2\operatorname{rank}K$ simultaneously for every matrix $K$ and every nonzero weighting, over any field. Use the rows and columns of an invertible minor of actual size $\operatorname{rank}K$. Without the minimum degree, a padded upper triangular example has exact commutation and subcubic counts at positive density. No rank upper bound giving an unrestricted solution is known.
+
+### 12.817. A zero-witness border rank gap without invertibility (2026-12-30)
+
+[Latin slice defect §§1–7](latin-slice-defect.md). [PROOF, provisional hand proof] Under the nearly regular degree assumptions in §12.816, absence at the input and output pivots forces complex border rank greater than $n+\sqrt{n\min(\alpha^2/16,\beta/2)}$ for every nonzero weighting. For rank $\le n+k$, $2k+1$ small enough compared with $\sqrt n$, the quantitative version gives $\gg_{\alpha,\beta} n^2/(k+1)$ actual witnesses. A degeneration yields a label subspace with an $n$-dimensional space of simultaneous symmetrizers. Two successive matrices with forbidden opposite entries bound their possible support. [Tests](code/check_codex_commutator_cover.py) passed on 9,872 supported positions and 8,008 pivot-load comparisons. The limiting argument is by hand.
+
+### 12.818. One regular input part at the original order (2026-12-30)
+
+[Latin regular input §§1–4](latin-regular-input.md). [PROOF, provisional hand proof] From any $\delta n^2$ partial table obtain one of the same order with input degree exactly $\lfloor\delta n/6\rfloor$ and both other minimum degrees at least $\delta^2 n/100$ for $n\ge400/\delta^2$. Prune, split incidences, then round in a kernel preserving every input sum and changing all other sums by less than four. Triple sets project injectively with no increase of span. Thus any dense free sequence in unrestricted BES supplies a regular-input sequence satisfying §§12.809–810 and §§12.815–817 simultaneously with their stated assumptions. The operation can change ranks. [Exact tests](code/check_codex_regular_input.py) passed on 15 small boards, 64 split vertices and 2,429 rational kernel moves.
+
+### 12.819. Two regular parts without changing the order (2026-12-30)
+
+[Biregular preparation](latin-biregular.md). [PROOF, provisional hand proof] A dense partial Latin table supplies one of the same order with both designated parts exactly regular of linear degree. First extract a linear-size large-cut block with minimum degree, then solve a bipartite flow problem with vertex demands equal to prescribed multiples of one degree. Split incidences according to these demands. The label part can have isolates. No new four-set on at most seven points arises.
+
+### 12.820. Catalan traces and the factor two (2026-12-30)
+
+[Catalan moments §§1–5](latin-catalan.md). [PROOF, provisional hand proof] When $\nu=o(1)$ and squared row and column sums are one with entries $O(n^{-1/2})$, random signed sums have expected rank $n-o(n)$. Interlaced trace pairs reduce to a mixed four-table count. The other pairings give Catalan moments, also with auxiliary matrices. Exterior multiplication then gives complex border rank at least $(2-o(1))n$, in particular for every unit phase weighting after §12.819 under the ordinary-scarcity input. [Tests](code/check_codex_latin_catalan.py) cover 948 interlaced sums and the finite identities listed in §12.822.
+
+### 12.821. A Gaussian comparison uniform in the label contraction (2026-12-30)
+
+[Gaussian tree comparison](latin-gaussian.md). [PROOF, provisional hand proof] For partial Latin tensors with entries $O(n^{-1/2})$ and $\nu=o(1)$ the normalized expected Gaussian dilation moments agree up to $o(1)$ with the empty-word tree moments, including any label contraction and fixed auxiliary matrices with both squared sums identity. A four-vertex contraction with six arbitrary operator contractions costs $O(n\nu^{1/4})$ by doubling a triangle and using §12.809. Truncate the remaining Gaussian pairs at a fixed height before taking the order limit.
+
+### 12.822. Projection energy and substitution (2026-12-30)
+
+[Projection test §§1–5](latin-projection-test.md). [PROOF, provisional hand proof] If removal of any $k$ label directions leaves positive normalized energy on all projection pairs of rank sum at least $(1+\zeta)n$, complex border rank is at least $k+(2-2\zeta-o(1))n$ for $0\le\zeta<1$, under §12.821. The Schur complement at the root produces a nonnegative transport matrix in two eigenbases. A large normalized root trace forces two high-dimensional projections of small energy. [Local tests](code/check_codex_latin_gaussian.py) include 54 tree traces and 200 dimension comparisons. The limit argument is by hand.
+
+### 12.823. Actual dense subtables above twice the order (2026-12-30)
+
+[Robust subtable rank §§1–5](latin-thin-rank.md). [PROOF, provisional hand proof] A dense table with $\nu=o(1)$ contains an actual dense subtable of linear order $n$ on which arbitrary further deletions of at most $\eta n^2$ entries and arbitrary weights of moduli in $[\beta,1]$ still give complex border rank at least $(2+\eta)n$. Here $\eta>0$ depends on initial density and fixed $\beta>0$. Thin labels to fit a large block, then thin entries to control every two-projection error by the common-neighbour bound. Apply §12.822. Under [ordinary scarcity](ordinary-scarcity.md) this is necessary on a subtable of a hypothetical dense free sequence. Individual deletions can increase rank. No contradictory upper bound is known here.
+
+### 12.824. An asymptotic formula for numerical nullity (2026-12-30)
+
+[Small singular values §§1–4](latin-small-singular.md). [PROOF, provisional hand proof] For any prescribed label contraction with $O(n)$ columns in §12.821, the small singular mass equals the limiting projection-pair dimension defect at vanishing energy thresholds, with both limsup and liminf versions and two probability bounds. This holds for independent real coefficients with mean zero, variance one and bounded fourth moments. Use the root resolvent, Gaussian rotation and a third derivative replacement with summable cost from §12.809.
+
+### 12.825. Signed matchings and a rank separation at linear minimum degree (2026-12-30)
+
+[Small singular values §§5–7](latin-small-singular.md). [PROOF, provisional hand proof] At the original labels the two projections may be coordinate, giving exactly the maximum matching deficit under edge deletion. Independent label signs attain the same limiting worst exact nullity under vanishing deletion budgets even allowing adaptive deletion. A three-block table with minimum degree $n/3$ and $\nu=o(1)$ has vanishing initial signed nullity fraction but limiting numerical defect $1/3$. [Exact checks](code/check_codex_small_singular.py) passed at 2,867 graph budgets and 86 sign assignments.
+
+### 12.826. Robust matching from occupied cells by crossings (2026-12-30)
+
+[Crossing Hall §§1–3](crossing-hall.md). [PROOF, provisional hand proof] For any occupied subset $S$ and any board subset $H$ with $|S|-|H|\ge\delta n^2$, at least $c_\delta n^3$ nonloop crossings lead from $S$ outside $H$, even when both matched arms must lie in $S$. Use the half-cap argument on $1_S-1_H$. This gives linearly many edge-disjoint matchings each missing at most $\delta n^2$ occupied inputs. Under $Q^\circ=o(n^3)$ they can land entirely in the holes.
+
+### 12.827. Signed crossing spectra and nearly full occupied lifts (2026-12-30)
+
+[Crossing tree §§1–6](crossing-tree.md). [PROOF, provisional hand proof] At $\nu=o(1)$ each prescribed directed subgraph of the crossing moves obeys the signed numerical nullity comparison at deletion scale $n^3$. Track one coordinate along interlaced words. By §12.826 the map from occupied columns has $|E|-o(n^2)$ rank with high probability. If $Q^\circ=o(n^3)$ as well, both spectral signs lift a common subspace of dimension at least $|E|-\epsilon n^2$ with bounded norms at every fixed $\epsilon>0$. At zero budget the restrictions to occupied positions agree exactly. [Tests](code/check_codex_crossing_tree.py) covered 10,566 projection words and 32,768 signed mask comparisons. This does not rule out density below half.
+
+### 12.828. A four-role packing for crossings (2026-12-30)
+
+[Crossing trades §§1–7](crossing-trades.md). [PROOF, provisional hand proof] For any partial Latin table one can pack $|E|-o(n^2)$ crossings with the source, each of the two matched arms and the target separately injective. The arms can be required to agree in any bounded colouring. A price gap forces cubic total slack by taking the earliest significant arm bin in many columns. Use fractional duality and a rounding argument with equalized survival probabilities. At subcubic ordered count this gives an occupied relabelling and a hole table with both new shadows inside the original label shadows.
+
+### 12.829. Optimal oriented star packings and cycles (2026-12-30)
+
+[Crossing cycles §§1–6](crossing-cycles.md). [PROOF, provisional hand proof] For any fixed oriented simple graph on $k$ arms with $m\ge1$ prescribed crosses, the three separate capacities on arms, sources and targets admit $|E|/\max(k,m)-o(n^2)$ copies. The proof uses two opposite rectangles, a common bin of column averages of target prices and rounding with small pair loads. For cycles of any fixed length at least three, the two new tables in §12.828 now have identical label shadows, with inverse cyclic shifts on exactly the used domains. There are asymptotically $\exp(|E|\log n+o(n^2\log n))$ near-complete choices with a slowly growing length. [Finite checks](code/check_codex_crossing_cycles.py) include 49,644 stars and 86,494 joint loads.
+
+### 12.830. A paired formulation with hereditary (H) (2026-12-30)
+
+[Crossing composition §§1–3,7](crossing-composition.md). [PROOF, provisional hand proof] A hypothetical dense free sequence gives, at any fixed small relative loss, a dense free product $M_s=A_s B_s^{-1} A_s$ with $A,B$ disjoint, $B$ disjoint from $M$, $A$ arbitrarily close in board support to $M$, and $B_s^{-1}A_s$ a union of three-cycles. Every partial Latin subtable of $A\cup B$ satisfies (H) at all pivots by the proposal bound and strip certificates. The assertion that such products have a witness is equivalent to general BES and remains open. This uses actual original triples in the product.
+
+### 12.831. Failure of (H) transfer through the paired formulation (2026-12-30)
+
+[Crossing composition §§4–6,9](crossing-composition.md). [PROOF, provisional hand proof] On full inputs obtain vanishing loss via fixed prefix times of a slowly lengthening rounding scheme. Every nonzero cyclic shift can satisfy hereditary (H) simultaneously while the zero shift fails. A seven-point base times binary addition gives the disjoint pair in §12.830 with vanishing board error and product density $3/7+o(1)$. The product fails (H) at every orientation, with a sign test tending to $(3/7)^4$. It has cubic witness count. [Local checks](code/check_codex_crossing_composition.py) include all 5,985 base four-sets and 71,442 product identities.
+
+### 12.832. An obstruction to vanishing coverage loss (2026-12-30)
+
+[Crossing variance §§1–3](crossing-variance.md). [PROOF, provisional hand proof] The integer sum table on a triangle has additive squared residual determined by its three pair shadows. Every partial Latin table differing in only $o(n^2)$ occupied pairs across the three shadows fails (H) at all pivots by slowly oscillating bilinear phases. Thus §12.830 cannot be upgraded to vanishing loss for arbitrary partial inputs by preserving those shadows. This example has cubic counts.
+
+### 12.833. Observable-preserving packing (2026-12-30)
+
+[Crossing catalogue §§1–5](crossing-catalogue.md). [PROOF, provisional hand proof] Round a fractional matching in any fixed-uniformity multihypergraph on $O(N)$ vertices with maximum pair load $o(1)$ while preserving simultaneously $\exp(o(N))$ prescribed bounded linear observables to error $o(N)$. Conditional concentration controls the proposal and surviving sums, and total trimming and conflict costs control all tests together.
+
+### 12.834. Shared-label tests and linear (H) bounds (2026-12-30)
+
+[Crossing integrals §§1–5](crossing-integrals.md). [PROOF, provisional hand proof] For a fixed number of different label matchings at a common label, compare all one-endpoint tests and all binary factors between separate slots with bounded reference densities. Use short strips, empirical lists and separation for colours. For the outputs of §12.830 obtain $\|W h_f\|_2^2\le C^4 b(f)+o(1)$ uniformly, even on arbitrary further Latin sublists. The two-shift comparison (4) includes the original matching if compared to a different shift.
+
+### 12.835. Simultaneous shifts of any fixed odd-order group (2026-12-31)
+
+[Crossing groups §§1–5](crossing-groups.md). [PROOF, provisional hand proof] A separate source and target capacity per inverse pair gives a tournament of requirements with individual price thresholds. At every fixed positive loss one can cover the arms by free actions of the group, with all nonidentity shifts Latin and their union admitting the hereditary linear (H) estimate. Any pair of different shifts admits the common-label test at the chosen pivot. Positive shifts land inside the original support and, under subcubic crossing count, negatives land outside. The unshifted table is an exact product on the retained domains.
+
+### 12.836. Vanishing loss with two uniform projections (2026-12-31)
+
+[Crossing uniform §§1–5](crossing-uniform.md). [PROOF, provisional hand proof] Suppose the occupied board and one other pair shadow have cut discrepancy $o(1)$ from fixed density $\delta>0$. Use constant fractional weights, a tournament with at most two pinned vertices and a summed overload bound. Then §12.835 with no arm colours covers all but $o(n^2)$ occupied arms, with linear (H) constant $\delta^{-8}$ per shift. The normalized catalogue references (2) are explicit and depend on the sign of the direction alone.

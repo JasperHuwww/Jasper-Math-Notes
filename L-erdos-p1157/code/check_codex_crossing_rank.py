@@ -84,7 +84,7 @@ def check(table):
 
     if len(moves) <= 11:
         ranks = [from_weights((1,)+w) for w in product([-1, 1], repeat=len(moves)-1)]
-        assert 3*sum(ranks) >= k*len(ranks)
+        assert 2*sum(ranks) >= k*len(ranks)
         assert k <= 2*max([max(ranks)]+[from_weights([rng.randrange(1, 50)
                            for _ in moves]) for _ in range(4)])
         tot["sign patterns up to reversal"] += len(ranks)

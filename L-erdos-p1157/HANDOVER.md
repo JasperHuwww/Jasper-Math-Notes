@@ -2,7 +2,15 @@
 
 ## Codex continuation, 2026-12-28 (local drafts, not posted)
 
-The historical handover below is retained. The local continuation runs through [§§12.101–807](attack-log.md). No ProofMesh state was queried or changed. All new proofs are unrefereed. The general BES(7,4) problem remains open in these notes.
+The historical handover below is retained. The local continuation runs through [§§12.101–836](attack-log.md). No ProofMesh state was queried or changed. All new proofs are unrefereed. The general BES(7,4) problem remains open in these notes.
+
+**Three-cycles and the joint use of (H), 2026-12-30.** Items 679–682, §§12.828–831. [Four-role packing](crossing-trades.md) and [oriented stars](crossing-cycles.md) give two simultaneous partial Latin tables. [Composition §7](crossing-composition.md) reduces BES to a product of two disjoint tables with hereditary (H) at all three pivots. Section 9 rules out deducing (H) itself for every such product, even at vanishing board error. Its example has many witnesses. The existence question for the product stays open. Provisional local hand proofs and finite checks.
+
+**Rank under deletion and signed crossing maps, 2026-12-30.** Items 670–678, §§12.819–827. [Catalan moments](latin-catalan.md) gives border rank at least $(2-o(1))n$ on two regular parts at ordinary scarcity. A [selected subtable](latin-thin-rank.md) exceeds twice its order by a fixed fraction, uniformly under further small deletions and bounded nonvanishing weights. [Numerical nullity](latin-small-singular.md) identifies the random label-sign defect with a robust matching deficit. [Crossing Hall](crossing-hall.md) and [crossing tree](crossing-tree.md) lift almost the whole occupied space to both spectral signs in the scarce case. Local hand proofs with finite checks. No contradictory general upper bound.
+
+**Rank tests on a regular input part, 2026-12-30.** Items 665–669, §§12.814–818. [Regular input](latin-regular-input.md) gives a same-order reduction from any dense partial table. [Commutator cover](latin-commutator-cover.md) gives a direct cubic criterion and an inequality simultaneous in every intermediary matrix. [Slice defect](latin-slice-defect.md) forces border rank $n+\Omega(\sqrt n)$ at zero count without invertibility, and a linear excess follows with an invertible linear slice. [Marked hosts](latin-border-rank.md) treat full Latin tables under a local three-slice test. The general upper bound needed for a contradiction is open. Separately [horizontal boundary](horizontal-boundary.md), items 663–664, shows why fixed-rank limiting identities alone do not control the terminal term. Local hand proofs with finite checks.
+
+**Tests on the Latin incidence tensor, 2026-12-30.** Items 659–662, §§12.808–811. [Two-step products](latin-product-space.md) of matching matrices give a test equivalent to nonvanishing ordinary octahedron density by sampling only $n$ actual products. [Weighted slices](latin-tensor-norms.md) and [realigned projections](latin-realignment.md) give sufficient criteria robust to approximation, conditional on the earlier BES inputs. The Ramsey [paired sign argument](ramsey/paired-sign-rank.md) improves the signed removal factor below to two. Provisional hand proofs with finite checks. No unrestricted BES proof.
 
 **A finite rank reduction for BES, 2026-12-30.** Item 658, §12.807. [Crossing rank removal](crossing-rank-removal.md) puts all three orientations on the actual triple space. One can eliminate every target by deleting at most twice the maximum real crossing rank, or three times the mean signed rank. This makes a quadratic rank lower bound at fixed positive density equivalent to the original problem. The lower bound is open. Provisional hand proof and exact finite checks.
 
@@ -1554,6 +1562,64 @@ The historical handover below is retained. The local continuation runs through [
 657. Logarithmic lists and a sharp signed obstruction in three stars. [Opposite lifts §§4–7](opposite-lifts.md). See §12.806.
 
 658. Finite removal from real or signed crossing rank. [Crossing rank removal §§1–5](crossing-rank-removal.md). See §12.807.
+
+659. The paired-sign improvement to finite removal. [Crossing rank removal §3.1](crossing-rank-removal.md). See §12.808.
+
+660. Weighted slices and approximating tensors. [Latin tensor norms §§1–2](latin-tensor-norms.md). See §12.809.
+
+661. Octahedra via the space of two-step products. [Latin product space §§1–5](latin-product-space.md). See §12.810.
+
+662. Projections on internal matrix coordinates. [Latin realignment §§1–4](latin-realignment.md). See §12.811.
+
+663. An explicit nonzero boundary in the horizontal rank chain. [Horizontal boundary §§1–4](horizontal-boundary.md). See §12.812.
+
+664. Asymmetric laws of pure negative horizontal fields. [Horizontal boundary §§5–6](horizontal-boundary.md). See §12.813.
+
+665. A three-slice border rank test for full hosts and marks. [Latin border rank §§1–4](latin-border-rank.md). See §12.814.
+
+666. Cubic output counts from a common intermediary. [Latin commutator cover §§1–5](latin-commutator-cover.md). See §12.815.
+
+667. A uniform rank inequality for every intermediary. [Latin commutator cover §§6–8](latin-commutator-cover.md). See §12.816.
+
+668. A zero-witness border rank gap without invertibility. [Latin slice defect §§1–7](latin-slice-defect.md). See §12.817.
+
+669. One regular input part at the original order. [Latin regular input §§1–4](latin-regular-input.md). See §12.818.
+
+670. Two regular parts without changing the order. [Biregular preparation](latin-biregular.md). See §12.819.
+
+671. Catalan traces and the factor two. [Catalan moments §§1–5](latin-catalan.md). See §12.820.
+
+672. A Gaussian comparison uniform in the label contraction. [Gaussian tree comparison](latin-gaussian.md). See §12.821.
+
+673. Projection energy and substitution. [Projection test §§1–5](latin-projection-test.md). See §12.822.
+
+674. Actual dense subtables above twice the order. [Robust subtable rank §§1–5](latin-thin-rank.md). See §12.823.
+
+675. An asymptotic formula for numerical nullity. [Small singular values §§1–4](latin-small-singular.md). See §12.824.
+
+676. Signed matchings and a rank separation at linear minimum degree. [Small singular values §§5–7](latin-small-singular.md). See §12.825.
+
+677. Robust matching from occupied cells by crossings. [Crossing Hall §§1–3](crossing-hall.md). See §12.826.
+
+678. Signed crossing spectra and nearly full occupied lifts. [Crossing tree §§1–6](crossing-tree.md). See §12.827.
+
+679. A four-role packing for crossings. [Crossing trades §§1–7](crossing-trades.md). See §12.828.
+
+680. Optimal oriented star packings and cycles. [Crossing cycles §§1–6](crossing-cycles.md). See §12.829.
+
+681. A paired formulation with hereditary (H). [Crossing composition §§1–3,7](crossing-composition.md). See §12.830.
+
+682. Failure of (H) transfer through the paired formulation. [Crossing composition §§4–6,9](crossing-composition.md). See §12.831.
+
+683. An obstruction to vanishing coverage loss. [Crossing variance §§1–3](crossing-variance.md). See §12.832.
+
+684. Observable-preserving packing. [Crossing catalogue §§1–5](crossing-catalogue.md). See §12.833.
+
+685. Shared-label tests and linear (H) bounds. [Crossing integrals §§1–5](crossing-integrals.md). See §12.834.
+
+686. Simultaneous shifts of any fixed odd-order group. [Crossing groups §§1–5](crossing-groups.md). See §12.835.
+
+687. Vanishing loss with two uniform projections. [Crossing uniform §§1–5](crossing-uniform.md). See §12.836.
 
 **Parallel literature audit.** See [comparison](ramsey/wp-map.md), [source audit](ramsey/wp-audit.md), [transfer](ramsey/wp-transfer.md), [tripartite case](ramsey/wp-tripartite.md) and [inventory](ramsey/wp-inventory.md) from the other local thread. The factorial identity in the comparison is used in item 34. It distinguishes prisms from reversal supports.
 

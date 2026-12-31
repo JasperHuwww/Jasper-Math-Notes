@@ -2,7 +2,9 @@
 All extrema here concern necessary inequalities in the dimension limit.
 """
 from fractions import Fraction as Q
-def bound(p,x):
+
+
+def bound(p,x,plane_max=None):
     r=Q(1,p)
     C=1/(1-r)
     h=C*r
@@ -23,6 +25,11 @@ def bound(p,x):
     assert 0<x<=x1<=h/2<r and x1<L<=B and E>0 and eta>0 and N>0
     assert 0<a<=Q(1,2) and b>0 and d0>0
     tail=r*r*M*(1-x+N)/2
+    td=p*b
+    if plane_max is not None:
+        assert 0<plane_max<=p*p-p
+        td=plane_max*r/((1-r)*(1-r*r))-p*p*x
+        assert td>=0
     jmin=L-p*x
     jmax=B-p*x
     def cost(d,v):
@@ -31,7 +38,7 @@ def bound(p,x):
         # The scalar coefficient is between L and B+a*m+t.
         z=C*(B*jmaxdv+(d0-d)*max(0,-jmin)+(a*v+t)*max(0,jmax))
         z+=t*(N+r*v)+(1-a)*C*r*v/2-r*(C-p*x1)*v
-        z+=p*b*(N-r*r*(d+v))+tail
+        z+=td*(N-r*r*(d+v))+tail
         z+=r*v+r*r*((B+a*m)*v+(v+sigma/P)/2)
         z-=r*(1+r)*(B*(B-x1)-(2*B-x1)*(d0-d))
         return z

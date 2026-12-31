@@ -14,10 +14,10 @@ $$
 $$
 over independent fair signs on the pivots. Then
 $$
- \boxed{\quad \Delta\le\tau\le\min(2r,3\bar r),
+ \boxed{\quad \Delta\le\tau\le2\bar r,
               \qquad \bar r\le r\le 2\tau.\quad}                \tag{1}
 $$
-In the restricted version $\Delta$ only concerns the designated witnesses. Every maximal matching of $G$ yields a deletion list of size at most $3\bar r$ by taking both endpoints of its edges. A second list of size at most $2r$ comes from one maximum-rank matrix.
+In the restricted version $\Delta$ only concerns the designated witnesses. Every maximal matching of $G$ yields a deletion list of size at most $2\bar r$ by taking both endpoints of its edges. A second list of size at most $2r$ comes from one maximum-rank matrix.
 
 For the correspondence, a transposition exchanges two occupied crosses belonging to two different matched arms at $s$. Both rows and both columns are distinct, and the crossed labels differ from $s$. Equal crossed labels give six points, different ones give seven. Conversely a four-set on at most seven points has at least two vertices per part by linearity. Two parts have size exactly two and all four pairs between them occur. A repeated label in the third part occupies opposite corners, giving the required transposition of the complementary pair. Thus a cover suffices, even though deleting a matched arm may also destroy the witness. Restricting to a fixed cover, the complementary principal submatrix of every sum vanishes. This gives the upper rank bound $2\tau$ by splitting into the covered rows and the remaining rows supported on the covered columns.
 
@@ -61,13 +61,22 @@ $$
              \le\mathbb E\operatorname{rank}(C)\,
                             \mathbb E\operatorname{tr} C^4 .
 $$
-Compression cannot raise rank and the diagonal scalings are invertible. Letting $u$ decrease proves $\bar r\ge k/3$. For a maximal matching the $k$ endpoints form a cover. This completes (1).
+Compression cannot raise rank and the diagonal scalings are invertible. Letting $u$ decrease proves $\bar r\ge k/3$. For a maximal matching the $k$ endpoints form a cover. This gives the earlier constant three in (1). The improvement to two is below.
+
+### 3.1. Update by the parallel Ramsey session
+
+The [paired sign argument](ramsey/paired-sign-rank.md) supersedes the scaling estimate. Here is a check including the threshold variant. Fix $0\le t<1$. Let $B=\sum\epsilon_s A_s$ and let $V$ project to $|B|\le t$. Use primes for the corresponding objects after flipping sign $s$. Since $B-B'=2\epsilon_s A_s$,
+$$
+                 \|V' A_s V\|\le t .
+$$
+For $A_s e_i=e_j$, put $a=1-V_{ii}$ and $b=1-V'_{jj}$. In $\langle V'e_j,A_s V e_i\rangle$ the main coordinates contribute $(1-a)(1-b)$. The rest has modulus at most $\sqrt{ab(1-a)(1-b)}$ by orthogonality and contraction. Thus
+$\sqrt{(1-a)(1-b)}-\sqrt{ab}\le t$, also if either main coordinate vanishes. Multiply by the sum of those two square roots, at most one by Cauchy. It follows that $a+b\ge 1-t$. The two sign laws are identical, so the averaged diagonals of $(I-V)/(1-t)$ form a fractional cover. Every matching has size at most $\mathbb E\operatorname{rank}(I-V)/(1-t)$. Take $t=0$ and all endpoints of any maximal matching. This proves (1), and the same proof at $t>0$ only counts singular values above $t$.
 
 ## 4. A quantitative reformulation of the open problem
 
 Let $f_{\rm lat}(n)$ denote the largest size of a partial Latin table on three $n$-sets free of the four-sets. Then for **every** $E$ of this order,
 $$
-            \bar r(E)\ge (|E|-f_{\rm lat}(n))/3,\qquad
+            \bar r(E)\ge (|E|-f_{\rm lat}(n))/2,\qquad
             r(E)\ge (|E|-f_{\rm lat}(n))/2.                       \tag{5}
 $$
 Consequently $f_{\rm lat}(n)=o(n^2)$ is equivalent to each of the following assertions, taken separately.

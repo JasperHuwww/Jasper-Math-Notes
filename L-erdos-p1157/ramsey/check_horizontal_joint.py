@@ -3,7 +3,7 @@ from fractions import Fraction as Q
 
 
 
-def data(p,x):
+def data(p,x,plane_max=None):
     h=1/(p-1)
     C=p*h
     k=1+2*h
@@ -20,6 +20,9 @@ def data(p,x):
     mp,mm=B+h,C*C-L-h
     M=max(mp,mm)
     b0=h*(p**3*h+1-(p+1)*(p*p+1)*x)/2-h/3
+    if plane_max is not None:
+        assert 0<plane_max<=p*p-p
+        b0-=h*(p**3*h-plane_max/((1-1/p)*(1-1/p**2)))/2
     b1=M*(p+1)*p/2+(2*mm-mp)/3
 
     def cost(s,t):
@@ -46,8 +49,8 @@ def data(p,x):
     return C,base,[rhs(0,0),rhs(d0,0),rhs(k*E*d0/(k*E+eta),E*d0/(k*E+eta))]
 
 
-def optimize(p,x):
-    C,base,rows=data(p,x)
+def optimize(p,x,plane_max=None):
+    C,base,rows=data(p,x,plane_max)
     def cost(y,z):
         return max((b+(j*(y+z)+C**3*s/y+C**4*v/(16*z))/2)/base
                    for b,j,s,v in rows)
@@ -68,8 +71,8 @@ def optimize(p,x):
     return y,z,cost(y,z)
 
 
-def verify(p,x,y,z):
-    C,base,rows=data(Q(p),Q(x))
+def verify(p,x,y,z,plane_max=None):
+    C,base,rows=data(Q(p),Q(x),plane_max)
     return [(b+(j*(y+z)+C**3*s/y+C**4*v/(16*z))/2)/base
                    for b,j,s,v in rows]
 

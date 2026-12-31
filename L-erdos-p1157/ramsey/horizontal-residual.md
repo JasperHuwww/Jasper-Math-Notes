@@ -236,3 +236,21 @@ $$
                               +.72r\sqrt{\mathcal S}+.19r\sqrt V .
 $$
 The right side divided by $r^2$ is at most $.530-.494\cdot1.48+.72^2/3.6+.19^2/1.8<-.037$. This finishes the explicit estimate.
+
+## 7. Ramsey arithmetic and scope
+
+[Conditional transfer.] Assume the relevant upper bound on the actual four-mark tests in [horizontal product §1](../horizontal-product.md) or its one-pivot input, with the separate analytic hypotheses and literature dependencies recorded there. In particular the box inverse preprint input in [horizontal squares](../horizontal-squares.md) remains a dependency. These inputs are **not** verified by the scalar checks. On finite group tables $ABC=1$ of class at most two with derived subgroup of exponent dividing the fixed odd prime $p$, the following are sufficient numbers of colours.
+
+| $p$ | one specified pivot | either of two specified pivots | any of the three |
+|---:|---:|---:|---:|
+| 3 | 5 | 5 | 5 |
+| 5 | 9 | 82 | 746 |
+| 7 | 13 | 175 | 2327 |
+| 11 | 21 | 464 | 10011 |
+| 13 | 25 | 656 | 16829 |
+
+Indeed for $p\ge5$ a mark with vanishing counts at all $j$ tested pivots has limiting density at most $x^j$. A largest colour has density at least $1/q$. If $x<c$ and $q\le c^{-j}$ we obtain a contradiction to any sequence with normalized counts tending to zero. At three use just one pivot. Thus every such colouring, for sufficiently large tables, has $\Omega_p(|G|^3)$ distinct monochromatic four-sets on at most seven points, with at least one of the tested readings. The identity step costs $O(|G|^2)$ and each four-set has boundedly many ordered readings. No simultaneous count at **each** of several pivots follows from the multi-pivot column. These bounds do not apply to a general Steiner system or arbitrary group table.
+
+For $p\ge13$, use $c=(2p)^{-1}(1+5/(2p^2))$ and $(1+u)^{-j}\ge1-ju$ for $u\ge0$. This gives respectively $2p-1,4p^2-20,8p^3-60p$ colours. From (1), at all sufficiently large fixed primes the second number can be replaced by $4p^2-17$, and for each fixed $\epsilon>0$ the third by $\lfloor 8p^3-(48+\epsilon)p\rfloor$. The last two thresholds use no uniform rate in the dimension.
+
+[Independent mode checks](check_horizontal_modes.py) expand (3) on the mean-zero spectral basis, omitting cubic coefficients excluded by the two-factor rule. They compare 870 surviving coefficients at six primes, the first terms of $B$ and the variance in 75 rational trials modulo $r^3$, and the palette floors above. These checks do not prove the product rule or the concentration argument.
