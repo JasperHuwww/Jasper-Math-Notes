@@ -68,3 +68,5 @@ $$
                           \le C^4\min(b(f),b(g))+o(1).             \tag{4}
 $$
 Indeed change variables by the first matching involution on its rectangular domain. The second move after this change sends rows by $\pi_s^{i-j}$ and columns by $M_s\pi_s^{j-i}M_s^{-1}$. The normalized box power is unchanged, since the maps just permute the two endpoint sets on their domains and interchange the roles of the axes. All assertions hold also for the three-cycle outputs of §4 with fixed loss. Formula (4) includes a mixed test against the original matching even if it fails (H) on its own.
+
+**Coefficient update, 2027-01-01.** [Linear cap §§1–4](crossing-linear-cap.md) improves the coefficient in (2) and (3) to $C$ with unary tests on the catalogue, sharp at every integer cap for partial Latin tables. Sections 5–6 there give a separate proof from (H) and an upper box condition.

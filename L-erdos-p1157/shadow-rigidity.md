@@ -2,6 +2,8 @@
 
 [PROOF, provisional hand proof] We work over an arbitrary field, which may depend on the instance. The two-colour estimate uses only a one-pivot count, the elementary alternating identity of [quotient vectors §1](quotient-vectors.md) and a rank argument. The one-mark estimate uses the familiar rank bound for matrices with nonzero diagonal and no pair of nonzero reciprocal off-diagonal entries. We include all the arguments.
 
+**Update, 2027-01-01.** [Real shadow inertia](real-shadow-inertia.md) improves the real matrix constants using the positive indices of two forms and gives finite sharp examples for the sign version.
+
 ## 1. Rank with a nonzero diagonal
 
 Let $H$ be a square matrix of rank at most $r$ with nonzero diagonal. Form a simple graph on its indices by joining distinct indices if either of the two reciprocal entries is nonzero. Put $i\sim j$ for adjacency **or equality**. For any nonnegative weights $w_i$,

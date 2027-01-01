@@ -1,0 +1,16 @@
+branch 15 6 2 4 9
+15 6 layer 3 attempts 18 families 2 expanded 1 tested 1
+15 6 layer 4 attempts 52 families 12 expanded 2 tested 2
+15 6 layer 5 attempts 408 families 82 expanded 12 tested 12
+15 6 layer 6 attempts 3440 families 998 expanded 82 tested 82
+15 6 layer 7 attempts 33848 families 10920 expanded 849 tested 998
+15 6 layer 8 attempts 21713 families 19909 expanded 2199 tested 10920
+15 6 layer 9 attempts 6085 families 5020 expanded 2682 tested 19909
+15 6 layer 10 attempts 273 families 196 expanded 241 tested 5020
+15 6 layer 11 attempts 11 families 9 expanded 7 tested 196
+15 6 layer 12 attempts 0 families 0 expanded 0 tested 9
+15 6 layer 13 attempts 0 families 0 expanded 0 tested 0
+15 6 layer 14 attempts 0 families 0 expanded 0 tested 0
+15 6 layer 15 attempts 0 families 0 expanded 0 tested 0
+finished 15 6
+permutation caps 0

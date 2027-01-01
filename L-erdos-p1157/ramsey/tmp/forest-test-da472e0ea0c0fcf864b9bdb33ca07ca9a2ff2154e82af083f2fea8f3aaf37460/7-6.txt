@@ -1,0 +1,7 @@
+7 6 layer 3 attempts 18 families 2
+7 6 layer 4 attempts 52 families 12
+7 6 layer 5 attempts 396 families 79
+7 6 layer 6 attempts 925 families 234
+failure 16 4 0 0 blocks 31 103 171 307 587 1107 2183 
+7 6 layer 7 attempts 179 families 22
+7 6 22 1 0 3 170 -37 16 4 0 0

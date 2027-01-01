@@ -1,0 +1,14 @@
+15 9 layer 3 attempts 18 families 2
+15 9 layer 4 attempts 52 families 12
+15 9 layer 5 attempts 408 families 82
+15 9 layer 6 attempts 3444 families 1000
+15 9 layer 7 attempts 29796 families 8188
+15 9 layer 8 attempts 18289 families 4816
+15 9 layer 9 attempts 2424 families 614
+15 9 layer 10 attempts 236 families 82
+15 9 layer 11 attempts 0 families 0
+15 9 layer 12 attempts 0 families 0
+15 9 layer 13 attempts 0 families 0
+15 9 layer 14 attempts 0 families 0
+15 9 layer 15 attempts 0 families 0
+finished 15 9

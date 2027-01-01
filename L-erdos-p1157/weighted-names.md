@@ -1,0 +1,34 @@
+# Simultaneous name predictions and Gaussian factors
+
+[PROOF, provisional hand proof] The same extremizer can be used for the information estimates and the name problem. Use [diffuse extremum](diffuse-extremum.md), $d_*>0$, its attaining sequence and its scale $N$. The scale controls weighted typical vertices, even if the total numbers of vertices are much larger than $N$.
+
+## 1. Two alternatives in the weighted formulation
+
+Assume three maps to arbitrary alphabets on which every pair predicts the third, apart from $o(1)$ of the actual entry law $\mu$. Denote the class masses under the physical laws $p,q,r$ by $x_i,y_j,z_k$. Consider the random variables $N x_i,N y_j,N z_k$ at uniform draws according to the corresponding physical laws.
+
+On subsequences with limits on $[0,\infty]$, either all three variables are tight or all three diverge in probability. Indeed an event $x_i>K y_j$ among successful entries has $\sum_E q_y r_z\le1/K$. At fixed $z$ each first name has just one possible second name, and the actual $y$ vertices are used at most once. Apply (2) of diffuse extremum. Thus the six ratio tails against $\mu$ are $O(K^{-1/3})$. By tightness of $\log(Np_x)$ and its analogues the three sizes stay away from zero in probability. Use the same two slowly growing cutoffs as in [extremal names §3](extremal-names.md). Their interior bits agree on entries up to vanishing error. If they have common limiting mass $\alpha$, (3) of diffuse extremum gives $1\le\alpha^2+(1-\alpha)^2$.
+
+On the tight branch a dense free subtable of the table of names on $O(N)$ vertices per part exists. Indeed retain a fixed weight band $[1/(KN),K/N]$ and classes of mass at most $K/N$, with $K$ so large that at least half the entry mass survives among successes. There are $\Omega(N^2)$ successful entries and retained classes have at most $K^2$ vertices. Sample an actual representative of each retained class as in extremal names §5. In particular exact group predictions with vanishing errors are excluded on this branch under the respective inputs of [extremal presentations §1](extremal-presentations.md).
+
+## 2. Saturation inside cells
+
+On the diverging branch there is negligible physical mass on classes in which the maximum conditional atom exceeds any fixed positive constant. To check this, choose $L\to\infty$ slowly with almost every class in mass above $L/N$. A class above that threshold with an atom exceeding $\delta$ times its own mass can be charged to atoms heavier than $\delta L/N$, with loss factor at most $1/\delta$. This costs $o(1)$ by tightness. Thus discard classes of negligible total mass so that the conditional atom bounds tend uniformly to zero.
+
+On the remaining successful cells $i,j,k$, let $D_{ijk}$ be the value (1) of diffuse extremum for the internal successes under the normalized class weights. Then
+$$
+     D-o(1)=\sum_{ijk} (x_i y_j z_k)^{2/3} D_{ijk},\qquad
+                  D_{ijk}\le d_*+o(1)                               \tag{1}
+$$
+uniformly. Apply (3)–(5) of extremal names with equal weights and the tail supremum at the conditional atom bound. As there, all three pair laws on names approach independent physical products in total variation. Up to discarded classes of negligible mass all class masses are uniformly $(1+o(1))/m$ for the same integer $m=o(N)$, with $(1+o(1))m$ names per axis and $(1-o(1))m^2$ cells. A uniformly sampled represented cell attains $D_{ijk}\to d_*$ in probability. Its internal entry law, the actual $\mu$ conditioned on these successful entries, has marginals within vanishing total variation of the individual physical laws conditioned **only on their own class**, in mean over cells. This follows by the marginal argument of diffuse extremum §1 since any failure on a positive fraction selects an attaining sequence contradicting that argument.
+
+If the relation on names is group multiplication, [extremal presentations §1](extremal-presentations.md) now gives uniformity on three actual cosets of a common subgroup up to the stated translations. Only the tight branch used the distinct-name exclusion.
+
+## 3. Decoupling from real relations
+
+In the diverging branch suppose a fixed-dimensional real vector triple $A,B,C$ on the vertices satisfies [Gaussian relations (1)](gaussian-relations.md) and its joint entry law tends to a limit $\gamma$. Then in a uniform represented cell the conditional joint law of these observations tends weakly **in probability to the same $\gamma$**. In particular the limiting law is unchanged on conditioning on an arbitrary event of name triples of probability bounded below. This permits events on growing alphabets.
+
+Here are details of the quantifiers. Regard the conditional laws of $A$ given $i$, $B$ given $j$, $C$ given $k$, under their respective physical measures, as three random probability measures. Include as a fourth random measure the joint law under the actual conditional entry law in the cell. All four are tight in distribution for the topology of weak convergence. Indeed their mixtures are tight by §2 and the global limit. Given any $\epsilon>0$ choose compact balls with mixture tails at most $\epsilon 2^{-2l}$ at step $l\ge1$. With probability at least $1-\epsilon$ all individual tails are at most $2^{-l}$. These simultaneous bounds give a relatively compact set of probability measures.
+
+In a joint subsequential limit of these four random measures, the first three are pairwise independent by §2. They are the corresponding marginals of the fourth by the mean total variation conclusion. Almost surely the fourth is supported on the sum-zero relation by (1) of Gaussian relations and global convergence. It satisfies the limiting test (3) of diffuse extremum with its own marginals. Indeed each fixed test has vanishing positive error in probability by §2 and the uniform variational argument. Pass a countable dense family of continuous compactly supported tests and constants, then approximate as in [conditional relations §1](conditional-relations.md). Thus by Gaussian relations §§2–4 it is Gaussian, with common covariance and means summing to zero.
+
+Three pairwise independent random marginal means with deterministic sum and finite second moments are individually constant. The moments here are finite by Jensen since the mixture in the limiting experiment is $\gamma$. Pairwise independent common covariance matrices are constant as well, by testing measurable events of their values. Thus the conditional joint Gaussian is deterministic, including its cross-covariances by Gaussian relations §4, and its mixture identifies it with $\gamma$. This proves the claimed convergence. All arguments concern bounded continuous tests of the real observations. No total variation approximation by a continuous law on the actual finite sample is asserted.

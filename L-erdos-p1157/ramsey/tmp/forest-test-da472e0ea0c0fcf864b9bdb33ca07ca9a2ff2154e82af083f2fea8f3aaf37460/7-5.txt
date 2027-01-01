@@ -1,0 +1,6 @@
+7 5 layer 3 attempts 18 families 2
+7 5 layer 4 attempts 52 families 12
+7 5 layer 5 attempts 231 families 41
+7 5 layer 6 attempts 256 families 51
+7 5 layer 7 attempts 0 families 0
+7 5 0 0 0 0 0 1000000 0 0 0 0

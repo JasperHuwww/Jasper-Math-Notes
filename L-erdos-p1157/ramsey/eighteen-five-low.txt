@@ -1,0 +1,827 @@
+branch 11 5 1 3 7
+11 5 layer 3 attempts 18 families 2 expanded 1 tested 1
+11 5 layer 4 attempts 52 families 12 expanded 2 tested 2
+11 5 layer 5 attempts 297 families 63 expanded 11 tested 12
+11 5 layer 6 attempts 705 families 293 expanded 29 tested 63
+11 5 layer 7 attempts 223 families 120 expanded 29 tested 293
+11 5 layer 8 attempts 0 families 0 expanded 0 tested 120
+11 5 layer 9 attempts 0 families 0 expanded 0 tested 0
+11 5 layer 10 attempts 0 families 0 expanded 0 tested 0
+11 5 layer 11 attempts 0 families 0 expanded 0 tested 0
+finished 11 5
+branch 11 6 1 3 7
+11 6 layer 3 attempts 18 families 2 expanded 1 tested 1
+11 6 layer 4 attempts 52 families 12 expanded 2 tested 2
+11 6 layer 5 attempts 404 families 81 expanded 12 tested 12
+11 6 layer 6 attempts 1913 families 641 expanded 70 tested 81
+11 6 layer 7 attempts 5249 families 2091 expanded 258 tested 641
+11 6 layer 8 attempts 675 families 418 expanded 108 tested 2091
+11 6 layer 9 attempts 0 families 0 expanded 5 tested 418
+11 6 layer 10 attempts 0 families 0 expanded 0 tested 0
+11 6 layer 11 attempts 0 families 0 expanded 0 tested 0
+finished 11 6
+branch 11 7 1 3 7
+11 7 layer 3 attempts 18 families 2 expanded 1 tested 1
+11 7 layer 4 attempts 52 families 12 expanded 2 tested 2
+11 7 layer 5 attempts 408 families 82 expanded 12 tested 12
+11 7 layer 6 attempts 3093 families 891 expanded 81 tested 82
+11 7 layer 7 attempts 7662 families 2358 expanded 491 tested 891
+11 7 layer 8 attempts 1586 families 639 expanded 212 tested 2358
+11 7 layer 9 attempts 74 families 42 expanded 20 tested 639
+11 7 layer 10 attempts 0 families 0 expanded 0 tested 42
+11 7 layer 11 attempts 0 families 0 expanded 0 tested 0
+finished 11 7
+branch 11 8 1 3 7
+11 8 layer 3 attempts 18 families 2 expanded 1 tested 1
+11 8 layer 4 attempts 52 families 12 expanded 2 tested 2
+11 8 layer 5 attempts 408 families 82 expanded 12 tested 12
+11 8 layer 6 attempts 3095 families 891 expanded 82 tested 82
+11 8 layer 7 attempts 7787 families 2370 expanded 517 tested 891
+11 8 layer 8 attempts 1664 families 644 expanded 254 tested 2370
+11 8 layer 9 attempts 161 families 56 expanded 23 tested 644
+11 8 layer 10 attempts 5 families 3 expanded 1 tested 56
+11 8 layer 11 attempts 0 families 0 expanded 0 tested 3
+finished 11 8
+branch 11 9 1 3 7
+11 9 layer 3 attempts 18 families 2 expanded 1 tested 1
+11 9 layer 4 attempts 52 families 12 expanded 2 tested 2
+11 9 layer 5 attempts 408 families 82 expanded 12 tested 12
+11 9 layer 6 attempts 3095 families 891 expanded 82 tested 82
+11 9 layer 7 attempts 8136 families 2328 expanded 601 tested 891
+11 9 layer 8 attempts 1781 families 678 expanded 310 tested 2328
+11 9 layer 9 attempts 149 families 56 expanded 29 tested 678
+11 9 layer 10 attempts 9 families 5 expanded 1 tested 56
+11 9 layer 11 attempts 0 families 0 expanded 0 tested 5
+finished 11 9
+branch 11 10 1 3 7
+11 10 layer 3 attempts 18 families 2 expanded 1 tested 1
+11 10 layer 4 attempts 52 families 12 expanded 2 tested 2
+11 10 layer 5 attempts 408 families 82 expanded 12 tested 12
+11 10 layer 6 attempts 3095 families 891 expanded 82 tested 82
+11 10 layer 7 attempts 8085 families 2310 expanded 614 tested 891
+11 10 layer 8 attempts 1706 families 635 expanded 304 tested 2310
+11 10 layer 9 attempts 132 families 54 expanded 30 tested 635
+11 10 layer 10 attempts 6 families 2 expanded 3 tested 54
+11 10 layer 11 attempts 0 families 0 expanded 1 tested 3
+finished 11 10
+branch 12 5 1 2 9
+12 5 layer 3 attempts 18 families 2 expanded 1 tested 1
+12 5 layer 4 attempts 52 families 12 expanded 2 tested 2
+12 5 layer 5 attempts 301 families 64 expanded 11 tested 12
+12 5 layer 6 attempts 808 families 338 expanded 31 tested 64
+12 5 layer 7 attempts 99 families 75 expanded 53 tested 338
+12 5 layer 8 attempts 0 families 0 expanded 0 tested 75
+12 5 layer 9 attempts 0 families 0 expanded 0 tested 0
+12 5 layer 10 attempts 0 families 0 expanded 0 tested 0
+12 5 layer 11 attempts 0 families 0 expanded 0 tested 0
+12 5 layer 12 attempts 0 families 0 expanded 0 tested 0
+finished 12 5
+branch 12 6 1 2 9
+12 6 layer 3 attempts 18 families 2 expanded 1 tested 1
+12 6 layer 4 attempts 52 families 12 expanded 2 tested 2
+12 6 layer 5 attempts 408 families 82 expanded 12 tested 12
+12 6 layer 6 attempts 2490 families 808 expanded 72 tested 82
+12 6 layer 7 attempts 11936 families 4769 expanded 396 tested 808
+12 6 layer 8 attempts 6964 families 5729 expanded 371 tested 4769
+12 6 layer 9 attempts 5 families 5 expanded 129 tested 5729
+12 6 layer 10 attempts 0 families 0 expanded 0 tested 5
+12 6 layer 11 attempts 0 families 0 expanded 0 tested 0
+12 6 layer 12 attempts 0 families 0 expanded 0 tested 0
+finished 12 6
+branch 12 7 1 2 9
+12 7 layer 3 attempts 18 families 2 expanded 1 tested 1
+12 7 layer 4 attempts 52 families 12 expanded 2 tested 2
+12 7 layer 5 attempts 408 families 82 expanded 12 tested 12
+12 7 layer 6 attempts 3368 families 982 expanded 82 tested 82
+12 7 layer 7 attempts 24319 families 8452 expanded 712 tested 982
+12 7 layer 8 attempts 14814 families 6165 expanded 1114 tested 8452
+12 7 layer 9 attempts 867 families 555 expanded 119 tested 6165
+12 7 layer 10 attempts 7 families 5 expanded 1 tested 555
+12 7 layer 11 attempts 0 families 0 expanded 0 tested 5
+12 7 layer 12 attempts 0 families 0 expanded 0 tested 0
+finished 12 7
+branch 12 8 1 2 9
+12 8 layer 3 attempts 18 families 2 expanded 1 tested 1
+12 8 layer 4 attempts 52 families 12 expanded 2 tested 2
+12 8 layer 5 attempts 408 families 82 expanded 12 tested 12
+12 8 layer 6 attempts 3444 families 1000 expanded 82 tested 82
+12 8 layer 7 attempts 27249 families 8466 expanded 903 tested 1000
+12 8 layer 8 attempts 16045 families 6183 expanded 1654 tested 8466
+12 8 layer 9 attempts 1865 families 858 expanded 265 tested 6183
+12 8 layer 10 attempts 7 families 5 expanded 3 tested 858
+12 8 layer 11 attempts 0 families 0 expanded 0 tested 5
+12 8 layer 12 attempts 0 families 0 expanded 0 tested 0
+finished 12 8
+branch 12 9 1 2 9
+12 9 layer 3 attempts 18 families 2 expanded 1 tested 1
+12 9 layer 4 attempts 52 families 12 expanded 2 tested 2
+12 9 layer 5 attempts 408 families 82 expanded 12 tested 12
+12 9 layer 6 attempts 3444 families 1000 expanded 82 tested 82
+12 9 layer 7 attempts 27429 families 8509 expanded 940 tested 1000
+12 9 layer 8 attempts 16463 families 6414 expanded 1798 tested 8509
+12 9 layer 9 attempts 1916 families 864 expanded 313 tested 6414
+12 9 layer 10 attempts 6 families 2 expanded 3 tested 864
+12 9 layer 11 attempts 0 families 0 expanded 0 tested 2
+12 9 layer 12 attempts 0 families 0 expanded 0 tested 0
+finished 12 9
+branch 12 10 1 2 9
+12 10 layer 3 attempts 18 families 2 expanded 1 tested 1
+12 10 layer 4 attempts 52 families 12 expanded 2 tested 2
+12 10 layer 5 attempts 408 families 82 expanded 12 tested 12
+12 10 layer 6 attempts 3444 families 1000 expanded 82 tested 82
+12 10 layer 7 attempts 27447 families 8509 expanded 949 tested 1000
+12 10 layer 8 attempts 16748 families 6522 expanded 1840 tested 8509
+12 10 layer 9 attempts 2058 families 926 expanded 351 tested 6522
+12 10 layer 10 attempts 6 families 2 expanded 3 tested 926
+12 10 layer 11 attempts 3 families 2 expanded 2 tested 2
+12 10 layer 12 attempts 0 families 0 expanded 0 tested 2
+finished 12 10
+branch 12 11 1 2 9
+12 11 layer 3 attempts 18 families 2 expanded 1 tested 1
+12 11 layer 4 attempts 52 families 12 expanded 2 tested 2
+12 11 layer 5 attempts 408 families 82 expanded 12 tested 12
+12 11 layer 6 attempts 3444 families 1000 expanded 82 tested 82
+12 11 layer 7 attempts 27279 families 8511 expanded 951 tested 1000
+12 11 layer 8 attempts 14175 families 5355 expanded 1830 tested 8511
+12 11 layer 9 attempts 1613 families 659 expanded 338 tested 5355
+12 11 layer 10 attempts 6 families 2 expanded 3 tested 659
+12 11 layer 11 attempts 3 families 2 expanded 2 tested 2
+12 11 layer 12 attempts 0 families 0 expanded 0 tested 2
+finished 12 11
+branch 13 5 1 1 9
+13 5 layer 3 attempts 18 families 2 expanded 1 tested 1
+13 5 layer 4 attempts 52 families 12 expanded 2 tested 2
+13 5 layer 5 attempts 360 families 73 expanded 11 tested 12
+13 5 layer 6 attempts 902 families 395 expanded 39 tested 73
+13 5 layer 7 attempts 130 families 94 expanded 53 tested 395
+13 5 layer 8 attempts 0 families 0 expanded 0 tested 94
+13 5 layer 9 attempts 0 families 0 expanded 0 tested 0
+13 5 layer 10 attempts 0 families 0 expanded 0 tested 0
+13 5 layer 11 attempts 0 families 0 expanded 0 tested 0
+13 5 layer 12 attempts 0 families 0 expanded 0 tested 0
+13 5 layer 13 attempts 0 families 0 expanded 0 tested 0
+finished 13 5
+branch 13 6 1 1 9
+13 6 layer 3 attempts 18 families 2 expanded 1 tested 1
+13 6 layer 4 attempts 52 families 12 expanded 2 tested 2
+13 6 layer 5 attempts 408 families 82 expanded 12 tested 12
+13 6 layer 6 attempts 2947 families 884 expanded 81 tested 82
+13 6 layer 7 attempts 15833 families 6096 expanded 447 tested 884
+13 6 layer 8 attempts 18642 families 16278 expanded 763 tested 6096
+13 6 layer 9 attempts 2040 families 1502 expanded 711 tested 16278
+13 6 layer 10 attempts 0 families 0 expanded 11 tested 1502
+13 6 layer 11 attempts 0 families 0 expanded 0 tested 0
+13 6 layer 12 attempts 0 families 0 expanded 0 tested 0
+13 6 layer 13 attempts 0 families 0 expanded 0 tested 0
+finished 13 6
+branch 13 7 1 1 9
+13 7 layer 3 attempts 18 families 2 expanded 1 tested 1
+13 7 layer 4 attempts 52 families 12 expanded 2 tested 2
+13 7 layer 5 attempts 408 families 82 expanded 12 tested 12
+13 7 layer 6 attempts 3440 families 998 expanded 82 tested 82
+13 7 layer 7 attempts 35147 families 11591 expanded 892 tested 998
+13 7 layer 8 attempts 98521 families 36691 expanded 4411 tested 11591
+13 7 layer 9 attempts 11863 families 9750 expanded 1106 tested 36691
+13 7 layer 10 attempts 398 families 251 expanded 111 tested 9750
+13 7 layer 11 attempts 4 families 3 expanded 4 tested 251
+13 7 layer 12 attempts 0 families 0 expanded 0 tested 3
+13 7 layer 13 attempts 0 families 0 expanded 0 tested 0
+finished 13 7
+branch 13 8 1 1 9
+13 8 layer 3 attempts 18 families 2 expanded 1 tested 1
+13 8 layer 4 attempts 52 families 12 expanded 2 tested 2
+13 8 layer 5 attempts 408 families 82 expanded 12 tested 12
+13 8 layer 6 attempts 3444 families 1000 expanded 82 tested 82
+13 8 layer 7 attempts 46877 families 13973 expanded 984 tested 1000
+13 8 layer 8 attempts 120418 families 37886 expanded 6880 tested 13973
+13 8 layer 9 attempts 26925 families 12114 expanded 3086 tested 37886
+13 8 layer 10 attempts 526 families 462 expanded 108 tested 12114
+13 8 layer 11 attempts 0 families 0 expanded 0 tested 462
+13 8 layer 12 attempts 0 families 0 expanded 0 tested 0
+13 8 layer 13 attempts 0 families 0 expanded 0 tested 0
+finished 13 8
+branch 13 9 1 1 9
+13 9 layer 3 attempts 18 families 2 expanded 1 tested 1
+13 9 layer 4 attempts 52 families 12 expanded 2 tested 2
+13 9 layer 5 attempts 408 families 82 expanded 12 tested 12
+13 9 layer 6 attempts 3444 families 1000 expanded 82 tested 82
+13 9 layer 7 attempts 46964 families 13973 expanded 998 tested 1000
+13 9 layer 8 attempts 121337 families 37970 expanded 7148 tested 13973
+13 9 layer 9 attempts 28108 families 12154 expanded 3648 tested 37970
+13 9 layer 10 attempts 856 families 436 expanded 186 tested 12154
+13 9 layer 11 attempts 19 families 11 expanded 7 tested 436
+13 9 layer 12 attempts 0 families 0 expanded 0 tested 11
+13 9 layer 13 attempts 0 families 0 expanded 0 tested 0
+finished 13 9
+branch 13 10 1 1 9
+13 10 layer 3 attempts 18 families 2 expanded 1 tested 1
+13 10 layer 4 attempts 52 families 12 expanded 2 tested 2
+13 10 layer 5 attempts 408 families 82 expanded 12 tested 12
+13 10 layer 6 attempts 3444 families 1000 expanded 82 tested 82
+13 10 layer 7 attempts 46970 families 13973 expanded 999 tested 1000
+13 10 layer 8 attempts 119936 families 37064 expanded 7258 tested 13973
+13 10 layer 9 attempts 28866 families 12250 expanded 3992 tested 37064
+13 10 layer 10 attempts 865 families 438 expanded 192 tested 12250
+13 10 layer 11 attempts 24 families 11 expanded 3 tested 438
+13 10 layer 12 attempts 4 families 2 expanded 1 tested 11
+13 10 layer 13 attempts 0 families 0 expanded 0 tested 2
+finished 13 10
+branch 13 11 1 1 9
+13 11 layer 3 attempts 18 families 2 expanded 1 tested 1
+13 11 layer 4 attempts 52 families 12 expanded 2 tested 2
+13 11 layer 5 attempts 408 families 82 expanded 12 tested 12
+13 11 layer 6 attempts 3444 families 1000 expanded 82 tested 82
+13 11 layer 7 attempts 46970 families 13973 expanded 999 tested 1000
+13 11 layer 8 attempts 120422 families 36471 expanded 7370 tested 13973
+13 11 layer 9 attempts 29203 families 12143 expanded 4076 tested 36471
+13 11 layer 10 attempts 911 families 458 expanded 218 tested 12143
+13 11 layer 11 attempts 12 families 7 expanded 3 tested 458
+13 11 layer 12 attempts 2 families 1 expanded 1 tested 7
+13 11 layer 13 attempts 0 families 0 expanded 0 tested 1
+finished 13 11
+branch 13 12 1 1 9
+13 12 layer 3 attempts 18 families 2 expanded 1 tested 1
+13 12 layer 4 attempts 52 families 12 expanded 2 tested 2
+13 12 layer 5 attempts 408 families 82 expanded 12 tested 12
+13 12 layer 6 attempts 3444 families 1000 expanded 82 tested 82
+13 12 layer 7 attempts 46970 families 13973 expanded 999 tested 1000
+13 12 layer 8 attempts 114814 families 34207 expanded 7505 tested 13973
+13 12 layer 9 attempts 24190 families 9797 expanded 3931 tested 34207
+13 12 layer 10 attempts 863 families 436 expanded 215 tested 9797
+13 12 layer 11 attempts 12 families 7 expanded 3 tested 436
+13 12 layer 12 attempts 2 families 1 expanded 1 tested 7
+13 12 layer 13 attempts 0 families 0 expanded 0 tested 1
+finished 13 12
+branch 14 5 1 1 9
+14 5 layer 3 attempts 18 families 2 expanded 1 tested 1
+14 5 layer 4 attempts 52 families 12 expanded 2 tested 2
+14 5 layer 5 attempts 386 families 81 expanded 12 tested 12
+14 5 layer 6 attempts 1142 families 445 expanded 43 tested 81
+14 5 layer 7 attempts 494 families 410 expanded 108 tested 445
+14 5 layer 8 attempts 9 families 9 expanded 9 tested 410
+14 5 layer 9 attempts 0 families 0 expanded 0 tested 9
+14 5 layer 10 attempts 0 families 0 expanded 0 tested 0
+14 5 layer 11 attempts 0 families 0 expanded 0 tested 0
+14 5 layer 12 attempts 0 families 0 expanded 0 tested 0
+14 5 layer 13 attempts 0 families 0 expanded 0 tested 0
+14 5 layer 14 attempts 0 families 0 expanded 0 tested 0
+finished 14 5
+branch 14 6 1 1 9
+14 6 layer 3 attempts 18 families 2 expanded 1 tested 1
+14 6 layer 4 attempts 52 families 12 expanded 2 tested 2
+14 6 layer 5 attempts 408 families 82 expanded 12 tested 12
+14 6 layer 6 attempts 3212 families 972 expanded 82 tested 82
+14 6 layer 7 attempts 24026 families 9154 expanded 654 tested 972
+14 6 layer 8 attempts 53194 families 48906 expanded 1862 tested 9154
+14 6 layer 9 attempts 21465 families 17612 expanded 4705 tested 48906
+14 6 layer 10 attempts 194 families 175 expanded 271 tested 17612
+14 6 layer 11 attempts 0 families 0 expanded 0 tested 175
+14 6 layer 12 attempts 0 families 0 expanded 0 tested 0
+14 6 layer 13 attempts 0 families 0 expanded 0 tested 0
+14 6 layer 14 attempts 0 families 0 expanded 0 tested 0
+finished 14 6
+branch 14 7 1 1 9
+14 7 layer 3 attempts 18 families 2 expanded 1 tested 1
+14 7 layer 4 attempts 52 families 12 expanded 2 tested 2
+14 7 layer 5 attempts 408 families 82 expanded 12 tested 12
+14 7 layer 6 attempts 3444 families 1000 expanded 82 tested 82
+14 7 layer 7 attempts 44174 families 13252 expanded 981 tested 1000
+14 7 layer 8 attempts 302401 families 108397 expanded 8200 tested 13252
+14 7 layer 9 attempts 237244 families 221675 expanded 8059 tested 108397
+14 7 layer 10 attempts 18201 families 12318 expanded 4280 tested 221675
+14 7 layer 11 attempts 455 families 382 expanded 221 tested 12318
+14 7 layer 12 attempts 0 families 0 expanded 0 tested 382
+14 7 layer 13 attempts 0 families 0 expanded 0 tested 0
+14 7 layer 14 attempts 0 families 0 expanded 0 tested 0
+finished 14 7
+branch 14 8 1 1 9
+14 8 layer 3 attempts 18 families 2 expanded 1 tested 1
+14 8 layer 4 attempts 52 families 12 expanded 2 tested 2
+14 8 layer 5 attempts 408 families 82 expanded 12 tested 12
+14 8 layer 6 attempts 3444 families 1000 expanded 82 tested 82
+14 8 layer 7 attempts 49843 families 14381 expanded 1000 tested 1000
+14 8 layer 8 attempts 557249 families 181355 expanded 11999 tested 14381
+14 8 layer 9 attempts 426844 families 174872 expanded 26544 tested 181355
+14 8 layer 10 attempts 18165 families 16737 expanded 2389 tested 174872
+14 8 layer 11 attempts 123 families 96 expanded 56 tested 16737
+14 8 layer 12 attempts 0 families 0 expanded 0 tested 96
+14 8 layer 13 attempts 0 families 0 expanded 0 tested 0
+14 8 layer 14 attempts 0 families 0 expanded 0 tested 0
+finished 14 8
+branch 14 9 1 1 9
+14 9 layer 3 attempts 18 families 2 expanded 1 tested 1
+14 9 layer 4 attempts 52 families 12 expanded 2 tested 2
+14 9 layer 5 attempts 408 families 82 expanded 12 tested 12
+14 9 layer 6 attempts 3444 families 1000 expanded 82 tested 82
+14 9 layer 7 attempts 50000 families 14418 expanded 1000 tested 1000
+14 9 layer 8 attempts 578760 families 181377 expanded 13513 tested 14418
+14 9 layer 9 attempts 442471 families 175129 expanded 32281 tested 181377
+14 9 layer 10 attempts 41117 families 19949 expanded 5348 tested 175129
+14 9 layer 11 attempts 1121 families 865 expanded 178 tested 19949
+14 9 layer 12 attempts 0 families 0 expanded 0 tested 865
+14 9 layer 13 attempts 0 families 0 expanded 0 tested 0
+14 9 layer 14 attempts 0 families 0 expanded 0 tested 0
+finished 14 9
+branch 14 10 1 1 9
+14 10 layer 3 attempts 18 families 2 expanded 1 tested 1
+14 10 layer 4 attempts 52 families 12 expanded 2 tested 2
+14 10 layer 5 attempts 408 families 82 expanded 12 tested 12
+14 10 layer 6 attempts 3444 families 1000 expanded 82 tested 82
+14 10 layer 7 attempts 50000 families 14418 expanded 1000 tested 1000
+14 10 layer 8 attempts 578898 families 181377 expanded 13645 tested 14418
+14 10 layer 9 attempts 451405 families 179364 expanded 34140 tested 181377
+14 10 layer 10 attempts 42183 families 19980 expanded 5986 tested 179364
+14 10 layer 11 attempts 1516 families 1012 expanded 252 tested 19980
+14 10 layer 12 attempts 25 families 9 expanded 1 tested 1012
+14 10 layer 13 attempts 0 families 0 expanded 0 tested 9
+14 10 layer 14 attempts 0 families 0 expanded 0 tested 0
+finished 14 10
+branch 14 11 1 1 9
+14 11 layer 3 attempts 18 families 2 expanded 1 tested 1
+14 11 layer 4 attempts 52 families 12 expanded 2 tested 2
+14 11 layer 5 attempts 408 families 82 expanded 12 tested 12
+14 11 layer 6 attempts 3444 families 1000 expanded 82 tested 82
+14 11 layer 7 attempts 50000 families 14418 expanded 1000 tested 1000
+14 11 layer 8 attempts 578900 families 181377 expanded 13646 tested 14418
+14 11 layer 9 attempts 453446 families 180041 expanded 35286 tested 181377
+14 11 layer 10 attempts 42362 families 20015 expanded 6085 tested 180041
+14 11 layer 11 attempts 1533 families 1003 expanded 269 tested 20015
+14 11 layer 12 attempts 94 families 34 expanded 5 tested 1003
+14 11 layer 13 attempts 8 families 4 expanded 1 tested 34
+14 11 layer 14 attempts 0 families 0 expanded 0 tested 4
+finished 14 11
+branch 14 12 1 1 9
+14 12 layer 3 attempts 18 families 2 expanded 1 tested 1
+14 12 layer 4 attempts 52 families 12 expanded 2 tested 2
+14 12 layer 5 attempts 408 families 82 expanded 12 tested 12
+14 12 layer 6 attempts 3444 families 1000 expanded 82 tested 82
+14 12 layer 7 attempts 50000 families 14418 expanded 1000 tested 1000
+14 12 layer 8 attempts 579929 families 181634 expanded 13687 tested 14418
+14 12 layer 9 attempts 425974 families 158004 expanded 35448 tested 181634
+14 12 layer 10 attempts 42537 families 19927 expanded 6113 tested 158004
+14 12 layer 11 attempts 1533 families 999 expanded 273 tested 19927
+14 12 layer 12 attempts 96 families 41 expanded 19 tested 999
+14 12 layer 13 attempts 32 families 11 expanded 1 tested 41
+14 12 layer 14 attempts 0 families 0 expanded 0 tested 11
+finished 14 12
+branch 14 13 1 1 9
+14 13 layer 3 attempts 18 families 2 expanded 1 tested 1
+14 13 layer 4 attempts 52 families 12 expanded 2 tested 2
+14 13 layer 5 attempts 408 families 82 expanded 12 tested 12
+14 13 layer 6 attempts 3444 families 1000 expanded 82 tested 82
+14 13 layer 7 attempts 50000 families 14418 expanded 1000 tested 1000
+14 13 layer 8 attempts 579343 families 181575 expanded 13687 tested 14418
+14 13 layer 9 attempts 368564 families 116875 expanded 35228 tested 181575
+14 13 layer 10 attempts 35376 families 16704 expanded 6038 tested 116875
+14 13 layer 11 attempts 1274 families 818 expanded 273 tested 16704
+14 13 layer 12 attempts 68 families 39 expanded 27 tested 818
+14 13 layer 13 attempts 2 families 1 expanded 1 tested 39
+14 13 layer 14 attempts 0 families 0 expanded 0 tested 1
+finished 14 13
+branch 15 5 2 2 9
+15 5 layer 3 attempts 18 families 2 expanded 1 tested 1
+15 5 layer 4 attempts 52 families 12 expanded 2 tested 2
+15 5 layer 5 attempts 408 families 82 expanded 12 tested 12
+15 5 layer 6 attempts 2224 families 832 expanded 61 tested 82
+15 5 layer 7 attempts 700 families 586 expanded 133 tested 832
+15 5 layer 8 attempts 52 families 49 expanded 29 tested 586
+15 5 layer 9 attempts 0 families 0 expanded 0 tested 49
+15 5 layer 10 attempts 0 families 0 expanded 0 tested 0
+15 5 layer 11 attempts 0 families 0 expanded 0 tested 0
+15 5 layer 12 attempts 0 families 0 expanded 0 tested 0
+15 5 layer 13 attempts 0 families 0 expanded 0 tested 0
+15 5 layer 14 attempts 0 families 0 expanded 0 tested 0
+15 5 layer 15 attempts 0 families 0 expanded 0 tested 0
+finished 15 5
+branch 15 6 2 2 9
+15 6 layer 3 attempts 18 families 2 expanded 1 tested 1
+15 6 layer 4 attempts 52 families 12 expanded 2 tested 2
+15 6 layer 5 attempts 408 families 82 expanded 12 tested 12
+15 6 layer 6 attempts 3424 families 998 expanded 82 tested 82
+15 6 layer 7 attempts 29825 families 10244 expanded 772 tested 998
+15 6 layer 8 attempts 16716 families 15165 expanded 1705 tested 10244
+15 6 layer 9 attempts 2962 families 2576 expanded 1832 tested 15165
+15 6 layer 10 attempts 145 families 106 expanded 128 tested 2576
+15 6 layer 11 attempts 0 families 0 expanded 1 tested 106
+15 6 layer 12 attempts 0 families 0 expanded 0 tested 0
+15 6 layer 13 attempts 0 families 0 expanded 0 tested 0
+15 6 layer 14 attempts 0 families 0 expanded 0 tested 0
+15 6 layer 15 attempts 0 families 0 expanded 0 tested 0
+finished 15 6
+branch 15 7 2 2 9
+15 7 layer 3 attempts 18 families 2 expanded 1 tested 1
+15 7 layer 4 attempts 52 families 12 expanded 2 tested 2
+15 7 layer 5 attempts 408 families 82 expanded 12 tested 12
+15 7 layer 6 attempts 3444 families 1000 expanded 82 tested 82
+15 7 layer 7 attempts 46098 families 13806 expanded 981 tested 1000
+15 7 layer 8 attempts 238889 families 99282 expanded 5356 tested 13806
+15 7 layer 9 attempts 39748 families 35143 expanded 3511 tested 99282
+15 7 layer 10 attempts 6781 families 4843 expanded 1957 tested 35143
+15 7 layer 11 attempts 241 families 183 expanded 215 tested 4843
+15 7 layer 12 attempts 0 families 0 expanded 6 tested 183
+15 7 layer 13 attempts 0 families 0 expanded 0 tested 0
+15 7 layer 14 attempts 0 families 0 expanded 0 tested 0
+15 7 layer 15 attempts 0 families 0 expanded 0 tested 0
+finished 15 7
+branch 15 8 2 2 9
+15 8 layer 3 attempts 18 families 2 expanded 1 tested 1
+15 8 layer 4 attempts 52 families 12 expanded 2 tested 2
+15 8 layer 5 attempts 408 families 82 expanded 12 tested 12
+15 8 layer 6 attempts 3444 families 1000 expanded 82 tested 82
+15 8 layer 7 attempts 49666 families 14367 expanded 1000 tested 1000
+15 8 layer 8 attempts 430896 families 151272 expanded 10018 tested 14367
+15 8 layer 9 attempts 335295 families 171739 expanded 12186 tested 151272
+15 8 layer 10 attempts 11860 families 11033 expanded 1609 tested 171739
+15 8 layer 11 attempts 196 families 165 expanded 103 tested 11033
+15 8 layer 12 attempts 0 families 0 expanded 0 tested 165
+15 8 layer 13 attempts 0 families 0 expanded 0 tested 0
+15 8 layer 14 attempts 0 families 0 expanded 0 tested 0
+15 8 layer 15 attempts 0 families 0 expanded 0 tested 0
+finished 15 8
+branch 15 9 2 2 9
+15 9 layer 3 attempts 18 families 2 expanded 1 tested 1
+15 9 layer 4 attempts 52 families 12 expanded 2 tested 2
+15 9 layer 5 attempts 408 families 82 expanded 12 tested 12
+15 9 layer 6 attempts 3444 families 1000 expanded 82 tested 82
+15 9 layer 7 attempts 49889 families 14381 expanded 1000 tested 1000
+15 9 layer 8 attempts 512140 families 164900 expanded 11108 tested 14381
+15 9 layer 9 attempts 410115 families 193441 expanded 17058 tested 164900
+15 9 layer 10 attempts 68228 families 42947 expanded 3549 tested 193441
+15 9 layer 11 attempts 987 families 771 expanded 157 tested 42947
+15 9 layer 12 attempts 7 families 7 expanded 4 tested 771
+15 9 layer 13 attempts 0 families 0 expanded 0 tested 7
+15 9 layer 14 attempts 0 families 0 expanded 0 tested 0
+15 9 layer 15 attempts 0 families 0 expanded 0 tested 0
+finished 15 9
+branch 15 10 2 2 9
+15 10 layer 3 attempts 18 families 2 expanded 1 tested 1
+15 10 layer 4 attempts 52 families 12 expanded 2 tested 2
+15 10 layer 5 attempts 408 families 82 expanded 12 tested 12
+15 10 layer 6 attempts 3444 families 1000 expanded 82 tested 82
+15 10 layer 7 attempts 49889 families 14381 expanded 1000 tested 1000
+15 10 layer 8 attempts 512614 families 164919 expanded 11109 tested 14381
+15 10 layer 9 attempts 412244 families 189813 expanded 18059 tested 164919
+15 10 layer 10 attempts 71162 families 43700 expanded 4478 tested 189813
+15 10 layer 11 attempts 5353 families 3970 expanded 286 tested 43700
+15 10 layer 12 attempts 27 families 10 expanded 1 tested 3970
+15 10 layer 13 attempts 0 families 0 expanded 0 tested 10
+15 10 layer 14 attempts 0 families 0 expanded 0 tested 0
+15 10 layer 15 attempts 0 families 0 expanded 0 tested 0
+finished 15 10
+branch 15 11 2 2 9
+15 11 layer 3 attempts 18 families 2 expanded 1 tested 1
+15 11 layer 4 attempts 52 families 12 expanded 2 tested 2
+15 11 layer 5 attempts 408 families 82 expanded 12 tested 12
+15 11 layer 6 attempts 3444 families 1000 expanded 82 tested 82
+15 11 layer 7 attempts 49889 families 14381 expanded 1000 tested 1000
+15 11 layer 8 attempts 512648 families 164929 expanded 11109 tested 14381
+15 11 layer 9 attempts 390791 families 177012 expanded 18519 tested 164929
+15 11 layer 10 attempts 64972 families 39523 expanded 5305 tested 177012
+15 11 layer 11 attempts 4441 families 3102 expanded 405 tested 39523
+15 11 layer 12 attempts 96 families 34 expanded 7 tested 3102
+15 11 layer 13 attempts 8 families 4 expanded 1 tested 34
+15 11 layer 14 attempts 0 families 0 expanded 0 tested 4
+15 11 layer 15 attempts 0 families 0 expanded 0 tested 0
+finished 15 11
+branch 15 12 2 2 9
+15 12 layer 3 attempts 18 families 2 expanded 1 tested 1
+15 12 layer 4 attempts 52 families 12 expanded 2 tested 2
+15 12 layer 5 attempts 408 families 82 expanded 12 tested 12
+15 12 layer 6 attempts 3444 families 1000 expanded 82 tested 82
+15 12 layer 7 attempts 49889 families 14381 expanded 1000 tested 1000
+15 12 layer 8 attempts 512648 families 164929 expanded 11109 tested 14381
+15 12 layer 9 attempts 350066 families 155983 expanded 18737 tested 164929
+15 12 layer 10 attempts 51946 families 29079 expanded 5824 tested 155983
+15 12 layer 11 attempts 3794 families 2724 expanded 456 tested 29079
+15 12 layer 12 attempts 205 families 72 expanded 55 tested 2724
+15 12 layer 13 attempts 82 families 24 expanded 1 tested 72
+15 12 layer 14 attempts 0 families 0 expanded 0 tested 24
+15 12 layer 15 attempts 0 families 0 expanded 0 tested 0
+finished 15 12
+branch 15 13 2 2 9
+15 13 layer 3 attempts 18 families 2 expanded 1 tested 1
+15 13 layer 4 attempts 52 families 12 expanded 2 tested 2
+15 13 layer 5 attempts 408 families 82 expanded 12 tested 12
+15 13 layer 6 attempts 3444 families 1000 expanded 82 tested 82
+15 13 layer 7 attempts 49889 families 14381 expanded 1000 tested 1000
+15 13 layer 8 attempts 500795 families 162430 expanded 11109 tested 14381
+15 13 layer 9 attempts 320930 families 142429 expanded 18746 tested 162430
+15 13 layer 10 attempts 48316 families 27197 expanded 6135 tested 142429
+15 13 layer 11 attempts 3184 families 2269 expanded 470 tested 27197
+15 13 layer 12 attempts 293 families 103 expanded 104 tested 2269
+15 13 layer 13 attempts 32 families 11 expanded 1 tested 103
+15 13 layer 14 attempts 2 families 1 expanded 1 tested 11
+15 13 layer 15 attempts 0 families 0 expanded 0 tested 1
+finished 15 13
+branch 15 14 2 2 9
+15 14 layer 3 attempts 18 families 2 expanded 1 tested 1
+15 14 layer 4 attempts 52 families 12 expanded 2 tested 2
+15 14 layer 5 attempts 408 families 82 expanded 12 tested 12
+15 14 layer 6 attempts 3444 families 1000 expanded 82 tested 82
+15 14 layer 7 attempts 49889 families 14381 expanded 1000 tested 1000
+15 14 layer 8 attempts 448973 families 149797 expanded 11109 tested 14381
+15 14 layer 9 attempts 267684 families 117371 expanded 18745 tested 149797
+15 14 layer 10 attempts 43385 families 25824 expanded 6260 tested 117371
+15 14 layer 11 attempts 2489 families 1671 expanded 439 tested 25824
+15 14 layer 12 attempts 289 families 100 expanded 109 tested 1671
+15 14 layer 13 attempts 2 families 1 expanded 1 tested 100
+15 14 layer 14 attempts 2 families 1 expanded 1 tested 1
+15 14 layer 15 attempts 0 families 0 expanded 0 tested 1
+finished 15 14
+branch 16 5 2 1 9
+16 5 layer 3 attempts 18 families 2 expanded 1 tested 1
+16 5 layer 4 attempts 52 families 12 expanded 2 tested 2
+16 5 layer 5 attempts 408 families 82 expanded 12 tested 12
+16 5 layer 6 attempts 2280 families 839 expanded 67 tested 82
+16 5 layer 7 attempts 1370 families 1181 expanded 187 tested 839
+16 5 layer 8 attempts 113 families 100 expanded 66 tested 1181
+16 5 layer 9 attempts 8 families 7 expanded 3 tested 100
+16 5 layer 10 attempts 0 families 0 expanded 0 tested 7
+16 5 layer 11 attempts 0 families 0 expanded 0 tested 0
+16 5 layer 12 attempts 0 families 0 expanded 0 tested 0
+16 5 layer 13 attempts 0 families 0 expanded 0 tested 0
+16 5 layer 14 attempts 0 families 0 expanded 0 tested 0
+16 5 layer 15 attempts 0 families 0 expanded 0 tested 0
+16 5 layer 16 attempts 0 families 0 expanded 0 tested 0
+finished 16 5
+branch 16 6 2 1 9
+16 6 layer 3 attempts 18 families 2 expanded 1 tested 1
+16 6 layer 4 attempts 52 families 12 expanded 2 tested 2
+16 6 layer 5 attempts 408 families 82 expanded 12 tested 12
+16 6 layer 6 attempts 3444 families 1000 expanded 82 tested 82
+16 6 layer 7 attempts 37016 families 11991 expanded 855 tested 1000
+16 6 layer 8 attempts 22325 families 20519 expanded 2332 tested 11991
+16 6 layer 9 attempts 9901 families 8363 expanded 3541 tested 20519
+16 6 layer 10 attempts 659 families 505 expanded 370 tested 8363
+16 6 layer 11 attempts 35 families 19 expanded 16 tested 505
+16 6 layer 12 attempts 0 families 0 expanded 0 tested 19
+16 6 layer 13 attempts 0 families 0 expanded 0 tested 0
+16 6 layer 14 attempts 0 families 0 expanded 0 tested 0
+16 6 layer 15 attempts 0 families 0 expanded 0 tested 0
+16 6 layer 16 attempts 0 families 0 expanded 0 tested 0
+finished 16 6
+branch 16 7 2 1 9
+16 7 layer 3 attempts 18 families 2 expanded 1 tested 1
+16 7 layer 4 attempts 52 families 12 expanded 2 tested 2
+16 7 layer 5 attempts 408 families 82 expanded 12 tested 12
+16 7 layer 6 attempts 3444 families 1000 expanded 82 tested 82
+16 7 layer 7 attempts 48742 families 14125 expanded 998 tested 1000
+16 7 layer 8 attempts 331448 families 130573 expanded 7458 tested 14125
+16 7 layer 9 attempts 111134 families 102850 expanded 9231 tested 130573
+16 7 layer 10 attempts 35277 families 27356 expanded 10562 tested 102850
+16 7 layer 11 attempts 2356 families 1634 expanded 1556 tested 27356
+16 7 layer 12 attempts 27 families 27 expanded 30 tested 1634
+16 7 layer 13 attempts 0 families 0 expanded 0 tested 27
+16 7 layer 14 attempts 0 families 0 expanded 0 tested 0
+16 7 layer 15 attempts 0 families 0 expanded 0 tested 0
+16 7 layer 16 attempts 0 families 0 expanded 0 tested 0
+finished 16 7
+branch 16 8 2 1 9
+16 8 layer 3 attempts 18 families 2 expanded 1 tested 1
+16 8 layer 4 attempts 52 families 12 expanded 2 tested 2
+16 8 layer 5 attempts 408 families 82 expanded 12 tested 12
+16 8 layer 6 attempts 3444 families 1000 expanded 82 tested 82
+16 8 layer 7 attempts 49962 families 14416 expanded 1000 tested 1000
+16 8 layer 8 attempts 579043 families 187750 expanded 12375 tested 14416
+16 8 layer 9 attempts 1189358 families 482426 expanded 37587 tested 187750
+16 8 layer 10 attempts 96739 families 91098 expanded 8888 tested 482426
+16 8 layer 11 attempts 7318 families 5840 expanded 2712 tested 91098
+16 8 layer 12 attempts 100 families 97 expanded 35 tested 5840
+16 8 layer 13 attempts 0 families 0 expanded 0 tested 97
+16 8 layer 14 attempts 0 families 0 expanded 0 tested 0
+16 8 layer 15 attempts 0 families 0 expanded 0 tested 0
+16 8 layer 16 attempts 0 families 0 expanded 0 tested 0
+finished 16 8
+branch 16 9 2 1 9
+16 9 layer 3 attempts 18 families 2 expanded 1 tested 1
+16 9 layer 4 attempts 52 families 12 expanded 2 tested 2
+16 9 layer 5 attempts 408 families 82 expanded 12 tested 12
+16 9 layer 6 attempts 3444 families 1000 expanded 82 tested 82
+16 9 layer 7 attempts 50000 families 14418 expanded 1000 tested 1000
+16 9 layer 8 attempts 688964 families 212741 expanded 13742 tested 14418
+16 9 layer 9 attempts 1623230 families 625885 expanded 69104 tested 212741
+16 9 layer 10 attempts 503154 families 263870 expanded 29622 tested 625885
+16 9 layer 11 attempts 10500 families 9533 expanded 1532 tested 263870
+16 9 layer 12 attempts 252 families 218 expanded 89 tested 9533
+16 9 layer 13 attempts 0 families 0 expanded 0 tested 218
+16 9 layer 14 attempts 0 families 0 expanded 0 tested 0
+16 9 layer 15 attempts 0 families 0 expanded 0 tested 0
+16 9 layer 16 attempts 0 families 0 expanded 0 tested 0
+finished 16 9
+branch 16 10 2 1 9
+16 10 layer 3 attempts 18 families 2 expanded 1 tested 1
+16 10 layer 4 attempts 52 families 12 expanded 2 tested 2
+16 10 layer 5 attempts 408 families 82 expanded 12 tested 12
+16 10 layer 6 attempts 3444 families 1000 expanded 82 tested 82
+16 10 layer 7 attempts 50000 families 14418 expanded 1000 tested 1000
+16 10 layer 8 attempts 700285 families 215827 expanded 13747 tested 14418
+16 10 layer 9 attempts 1711086 families 646389 expanded 70247 tested 215827
+16 10 layer 10 attempts 508537 families 253556 expanded 36337 tested 646389
+16 10 layer 11 attempts 57079 families 39924 expanded 3928 tested 253556
+16 10 layer 12 attempts 447 families 305 expanded 44 tested 39924
+16 10 layer 13 attempts 8 families 7 expanded 4 tested 305
+16 10 layer 14 attempts 0 families 0 expanded 0 tested 7
+16 10 layer 15 attempts 0 families 0 expanded 0 tested 0
+16 10 layer 16 attempts 0 families 0 expanded 0 tested 0
+finished 16 10
+branch 16 11 2 1 9
+16 11 layer 3 attempts 18 families 2 expanded 1 tested 1
+16 11 layer 4 attempts 52 families 12 expanded 2 tested 2
+16 11 layer 5 attempts 408 families 82 expanded 12 tested 12
+16 11 layer 6 attempts 3444 families 1000 expanded 82 tested 82
+16 11 layer 7 attempts 50000 families 14418 expanded 1000 tested 1000
+16 11 layer 8 attempts 700285 families 215827 expanded 13747 tested 14418
+16 11 layer 9 attempts 1680173 families 627856 expanded 70643 tested 215827
+16 11 layer 10 attempts 495040 families 237048 expanded 37860 tested 627856
+16 11 layer 11 attempts 55954 families 34479 expanded 6377 tested 237048
+16 11 layer 12 attempts 1034 families 589 expanded 172 tested 34479
+16 11 layer 13 attempts 30 families 11 expanded 1 tested 589
+16 11 layer 14 attempts 0 families 0 expanded 0 tested 11
+16 11 layer 15 attempts 0 families 0 expanded 0 tested 0
+16 11 layer 16 attempts 0 families 0 expanded 0 tested 0
+finished 16 11
+branch 16 12 2 1 9
+16 12 layer 3 attempts 18 families 2 expanded 1 tested 1
+16 12 layer 4 attempts 52 families 12 expanded 2 tested 2
+16 12 layer 5 attempts 408 families 82 expanded 12 tested 12
+16 12 layer 6 attempts 3444 families 1000 expanded 82 tested 82
+16 12 layer 7 attempts 50000 families 14418 expanded 1000 tested 1000
+16 12 layer 8 attempts 700285 families 215827 expanded 13747 tested 14418
+16 12 layer 9 attempts 1621872 families 605340 expanded 70825 tested 215827
+16 12 layer 10 attempts 471927 families 222002 expanded 38729 tested 605340
+16 12 layer 11 attempts 52956 families 30236 expanded 7588 tested 222002
+16 12 layer 12 attempts 1203 families 609 expanded 399 tested 30236
+16 12 layer 13 attempts 98 families 31 expanded 1 tested 609
+16 12 layer 14 attempts 9 families 5 expanded 1 tested 31
+16 12 layer 15 attempts 0 families 0 expanded 0 tested 5
+16 12 layer 16 attempts 0 families 0 expanded 0 tested 0
+finished 16 12
+branch 16 13 2 1 9
+16 13 layer 3 attempts 18 families 2 expanded 1 tested 1
+16 13 layer 4 attempts 52 families 12 expanded 2 tested 2
+16 13 layer 5 attempts 408 families 82 expanded 12 tested 12
+16 13 layer 6 attempts 3444 families 1000 expanded 82 tested 82
+16 13 layer 7 attempts 50000 families 14418 expanded 1000 tested 1000
+16 13 layer 8 attempts 700285 families 215827 expanded 13747 tested 14418
+16 13 layer 9 attempts 1590361 families 593464 expanded 70970 tested 215827
+16 13 layer 10 attempts 440301 families 201260 expanded 39531 tested 593464
+16 13 layer 11 attempts 45185 families 23130 expanded 7875 tested 201260
+16 13 layer 12 attempts 1759 families 778 expanded 687 tested 23130
+16 13 layer 13 attempts 161 families 79 expanded 22 tested 778
+16 13 layer 14 attempts 89 families 27 expanded 1 tested 79
+16 13 layer 15 attempts 0 families 0 expanded 0 tested 27
+16 13 layer 16 attempts 0 families 0 expanded 0 tested 0
+finished 16 13
+branch 17 5 5 1 9
+17 5 layer 3 attempts 18 families 2 expanded 1 tested 1
+17 5 layer 4 attempts 52 families 12 expanded 2 tested 2
+17 5 layer 5 attempts 408 families 82 expanded 12 tested 12
+17 5 layer 6 attempts 2443 families 873 expanded 68 tested 82
+17 5 layer 7 attempts 1854 families 1604 expanded 246 tested 873
+17 5 layer 8 attempts 434 families 377 expanded 169 tested 1604
+17 5 layer 9 attempts 22 families 16 expanded 13 tested 377
+17 5 layer 10 attempts 0 families 0 expanded 0 tested 16
+17 5 layer 11 attempts 0 families 0 expanded 0 tested 0
+17 5 layer 12 attempts 0 families 0 expanded 0 tested 0
+17 5 layer 13 attempts 0 families 0 expanded 0 tested 0
+17 5 layer 14 attempts 0 families 0 expanded 0 tested 0
+17 5 layer 15 attempts 0 families 0 expanded 0 tested 0
+17 5 layer 16 attempts 0 families 0 expanded 0 tested 0
+17 5 layer 17 attempts 0 families 0 expanded 0 tested 0
+finished 17 5
+branch 17 6 5 1 9
+17 6 layer 3 attempts 18 families 2 expanded 1 tested 1
+17 6 layer 4 attempts 52 families 12 expanded 2 tested 2
+17 6 layer 5 attempts 408 families 82 expanded 12 tested 12
+17 6 layer 6 attempts 3390 families 998 expanded 82 tested 82
+17 6 layer 7 attempts 27433 families 10293 expanded 682 tested 998
+17 6 layer 8 attempts 4944 families 4641 expanded 758 tested 10293
+17 6 layer 9 attempts 550 families 481 expanded 277 tested 4641
+17 6 layer 10 attempts 87 families 56 expanded 32 tested 481
+17 6 layer 11 attempts 6 families 6 expanded 2 tested 56
+17 6 layer 12 attempts 0 families 0 expanded 0 tested 6
+17 6 layer 13 attempts 0 families 0 expanded 0 tested 0
+17 6 layer 14 attempts 0 families 0 expanded 0 tested 0
+17 6 layer 15 attempts 0 families 0 expanded 0 tested 0
+17 6 layer 16 attempts 0 families 0 expanded 0 tested 0
+17 6 layer 17 attempts 0 families 0 expanded 0 tested 0
+finished 17 6
+branch 17 7 5 1 9
+17 7 layer 3 attempts 18 families 2 expanded 1 tested 1
+17 7 layer 4 attempts 52 families 12 expanded 2 tested 2
+17 7 layer 5 attempts 408 families 82 expanded 12 tested 12
+17 7 layer 6 attempts 3444 families 1000 expanded 82 tested 82
+17 7 layer 7 attempts 39588 families 12757 expanded 907 tested 1000
+17 7 layer 8 attempts 102066 families 52336 expanded 2928 tested 12757
+17 7 layer 9 attempts 4784 families 4022 expanded 697 tested 52336
+17 7 layer 10 attempts 805 families 683 expanded 290 tested 4022
+17 7 layer 11 attempts 75 families 58 expanded 54 tested 683
+17 7 layer 12 attempts 0 families 0 expanded 2 tested 58
+17 7 layer 13 attempts 0 families 0 expanded 0 tested 0
+17 7 layer 14 attempts 0 families 0 expanded 0 tested 0
+17 7 layer 15 attempts 0 families 0 expanded 0 tested 0
+17 7 layer 16 attempts 0 families 0 expanded 0 tested 0
+17 7 layer 17 attempts 0 families 0 expanded 0 tested 0
+finished 17 7
+branch 17 8 5 1 9
+17 8 layer 3 attempts 18 families 2 expanded 1 tested 1
+17 8 layer 4 attempts 52 families 12 expanded 2 tested 2
+17 8 layer 5 attempts 408 families 82 expanded 12 tested 12
+17 8 layer 6 attempts 3444 families 1000 expanded 82 tested 82
+17 8 layer 7 attempts 45893 families 13899 expanded 982 tested 1000
+17 8 layer 8 attempts 185010 families 80612 expanded 6244 tested 13899
+17 8 layer 9 attempts 107618 families 67845 expanded 3929 tested 80612
+17 8 layer 10 attempts 1556 families 1401 expanded 262 tested 67845
+17 8 layer 11 attempts 189 families 167 expanded 64 tested 1401
+17 8 layer 12 attempts 0 families 0 expanded 0 tested 167
+17 8 layer 13 attempts 0 families 0 expanded 0 tested 0
+17 8 layer 14 attempts 0 families 0 expanded 0 tested 0
+17 8 layer 15 attempts 0 families 0 expanded 0 tested 0
+17 8 layer 16 attempts 0 families 0 expanded 0 tested 0
+17 8 layer 17 attempts 0 families 0 expanded 0 tested 0
+finished 17 8
+branch 17 9 5 1 9
+17 9 layer 3 attempts 18 families 2 expanded 1 tested 1
+17 9 layer 4 attempts 52 families 12 expanded 2 tested 2
+17 9 layer 5 attempts 408 families 82 expanded 12 tested 12
+17 9 layer 6 attempts 3444 families 1000 expanded 82 tested 82
+17 9 layer 7 attempts 48757 families 14222 expanded 998 tested 1000
+17 9 layer 8 attempts 289209 families 109776 expanded 9616 tested 14222
+17 9 layer 9 attempts 217497 families 118090 expanded 12071 tested 109776
+17 9 layer 10 attempts 34954 families 25762 expanded 1755 tested 118090
+17 9 layer 11 attempts 487 families 338 expanded 61 tested 25762
+17 9 layer 12 attempts 10 families 10 expanded 5 tested 338
+17 9 layer 13 attempts 0 families 0 expanded 0 tested 10
+17 9 layer 14 attempts 0 families 0 expanded 0 tested 0
+17 9 layer 15 attempts 0 families 0 expanded 0 tested 0
+17 9 layer 16 attempts 0 families 0 expanded 0 tested 0
+17 9 layer 17 attempts 0 families 0 expanded 0 tested 0
+finished 17 9
+branch 17 10 5 1 9
+17 10 layer 3 attempts 18 families 2 expanded 1 tested 1
+17 10 layer 4 attempts 52 families 12 expanded 2 tested 2
+17 10 layer 5 attempts 408 families 82 expanded 12 tested 12
+17 10 layer 6 attempts 3444 families 1000 expanded 82 tested 82
+17 10 layer 7 attempts 49502 families 14371 expanded 1000 tested 1000
+17 10 layer 8 attempts 404524 families 139202 expanded 11968 tested 14371
+17 10 layer 9 attempts 402558 families 184317 expanded 26543 tested 139202
+17 10 layer 10 attempts 44090 families 26540 expanded 4000 tested 184317
+17 10 layer 11 attempts 3481 families 2273 expanded 132 tested 26540
+17 10 layer 12 attempts 27 families 10 expanded 1 tested 2273
+17 10 layer 13 attempts 0 families 0 expanded 0 tested 10
+17 10 layer 14 attempts 0 families 0 expanded 0 tested 0
+17 10 layer 15 attempts 0 families 0 expanded 0 tested 0
+17 10 layer 16 attempts 0 families 0 expanded 0 tested 0
+17 10 layer 17 attempts 0 families 0 expanded 0 tested 0
+finished 17 10
+branch 17 11 5 1 9
+17 11 layer 3 attempts 18 families 2 expanded 1 tested 1
+17 11 layer 4 attempts 52 families 12 expanded 2 tested 2
+17 11 layer 5 attempts 408 families 82 expanded 12 tested 12
+17 11 layer 6 attempts 3444 families 1000 expanded 82 tested 82
+17 11 layer 7 attempts 49930 families 14413 expanded 1000 tested 1000
+17 11 layer 8 attempts 488650 families 156992 expanded 13232 tested 14413
+17 11 layer 9 attempts 467170 families 171245 expanded 36118 tested 156992
+17 11 layer 10 attempts 47104 families 22178 expanded 6607 tested 171245
+17 11 layer 11 attempts 3005 families 1662 expanded 331 tested 22178
+17 11 layer 12 attempts 93 families 33 expanded 4 tested 1662
+17 11 layer 13 attempts 10 families 5 expanded 1 tested 33
+17 11 layer 14 attempts 0 families 0 expanded 0 tested 5
+17 11 layer 15 attempts 0 families 0 expanded 0 tested 0
+17 11 layer 16 attempts 0 families 0 expanded 0 tested 0
+17 11 layer 17 attempts 0 families 0 expanded 0 tested 0
+finished 17 11
+branch 17 12 5 1 9
+17 12 layer 3 attempts 18 families 2 expanded 1 tested 1
+17 12 layer 4 attempts 52 families 12 expanded 2 tested 2
+17 12 layer 5 attempts 408 families 82 expanded 12 tested 12
+17 12 layer 6 attempts 3444 families 1000 expanded 82 tested 82
+17 12 layer 7 attempts 49962 families 14416 expanded 1000 tested 1000
+17 12 layer 8 attempts 467665 families 143792 expanded 13298 tested 14416
+17 12 layer 9 attempts 465635 families 165542 expanded 42960 tested 143792
+17 12 layer 10 attempts 57026 families 21748 expanded 10298 tested 165542
+17 12 layer 11 attempts 3316 families 1573 expanded 673 tested 21748
+17 12 layer 12 attempts 174 families 75 expanded 37 tested 1573
+17 12 layer 13 attempts 98 families 31 expanded 1 tested 75
+17 12 layer 14 attempts 0 families 0 expanded 0 tested 31
+17 12 layer 15 attempts 0 families 0 expanded 0 tested 0
+17 12 layer 16 attempts 0 families 0 expanded 0 tested 0
+17 12 layer 17 attempts 0 families 0 expanded 0 tested 0
+finished 17 12
+branch 17 13 5 1 9
+17 13 layer 3 attempts 18 families 2 expanded 1 tested 1
+17 13 layer 4 attempts 52 families 12 expanded 2 tested 2
+17 13 layer 5 attempts 408 families 82 expanded 12 tested 12
+17 13 layer 6 attempts 3444 families 1000 expanded 82 tested 82
+17 13 layer 7 attempts 49952 families 14413 expanded 1000 tested 1000
+17 13 layer 8 attempts 437205 families 133135 expanded 13306 tested 14413
+17 13 layer 9 attempts 473550 families 170822 expanded 48954 tested 133135
+17 13 layer 10 attempts 75348 families 27891 expanded 14430 tested 170822
+17 13 layer 11 attempts 5236 families 2023 expanded 1324 tested 27891
+17 13 layer 12 attempts 364 families 127 expanded 91 tested 2023
+17 13 layer 13 attempts 32 families 11 expanded 1 tested 127
+17 13 layer 14 attempts 2 families 1 expanded 1 tested 11
+17 13 layer 15 attempts 0 families 0 expanded 0 tested 1
+17 13 layer 16 attempts 0 families 0 expanded 0 tested 0
+17 13 layer 17 attempts 0 families 0 expanded 0 tested 0
+finished 17 13

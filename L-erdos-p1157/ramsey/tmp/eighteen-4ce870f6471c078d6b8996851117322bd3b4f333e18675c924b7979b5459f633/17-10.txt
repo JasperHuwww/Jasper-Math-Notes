@@ -1,0 +1,17 @@
+branch 17 10 5 1 9
+17 10 layer 3 attempts 18 families 2 expanded 1 tested 1
+17 10 layer 4 attempts 52 families 12 expanded 2 tested 2
+17 10 layer 5 attempts 408 families 82 expanded 12 tested 12
+17 10 layer 6 attempts 3444 families 1000 expanded 82 tested 82
+17 10 layer 7 attempts 49502 families 14371 expanded 1000 tested 1000
+17 10 layer 8 attempts 404524 families 139202 expanded 11968 tested 14371
+17 10 layer 9 attempts 402558 families 184317 expanded 26543 tested 139202
+17 10 layer 10 attempts 44090 families 26540 expanded 4000 tested 184317
+17 10 layer 11 attempts 3481 families 2273 expanded 132 tested 26540
+17 10 layer 12 attempts 27 families 10 expanded 1 tested 2273
+17 10 layer 13 attempts 0 families 0 expanded 0 tested 10
+17 10 layer 14 attempts 0 families 0 expanded 0 tested 0
+17 10 layer 15 attempts 0 families 0 expanded 0 tested 0
+17 10 layer 16 attempts 0 families 0 expanded 0 tested 0
+17 10 layer 17 attempts 0 families 0 expanded 0 tested 0
+finished 17 10

@@ -1,0 +1,13 @@
+branch 13 8 1 1 9
+13 8 layer 3 attempts 18 families 2 expanded 1 tested 1
+13 8 layer 4 attempts 52 families 12 expanded 2 tested 2
+13 8 layer 5 attempts 408 families 82 expanded 12 tested 12
+13 8 layer 6 attempts 3444 families 1000 expanded 82 tested 82
+13 8 layer 7 attempts 46877 families 13973 expanded 984 tested 1000
+13 8 layer 8 attempts 120418 families 37886 expanded 6880 tested 13973
+13 8 layer 9 attempts 26925 families 12114 expanded 3086 tested 37886
+13 8 layer 10 attempts 526 families 462 expanded 108 tested 12114
+13 8 layer 11 attempts 0 families 0 expanded 0 tested 462
+13 8 layer 12 attempts 0 families 0 expanded 0 tested 0
+13 8 layer 13 attempts 0 families 0 expanded 0 tested 0
+finished 13 8

@@ -1,0 +1,15 @@
+16 8 layer 3 attempts 18 families 2
+16 8 layer 4 attempts 52 families 12
+16 8 layer 5 attempts 408 families 82
+16 8 layer 6 attempts 3444 families 1000
+16 8 layer 7 attempts 43343 families 12246
+16 8 layer 8 attempts 73799 families 19161
+16 8 layer 9 attempts 15070 families 3697
+16 8 layer 10 attempts 250 families 195
+16 8 layer 11 attempts 7 families 6
+16 8 layer 12 attempts 0 families 0
+16 8 layer 13 attempts 0 families 0
+16 8 layer 14 attempts 0 families 0
+16 8 layer 15 attempts 0 families 0
+16 8 layer 16 attempts 0 families 0
+finished 16 8

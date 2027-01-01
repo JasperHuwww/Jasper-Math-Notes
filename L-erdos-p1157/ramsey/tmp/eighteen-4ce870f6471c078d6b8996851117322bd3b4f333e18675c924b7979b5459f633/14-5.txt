@@ -1,0 +1,14 @@
+branch 14 5 1 1 9
+14 5 layer 3 attempts 18 families 2 expanded 1 tested 1
+14 5 layer 4 attempts 52 families 12 expanded 2 tested 2
+14 5 layer 5 attempts 386 families 81 expanded 12 tested 12
+14 5 layer 6 attempts 1142 families 445 expanded 43 tested 81
+14 5 layer 7 attempts 494 families 410 expanded 108 tested 445
+14 5 layer 8 attempts 9 families 9 expanded 9 tested 410
+14 5 layer 9 attempts 0 families 0 expanded 0 tested 9
+14 5 layer 10 attempts 0 families 0 expanded 0 tested 0
+14 5 layer 11 attempts 0 families 0 expanded 0 tested 0
+14 5 layer 12 attempts 0 families 0 expanded 0 tested 0
+14 5 layer 13 attempts 0 families 0 expanded 0 tested 0
+14 5 layer 14 attempts 0 families 0 expanded 0 tested 0
+finished 14 5

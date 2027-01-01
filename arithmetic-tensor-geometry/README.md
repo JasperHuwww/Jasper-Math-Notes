@@ -53,3 +53,11 @@ asymptotic spectrum; [Strassen] = Strassen's asymptotic spectrum of tensors; [Bo
 Re-fetch (sparse; run nothing from inside it):
   git clone --depth 1 --filter=blob:none --sparse https://github.com/openai/math.git <empty>/repo
   cd <empty>/repo && git sparse-checkout add /CONTENTS.md /preprints/<dir>/build/main.tex
+
+## The arithmetic tensor curve, December 30 edition
+
+Supplement added 2027-01-01. The Roman numerals in this supplement follow OpenAI family 389. Earlier entries retain their original numbering.
+
+1. [Reading the 36-page guide](tensor-curve-guide.md) follows the square, heights, harmonic forms, return averages, joint Hecke tests, extensions, integral operators and periods. It separates the manuscript claims from the listed formalization targets.
+2. [Comparison with constantterm/gln](tensor-curve-gln.md) checks the real flow, compact kernel, Frobenius conventions and joint laws against selected Lean declarations. It also distinguishes the Goldbach migration from upstream gln.
+3. [Combined deductions for Erdős 1157](tensor-curve-1157.md) treats two entire orbits, the extremal one-coordinate rule, common-row sampling for the Ramsey graph and a limitation of fixed-degree signed moments. [Exact finite checks](check_curve_1157.py) use the Python standard library.

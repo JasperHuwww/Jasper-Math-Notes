@@ -1,5 +1,43 @@
 # BES(7,4): multi-direction attack log (from 2026-12-23)
 
+**The matching letter as pin, 2027-01-01.** Items 870–881, §§12.1019–1030. [Guide and checks](letter-guide.md). [Page estimate](letter-pages.md) gives $1\ll L\Delta+L^{3/2}K/n+K L^{5/2}U_9/n^3$ with $L=\log(2+K)$, requiring only three owners at a missing target of cost at most nine. [Entropy](letter-entropy.md) gives sharp single-law coefficients. [Field example](letter-field.md) attains logarithmic order on one prescribed page axis. [Pattern projection](letter-exact.md) gives exact minima of nine after a common deletion in the indicated regime. [Reciprocal moment test](letter-witness.md) gives a separate sufficient condition for genuine fourth entries. The triangle supply does not force any pair of tips to be occupied.
+
+**Sign prediction at an actual pivot, 2027-01-01.** Items 859–869, §§12.1008–1018. [Guide and checks](pin-guide.md). [One matched step](pin-collisions.md) gives a fourth-entry test at every positive density using the averaged transport of a column partition. With $k=o(n)$ classes and independent relative-sign error $\eta=o(1/\log(2+k))$ it gives $\Omega(n^3/k)$ actual same-class hits. [Information](pin-fourth.md) and [sign-pattern dimension](pin-shattering.md) give other versions. [Examples](pin-examples.md) show the sharp logarithmic order for localization. On a different law, [pinned information](pin-information.md) and [short proofs](pin-logarithm.md) give $1\ll H^2(\Delta+K/n)+K H^4 U_{15}/n^3$ with $H=\log(2+K)$. [Variance](pin-variance.md) isolates one signed term. These local hand proofs do not ensure the partition condition in general or supply a fourth edge at every short triangle.
+
+**Transported degree and the fourth entry, 2027-01-01.** Items 850–858, §§12.999–1007. [Guide and checks](transported-guide.md). [Local degree](transported-degree.md), [two scales](transported-overlap.md) and [conditional concentration](transported-rank.md) give $R^{2/3}\Delta+R^{5/3}/n+R^{7/3}U_{15}/n^3\gg1$. [Four steps](transported-fourth.md) tests actual witnesses using common mass of row and column powers on the same matching. [Spectral restrictions](transported-spectrum.md) hold on almost every label on the scarce branch. These are local provisional arguments. No general common mass or BES conclusion.
+
+**Three pair owners at cost fifteen, 2027-01-01.** Items 840–849, §§12.989–998. [Guide and checks](fifteen-guide.md). [Two counting bounds](fifteen-power.md) and [common deletion](fifteen-deletion.md) shorten the cost from seventeen near half under explicit ordinary cube growth conditions. [Overlap](fifteen-overlap.md) gives a sharper test on the original entries. If short targets are scarce on the $n^3/K$ scale, the signs have [conditional rank one](fifteen-rank.md), the [two corner laws](fifteen-pins.md) separate and the [conditional label lists](fifteen-labels.md) have intermediate size. Provisional hand proofs. The fourth edge and general BES remain open.
+
+**Short proofs at loose triangles, 2027-01-01.** Items 832–839, §§12.981–988. [Guide and checks](short-triangle-guide.md). At density at least $.43016$ and $K=o(n)$, [two posterior shifts](short-triangles.md) give $\Omega(n^3/K)$ three-owner targets of cost at most seventeen in the original table. [One deletion](short-triangle-loads.md) enforces a lower cost of seven on a disjoint list. At half, negligible single-shift masses give a [signed fourth test](short-triangle-reversal.md) and, with cut-uniform shadows, a [parity reduction](short-triangle-parity.md). [Sparse local examples](short-triangle-model.md) have exact costs seventeen and nineteen. Provisional hand proofs. The fourth-entry condition is not established in general.
+
+**Missing triples and their actual pair owners, 2027-01-01.** Items 821–831, §§12.970–980. [Research guide and checks](missing-guide.md). [Five and seven](five-seven.md) separates proof lengths on original entries under ordinary scarcity. [Three owners](seven-names.md) uses a local word multiplicity condition. [Turning an angle](seven-angles.md) gives two owners on at least a quarter of the mass in the half limit. [Flexible layers](flexible-layers.md) attain the [four shortest lengths](missing-triples.md) simultaneously in an enlargement preserving all witness counts up to a fixed multiplier. All proofs are provisional. The remaining test is an occupied pair of tips. General BES is open.
+
+**An exact eight-entry reduction, 2027-01-01.** Items 814–820, §§12.963–969. [Guide](short-proof-guide.md). [Eight layers](eight-layers.md) attains the universal minimum length eight at every same-part pair, preserving every witness count up to a fixed factor. It improves 24 in the earlier counterfactual reduction. [Rooted patterns](rooted-layers.md) and [arbitrary predictions](layer-predictions.md) hold simultaneously. [Mixed closed diagrams](layer-counts.md) cost one power below the Latin upper bound. Unconditional examples here have vanishing density. General BES remains open.
+
+**Short proofs and group compression, 2027-01-01.** Items 794–813, §§12.943–962. [Research guide and checks](short-proof-guide.md). [Eight and ten](eight-ten.md) gives sharp packing scales. [Completion](terminal-quadrangles.md) and [polynomial proofs](polynomial-proofs.md) identify all equalities at a putative positive free extremum under ordinary scarcity, and at subcubic half density. [Log resilience](log-resilience.md) and [limitations](long-proofs-half.md) locate the simultaneous deletion scale. [Unequal name trace](unequal-name-trace.md) keeps the class-number term even for unequal fibres. Provisional local arguments. A trivial group is allowed and the general BES conclusion remains open.
+
+**Short group relations and extremal laws, 2027-01-01.** Items 774–793, §§12.923–942. [Proof guide and checks](extremal-guide.md). [Shortest relations](shortest-relations.md) gives the sharp minimum eight and the split-cube classification. [Mixed count](eight-count.md) and [packing](eight-packing.md) work on original entries with the ordinary octahedral error. A separate [equivalence reduction](rigid-free-tables.md) permits word cost at most 24 for every same-part pair and [rigid arbitrary predictions](rigid-predictions.md) if BES fails. At unknown positive extremal value see [geometric normalization](extremal-names.md), [diffuse weights](diffuse-extremum.md) and [Gaussian rigidity](gaussian-relations.md). Provisional local arguments. A single split cube is itself free. The general four-entry conclusion remains open.
+
+**Names on the actual entries, 2027-01-01.** Items 755–773, §§12.904–922. [Guide and finite checks](names-guide.md). At the three-pivot half cap, [metric recovery](saturated-names.md) works with repeated outputs for $e<1/8$. The [normalized universal group](exact-names.md) of the core is finite of order $o(n)$. [Binary reduction](binary-reduction.md) and [private quadratics](private-quadratics.md) constrain its internal degrees. At quadratic budgets [local name cost](local-name-cost.md) gives independent cuts in the recovered cells. At arbitrary density see [unequal names](unequal-names.md) and the separate [sharp asymmetric thin bounds](unequal-thin.md). Provisional local arguments. No nontrivial chart is forced and general BES remains open.
+
+**Private tests near the half-density cap, 2027-01-01.** Items 745–754, §§12.894–903. [Guide and finite checks](private-guide.md). In arbitrary half-dense partial tables with subcubic counts, even a different [bounded approximate Latin quotient](private-quotients.md) at every row must give negligible correlation with the occupation signs. [Private phases](private-phases.md) also handles splitting a common abelian label with no density assumption on its image. The [compact diagonal lemma](compact-diagonal.md) transfers compact kernel identities through moving finite types onto actual entries. [Matching parallelograms](matching-parallelograms.md) gives a separate necessary energy condition without affine hypotheses. Provisional hand proofs. No biased test is forced and general BES remains open.
+
+**Triangle lists and synchronized composition, 2027-01-01.** Items 730–744, §§12.879–893. [Guide and finite checks](triangle-cube-guide.md). [Triangle cubes](triangle-cubes.md) recovers an arbitrarily large fixed fraction of the original triangle list by composing three forward matchings on four coordinates. Each factor has hereditary linear (H) in every link. A witness on a recovered link would give an actual witness. [Coverage loss](triangle-cube-loss.md) rules out analytic descent in general even without Pasches at subcubic counts.
+
+[Linear cap](crossing-linear-cap.md) improves the comparison coefficient from $C^4$ to $C$ for $C\ge1$, sharp at integer caps. [Rooted chains](rooted-triangle-chains.md) and [the nine tests](three-root-tests.md) keep a common actual root. All arguments remain local and provisional. The general existence step is open.
+
+**Two-cycle cores on the original entries, 2027-01-01.** Items 718–729, §§12.867–878. [Research guide and checks](tag-guide.md). [Latin three links](latin-three-links.md) gives $\Omega_\delta(n^4)$ five-entry configurations with the six distinct meetings of $K_{2,3}$ at every fixed positive density. Its proof is independent of the extension. The constant cannot be an absolute positive multiple of $\delta^5$ over varying densities.
+
+[Four-name restrictions](tag-four.md) keep every entry and encode every unordered witness injectively. All projections using a new name have hereditary linear (H) with cap one. Cubically many four-name sets force rank-two cores with either two branch points at path lengths $2,4,4$ or two branch records at lengths $4,4,4$. Forcing **two branch records at lengths $2,4,4$** remains open. Local hand proofs and finite checks only.
+
+**Exact extensions and switch resolutions, 2027-01-01.** Items 705–717, §§12.854–866. [Guide and finite checks](crossing-guide.md). In the [one-tag formulation](crossing-extension.md) any four records span at least eleven vertices and all three tag projections have hereditary linear (H). Forcing one seven-point witness on the original projection is equivalent to BES. The [circle example](crossing-extension.md) §9 rules out cubic counts there at the same constants.
+
+[Seventeen projections](crossing-seventeen.md) gives a separate reduction with three restricted copies, intrinsically recognizable Pasches and a prescribed switch. On the original parts [large repeated outer triples](crossing-bundles.md) can be accommodated in the optimal leading switch class count at two uniform shadows. Provisional local arguments. The hidden projection problem is open.
+
+**Exact returns and descent of (H), 2027-01-01.** Items 683–704, §§12.832–853. [Research guide and checks](crossing-results.md). A [common ordering](crossing-layers.md) can forbid good directed cycles in the generic packing. A [deliberate schedule](crossing-reservoir.md) and [one pair](crossing-single.md) instead count the original unordered witnesses exactly under the zero-count hypothesis at one pivot. Forcing a positive return remains open.
+
+[Descent](crossing-descent.md) and [overlap](crossing-overlap.md) transfer (H) through fine coordinates. [Finite masks](crossing-masks.md), [the sharp threshold](crossing-threshold.md) and [the scalar optimization](crossing-game.md) quantify the optimal retention under a fine density floor. [Finite substitution types](crossing-types.md) gives a two-sided criterion using the mixed test. These are provisional local arguments. They do not prove unrestricted BES(7,4).
+
 **Three-cycles and the joint use of (H), 2026-12-30.** Items 679–682, §§12.828–831. [Four-role packing](crossing-trades.md) and [oriented stars](crossing-cycles.md) give two simultaneous partial Latin tables. [Composition §7](crossing-composition.md) reduces BES to a product of two disjoint tables with hereditary (H) at all three pivots. Section 9 rules out deducing (H) itself for every such product, even at vanishing board error. Its example has many witnesses. The existence question for the product stays open. Provisional local hand proofs and finite checks.
 
 **Rank under deletion and signed crossing maps, 2026-12-30.** Items 670–678, §§12.819–827. [Catalan moments](latin-catalan.md) gives border rank at least $(2-o(1))n$ on two regular parts at ordinary scarcity. A [selected subtable](latin-thin-rank.md) exceeds twice its order by a fixed fraction, uniformly under further small deletions and bounded nonvanishing weights. [Numerical nullity](latin-small-singular.md) identifies the random label-sign defect with a robust matching deficit. [Crossing Hall](crossing-hall.md) and [crossing tree](crossing-tree.md) lift almost the whole occupied space to both spectral signs in the scarce case. Local hand proofs with finite checks. No contradictory general upper bound.
@@ -10017,3 +10055,1473 @@ To replace the projections by their predictors, replace the roles by bounded ste
 ### 12.836. Vanishing loss with two uniform projections (2026-12-31)
 
 [Crossing uniform §§1–5](crossing-uniform.md). [PROOF, provisional hand proof] Suppose the occupied board and one other pair shadow have cut discrepancy $o(1)$ from fixed density $\delta>0$. Use constant fractional weights, a tournament with at most two pinned vertices and a summed overload bound. Then §12.835 with no arm colours covers all but $o(n^2)$ occupied arms, with linear (H) constant $\delta^{-8}$ per shift. The normalized catalogue references (2) are explicit and depend on the sign of the direction alone.
+
+### 12.837. Joint coloured counts with one arbitrary matched arm (2027-01-01)
+
+[Crossing profiles §§1–5](crossing-profiles.md). [PROOF, provisional hand proof] Under three uniform pair projections, every coloured square law with at least one nonidentity matched arm is represented in both directions by bounded colour kernels of total density $\delta$ on those shifts. Keep all original positions exactly. This gives $\alpha^6/\delta^2$ on one shifted table, and $\delta\alpha^3$ for a mark at three original positions and a whole shifted arm, up to $o(1)$. The second original arm cannot in general be restored at cubic scale.
+
+### 12.838. Completion errors, actual witnesses and a rank check (2027-01-01)
+
+[Crossing audit §§1–3](crossing-audit.md). [PROOF, provisional hand proof] The Round 7 charge $2r$ and the injection of good transpositions into actual four-sets pass the local checks. The coordinate spectral argument allows denominator $m_i-2t^2d_i+t^4$ at threshold $t$. Short-cycle deletion can also remove the remaining long cycles at vanishing extra loss.
+
+### 12.839. One ordering of all occupied entries across three pivot packings (2027-01-01)
+
+[Crossing layers §§1–6](crossing-layers.md). [PROOF, provisional hand proof] Random levels on actual triples and unused pairs impose prescribed role differences inside every selected orbit. In particular all arm-to-occupied-output steps may increase by one across all pivots, ruling out every such directed cycle. This coexists with the original packing conclusions, including vanishing loss under §12.836 and the Round 7 same-site tests there. Joint survival gives the product estimate (3) on logarithmic lists, yielding logarithmic girth of the full incidence graph. No cycle obstruction of this form can force a general BES witness.
+
+### 12.840. Simultaneous exact queries on a dense core (2027-01-01)
+
+[Crossing schedules §§1–6](crossing-schedules.md). [PROOF, provisional hand proof] For any dense input, $O(n)$ deliberately chosen systems of five-cycles with four nonidentity shifts satisfying the linear hereditary (H) bound can test both directions of every row or column angle in a dense core. Each assigned pair has a good transposition exactly at success, including isolated successes. If the third pivot has zero count the assigned transpositions count unordered witnesses with no multiplicity. This supplies a restricted question equivalent to existence. A proof that any assigned transposition occurs is missing.
+
+### 12.841. One enlarged product, exact three-cycle lists and no lost original entries (2027-01-01)
+
+[Crossing reservoir §§1–7](crossing-reservoir.md). [PROOF, provisional hand proof] At zero count in the chosen orientation, enlarge by boundedly many blocks on disjoint rows and columns. Two lists of $O(n)$ pairs with common product, linear (H) bounds and three-cycle permutations partition all false triangles on the original block, synchronizing opposite row and column tests respectively. Good transpositions count unordered original witnesses exactly. A triangle-partition switching and random half-prefix argument handle arbitrarily small original label degrees. No new witness is possible across blocks. Existence of a good transposition is still needed.
+
+### 12.842. Bounded joint comparisons under arbitrary Latin substitutions (2027-01-01)
+
+[Crossing substitution §§1–3](crossing-substitution.md). [PROOF, provisional hand proof] The simultaneous slot comparison property implied by the catalogue tensorizes, even for an arbitrary choice of inner member over each outer triple. Replace all inner slots at fixed outer variables, then all outer slots at fixed inner variables. The comparison bound multiplies. We do not assume or prove this closure for qualitative (H) alone.
+
+### 12.843. An exact return statistic on one pair (2027-01-01)
+
+[Crossing single §§1–3](crossing-single.md). [PROOF, provisional hand proof] On the square of the common enlarged product in §12.841 the two lists fit in one pair. Its number of wholly good transpositions is exactly $l_n N(M)$ for any prescribed positive $l_n=o(n)$. The pair retains linear (H) at all pivots, and its product is free exactly when the original is free. The marked outer arms carrying the queries have vanishing relative mass. No forcing argument at this scale is claimed.
+
+### 12.844. Mass projecting into actual entries of a zero-count table (2027-01-01)
+
+[Crossing substitution §4](crossing-substitution.md) and [crossing single §4](crossing-single.md). [PROOF, provisional hand proof] The joint comparison gives a sixth-power lower bound without any uniform shadow assumption. Projecting successful descriptions then shows that even one diffuse endpoint map into a zero-count target forces vanishing overlap with its triples. Thus the vanishing fraction of outer arms kept unchanged in §12.843 is necessary for this embedding scheme.
+
+### 12.845. Simultaneous descent through a partial Latin projection (2027-01-01)
+
+[Crossing descent](crossing-descent.md). [PROOF, provisional hand proof] For any fibre size, a fine table having (H) at the designated axes yields one coarse subtable with (H) at all these axes, of mass given up to $o(1)$ by the integral of the fine cell density $d$ for one or two axes and $d^{3/2}$ for three. Use one sample of a fine index per vertex, clipped degree weights and a centred trace estimate on the coarse walk. Pair injectivity pays for the intersection of the tests. This uses (H) itself without a catalogue.
+
+### 12.846. Sharp costs of forgetting the fine indices (2027-01-01)
+
+[Crossing coded](crossing-coded.md). [PROOF, provisional hand proof] Full coarse squares with fixed-length inversion codes attain the three bounds of §12.845 at $d=1/q^2$. The fine table has (H) at all pivots. A coarse subtable with (H) at the selected pivots must agree, up to negligible loss, with one colour per actual selected vertex. Quasirandom inner groups allow independent rounding on the base. For any incidence codes the asymptotic maximum is the optimum agreement fraction of the finite assignment problem. In particular whole-image descent can fail at density exactly $1/2$ at every coarse cell.
+
+### 12.847. Pair overlap, the sharp half threshold and one flag per entry (2027-01-01)
+
+[Crossing overlap](crossing-overlap.md). [PROOF, provisional hand proof] The whole coarse table inherits (H) under a lower-tail hypothesis on pairwise fine degree overlaps. This holds above a uniform half density in every coarse entry and can fail at equality. For any common floor strictly above $(3-\sqrt5)/2$, one subtable with simultaneous (H) keeps at least the integrated fine density even for three orientations. At half this sharpens §12.845 to a sharp $1/2$. Failure there forces nearly complementary binary degree profiles on a positive fraction of incident pairs and nearly flat degrees on the remaining axes.
+
+### 12.848. Arbitrary finite conflicts and the exact fixed-fibre optimization (2027-01-01)
+
+[Crossing masks](crossing-masks.md). [PROOF, provisional hand proof] A joint test using one neutral permutation per conflict realizes any list of incompatibilities between coarse incidences. With fixed fibre size $m$ and at least $L$ fine entries per coarse triple the sharp universal retained fraction for simultaneous (H) descent equals the finite linear program (4)–(5). This shows the density floor $(3-\sqrt5)/2$ of §12.847 is optimal. The full coarse examples have many witnesses and do not refute ordinary BES.
+
+### 12.849. Sharp one-third guarantee at the irrational descent threshold (2027-01-01)
+
+[Crossing threshold](crossing-threshold.md). [PROOF, provisional hand proof] For a uniform fine density floor $(3-\sqrt5)/2-o(1)$ a simultaneous (H) subtable on all three coarse axes retains at least a third. The larger of a sampled subtable and the three-flag subtable suffices. For each fixed $\epsilon>0$ the guaranteed constant cannot exceed $1/3+\epsilon$, even with a full coarse table and fine densities strictly above the threshold and tending to it. The upper construction uses interval conflicts with complementary masks and two quasirandom tag groups whose orders have prescribed limiting ratio. No unrestricted BES conclusion.
+
+### 12.850. A sharp interval for simultaneous (H) descent (2027-01-01)
+
+[Crossing threshold §§6–7](crossing-threshold.md). [PROOF, provisional hand proof] For any fixed $1/3<d\le (3-\sqrt5)/2$, with all fine densities at least $d-o(1)$, the sharp guarantee is $d/(1+d-d^{3/2})$ of the coarse table up to ambient negligible loss. Enlarging the forbidden interval of each small mask controls the large mask acceptance probability. At $d=3/8$ the fixed size $m=8$ gives the larger sharp value $64/193$.
+
+### 12.851. The scalar optimization for all positive density floors (2027-01-01)
+
+[Crossing game](crossing-game.md). [PROOF, provisional hand proof] The supremal guaranteed simultaneous (H) fraction is the value of (1) for every fixed fine density floor $d>0$, with $d-o(1)$ allowed. The one-variable adversary needs only $K$ equal weights for error $2/K$. Size thresholds with fixed slack give the guarantee, and circle conflicts, multiple tag group ratios and permutation averaging realize the opposite bound on full coarse tables. This concerns the (H) criterion alone.
+
+### 12.852. Explicit evaluations and the one-third discontinuity (2027-01-01)
+
+[Crossing game §7](crossing-game.md). [PROOF, provisional hand proof] The value is $d^{3/2}$ up to $1/4$, $3/11$ at $1/3$, $d/(1+d-d^{3/2})$ from just above $1/3$ through $(3-\sqrt5)/2$, then $d$ through $1/2$ and one above that. On $(1/4,1/3)$ the scalar optimization still applies. These are supremal guarantees. Neither the finite game nor these evaluations force a single return in an arbitrary free candidate.
+
+### 12.853. An iff criterion for a given finite list of substitution types (2027-01-01)
+
+[Crossing types](crossing-types.md). [PROOF, provisional hand proof] Under the compactness argument of [Ramsey crossed tensors §§2–5](ramsey/crossed-tensors.md), a fixed number of substitution types has (H) exactly when each ordered pair's mixed modulus on either factor, multiplied by the other factor's matching overlap, vanishes in the two-limit sense. No (H) hypothesis on the entire outer table is needed. The self conditions used in the approximation follow from the positive overlaps of the contributing pairs.
+
+### 12.854. Resolving all six pair positions (2027-01-01)
+
+[Crossing six §§1–3](crossing-six.md). [PROOF, provisional hand proof] Under two uniform pair projections, negligible inadmissibility and the outer multiplicity bound (2), $(\delta^2+o(1))n$ classes cover all but $o(n^3)$ false triangles, best possible in the leading term. Each class supplies simultaneous partial Latin tables $P,O,R_X,R_Y,R_Z$, with $R_i=M_iP_i^{-1}M_i$ at every pivot. The four injective outputs have bounded catalogue references. The inverse input for (2) at quadratic count remains separate.
+
+### 12.855. Resolving with common group shifts (2027-01-01)
+
+[Crossing six §4](crossing-six.md). [PROOF, provisional hand proof] At the same leading class count group the classes by the positive directions of any fixed odd-order group. Use one vertex for each global record and per index keep the actual arms and four site types per direction. Each local site pins both arms at a fixed label. The cyclic group of order three gives a resolution with a three-cycle at the chosen pivot of every retained class.
+
+### 12.856. Disjoint Pasch switches with a linear (H) estimate (2027-01-01)
+
+[Crossing switch §§1–2](crossing-switch.md). [PROOF, provisional hand proof] Merge the three actual-entry capacities and take $(3\delta^2+o(1))n$ classes under the six-position hypotheses. In any retained class add one outer triple per switch, then switch all the designated Pasches. The entire result on the original parts satisfies (2) hereditarily at all pivots. It has the same pair shadows as the extension, and the original entries covered by switches have all been replaced.
+
+### 12.857. Exact classes with no exceptional records or classes (2027-01-01)
+
+[Crossing colours §§1–2](crossing-colours.md). [PROOF, provisional hand proof] A random sequential proper colouring in boundedly many blocks gives simultaneous test accuracy $o(n^2)$ in every colour for $J\ge D+\epsilon n$ with maximum conflict degree $D=O(n)$. Track disagreements in the tested colour separately in the coupling. All admissible records on every partial table hence admit an exact resolution with $(12+o(1))n$ switch classes and the linear (H) estimate on the switched parts.
+
+### 12.858. Rounding locally and colouring every edge at small codegree (2027-01-01)
+
+[Crossing colours §§3–4](crossing-colours.md). [PROOF, provisional hand proof] The fractional matching bound permits tests at scales $n,n^2$ simultaneously, using weighted coin sensitivities and exposing proposals outside a test's support first. Reserve colours independently at vertices and forbid exceptional counts controlling both orientations of the vertex-colour array. Maximum degree plus $o(n)$ colours suffice at linear degree and sublinear codegrees with simultaneous per-colour test accuracy.
+
+### 12.859. Grouping repeated outer triples in exact switch resolutions (2027-01-01)
+
+[Crossing bundles §§1–4](crossing-bundles.md). [PROOF, provisional hand proof] The maximum of the largest actual-entry degree and the largest closed conflict neighbourhood on the vacant pairs, plus arbitrarily small linear slack, suffices to resolve every record with simultaneous per-class tests. A clock-selected large outer triple occupies one common vertex in a colour. Small triples keep their three individual sites. All pair loads vanish after this replacement. In particular $(3+o(1))n$ classes suffice unconditionally.
+
+### 12.860. Optimal switch count without the outer multiplicity condition (2027-01-01)
+
+[Crossing bundles §5](crossing-bundles.md). [PROOF, provisional hand proof] Two uniform shadows and $o(n^3)$ inadmissible records suffice for the optimal leading switch class count $3\delta^2 n$ of §12.856. At subcubic counts in general, $3n/4+o(n)$ classes cover all but $o(n^3)$ records. At the half endpoint the four roles on the switched side have the joint coloured square profile of four constant densities $1/6$. Their prescribed couplings inside a switch are additional information.
+
+### 12.861. Seventeen controlled projections and a six-partite reduction (2027-01-01)
+
+[Crossing seventeen §§1–5](crossing-seventeen.md). [PROOF, provisional hand proof] Three independently relabelled copies and a fourth injection give at least $|M|^3/(64n^4)$ linear six-partite records with the three specified projections inside copies of $M$ and linear hereditary (H) on all seventeen others. At Pasch-free input any four records span at least 19 vertices. The restricted three-projection existence problem is equivalent to BES.
+
+### 12.862. Recovering the switches from the table alone (2027-01-01)
+
+[Crossing seventeen §6](crossing-seventeen.md). [PROOF, provisional hand proof] The four even types make an order-$2n$ table satisfying the linear (H) estimate with constant $8^{-4}$. Every entry belongs to exactly one Pasch. Switch these Pasches and delete the all-upper entries. The surviving three quarters have at most $3N(M)$ witnesses. The existence test is equivalent to BES, but the three-star examples exclude cubic supersaturation on this single-board formulation.
+
+### 12.863. Appending names while keeping the entire original projection (2027-01-01)
+
+[Crossing extension §§1–5](crossing-extension.md). [PROOF, provisional hand proof] For any fixed $b\ge1$ append $b$ fresh names per entry from parts of size $128bn$. The resulting records are linear, and any four have deficit at most five except on old Pasches. Every old witness is rainbow in every new column. Each other three-column projection satisfies the linear (H) estimate with constant $(6/5)^4$. Use the local lemma, reinsertion on properly edge-coloured incomplete graphs on four positions, and positive exponential moments after conditioning. At $b=1$ the eleven-vertex projection problem is equivalent to BES. At $b=3$ a switch and retention of one specified type recover the entire input.
+
+### 12.864. A shorter counting proof for one appended column (2027-01-01)
+
+[Crossing extension §§6–7](crossing-extension.md). [PROOF, provisional hand proof] Proper colouring of the meeting and opposite-pair graph with no bichromatic alternating old four-cycle suffices. Erasing one equal-colour neighbour gives the counting inequality $J\ge d_0+L+h/L$. This permits $12n$ names on arbitrary inputs. On a free sequence nine half-cap rectangles and colouring exceptional entries first give $(3/2+3/\sqrt2+o(1))n$ names without loss of entries.
+
+### 12.865. Failure on every dense subtable despite the four-record span bound (2027-01-01)
+
+[Crossing extension §8](crossing-extension.md). [PROOF, provisional hand proof] Use addition of odd order for the hidden type. Even with the eleven-point condition on every four records and the linear (H) estimate for all three visible types at all pivots, $V_z^{-1}U_z$ fails (H) hereditarily on every positive-density restriction by a box phase. The input has many seven-point sets.
+
+### 12.866. A quantitative obstruction even at the one-tag constants (2027-01-01)
+
+[Crossing extension §9](crossing-extension.md). [PROOF, provisional hand proof] The circle construction has an opposite-pair degree contribution at most $3n/m$, where $m$ is the growing base order. Thus (10) holds while the hidden projection has at most $n^3\exp(-c_\delta\log n/\log\log n)$ witnesses, all on seven points, at any fixed pre-padding density floor below half. This defeats cubic counting and dense (H) extraction on the one-projection class itself. The seventeen-projection obstruction can also impose span at least 19.
+
+### 12.867. Uniform comparison with two-colour forests on the whole input (2027-01-01)
+
+[Tag forests §§1–6](tag-forests.md). [PROOF, provisional hand proof] With $25n$ names, or $22n$ on free inputs, keep every entry and require every pair of tags to induce a forest in the old meeting graph. At the same time (1) gives two-sided agreement with a uniform independent name on any prescribed $\exp(o(n^2))$ tests. Thus all three new projections have the linear estimate with cap one. Use simultaneous obstruction lists for both passes, a random-order exposure with a fixed cutoff, and repair of all surviving long cycles.
+
+### 12.868. Simultaneous forests after every column is present (2027-01-01)
+
+[Tag columns §§1–6](tag-columns.md). [PROOF, provisional hand proof] For any fixed number of new columns keep (1) with a product reference and require a forest with logarithmic component sizes in **each** two-name restriction, using meetings on all remaining axes. To preserve earlier forests use a simultaneous bound on alternating path endpoints through any root. Rooted ordered trees handle large components. In the path list a repeated vertex gives a whole extra power of the order in (2). Every added triple projection has the hereditary estimate with cap one.
+
+### 12.869. Uniform scores after local resampling (2027-01-01)
+
+[Tag resampling §§1–4](tag-resampling.md). [PROOF, provisional hand proof] A sufficient condition for avoidance and simultaneous two-sided comparison uses exponential slack in the bad-event sizes, a coordinatewise transitive symmetry preserving each event, and bounded second moments of the occurring bounded-size degrees on average. A fixed number of voting rounds gives a common Hamming continuity set of positive probability. The Moser–Tardos tree bound controls the cost of the unrestricted repair. No maximum dependency degree is needed.
+
+### 12.870. Each three-name component has at most one cycle (2027-01-01)
+
+[Tag triples §§1–4](tag-triples.md). [PROOF, provisional hand proof] This holds in the incidence graph outside any chosen new column, simultaneously with full comparison, all records, logarithmic components and cap one. Use the minimal connected subgraphs of circuit rank two and the weighted completion estimate (2) for arbitrary pins including all their other columns. For two names use ordinary cycles. This result is independent of the order-specific colouring construction.
+
+### 12.871. Four-name restrictions on a free input (2027-01-01)
+
+[Tag four §§1–4](tag-four.md). [PROOF, provisional hand proof] The same simultaneous construction on a putative free sequence allows circuit rank at most two per component on every four names. Weight the additional live meetings by their independent costs through peeling. At most four records remain with three old meetings. Their unknown edges form a forest after one guess by freeness. A rank-two witness on four records, rather than a larger component, is still required.
+
+### 12.872. Every witness encoded by its unordered set of four tags (2027-01-01)
+
+[Tag four §§5–6](tag-four.md). [PROOF, provisional hand proof] The five-record obstruction to the peeling estimate cannot be assigned three old axes. Thus the four-name theorem works on all inputs with exactly the old Pasch cores excepted. In any added column and on any four names one can additionally exclude two components of rank at least two by a two-core estimate. Every actual unordered witness is then uniquely determined by its unordered set of four names. Indicators on the name sets count the witnesses exactly.
+
+### 12.873. A common coloured comparison on all coordinates (2027-01-01)
+
+[Tag profiles §§1–3](tag-profiles.md). [PROOF, provisional hand proof] A single colouring of records can be compared in either direction with one splitting on actual old entries and independent names. Allow common pivots, binary factors on endpoints of different slots and all crossed projections of the same colouring. In the latter square comparison at least one matched arm is required to be visible.
+
+### 12.874. Sparse tests and distinct name triples (2027-01-01)
+
+[Tag profiles §§4–5](tag-profiles.md). [PROOF, provisional hand proof] Under the resampling construction one may compare any prescribed subexponential number of bounded-length weighted lists of tuples of old entries with maximal absolute load $O(n^{-2})$. Conditional symmetry and the repair estimate give the independent prediction. For loose triangles the second moment of the counts by unordered name triple is $O(n^3)$, forcing a positive proportion of different triples on every sublist of positive cubic size.
+
+### 12.875. A cubic supply of five-record cores (2027-01-01)
+
+[Tag five §§1–3](tag-five.md). [PROOF, provisional hand proof] The common tag pairs of opposite lists over $(x,y)$ have size $d_{xy}^2/J$ in summed absolute error $o(n^3)$, where $d_{xy}$ is the codegree into the third axis. On occupied cells these give distinct four-name sets with a rank-two core and two old points of degree three. Its paths have lengths $2,4,4$ in incidence edges. A genuine seven-point witness needs two branch records instead. The extra opposite-cross indicator survives on both sides of the comparison.
+
+### 12.876. Three independent links between disjoint original entries (2027-01-01)
+
+[Latin three links §§1–4,6](latin-three-links.md). [PROOF, provisional hand proof] Every positive-density partial Latin table contains $\Omega_\delta(n^4)$ five-entry sets on nine points with the six distinct meetings of $K_{2,3}$. The normalized operator estimate (2) freezes two matching indices. At a good consecutive pair of partition scales, the same-class count is bounded below using a graph of two thresholded conditional averages and the remaining shadow. The proof includes elementary triangle removal.
+
+### 12.877. The two branch records can be forced at lengths four, four, four (2027-01-01)
+
+[Latin three links §5](latin-three-links.md). [PROOF, provisional hand proof] On every appended axis $\Omega_{\delta,R}(n^3)$ distinct four-name sets carry the five-record core of §12.876, with the two degree-three records carrying the same name. The relevant seven-point witness has paths of lengths two, four, four between **records**. The cores of §12.875 have those lengths between **points**. The missing contraction must preserve the branch type.
+
+### 12.878. A sign obstruction to the fifth-power count (2027-01-01)
+
+[Latin three links §7](latin-three-links.md). [PROOF, provisional hand proof] A sign rule on an order-eight Latin table makes the three crossed missing signs conditionally independent given both branch sign triples. Thin its products using the weight in §7. At density tending to $1/2$ the three-link count tends to $99981/100000$ times the fifth power of the density. Tensor powers disprove any positive absolute multiple of that power across densities.
+
+### 12.879. Two conditionings for the cost of a single crossing (2027-01-01)
+
+[Opposite profiles §§1–2](opposite-profiles.md). [PROOF, provisional hand proof] Freeze one endpoint and the opposite label. The singular trace pairing of the residual on one board with the matched product of the other two boards bounds even the mean absolute conditional error with arbitrary separate masks. A singular truncation of the product profile before selecting its matched columns gives the estimate (3) from the three board spectra alone.
+
+### 12.880. Completing all six crosses from separated spectral scales (2027-01-01)
+
+[Opposite profiles §§3–4](opposite-profiles.md). [PROOF, provisional hand proof] If two shadows have vanishing tails at ranks $k,l$ and the third has vanishing noncompact energy through rank $kl$, all crosses on every fixed list of independent cells have a positive limiting lower count. Conversely a vanishing count requires squared spectral overlaps outside each fixed initial segment for all six conditionings simultaneously, outside any fixed loss of actual cells. The rank necessity allows dense submarks for the two auxiliary shadows.
+
+### 12.881. Separation from three independent-label tests (2027-01-01)
+
+[Opposite profiles §5](opposite-profiles.md). [PROOF, provisional hand proof] A binary addition example of density tending to $1/8$ using quadratic signs at sizes $m,m,m^3$ passes the new test with replacement error $O(m^{-1/2})$. All three independent-label residual fourth powers stay positive. All three repeated-rectangle masses are of order $n^5$.
+
+### 12.882. Nine correlations at a common actual root (2027-01-01)
+
+[Three root tests §§1–3](three-root-tests.md). [PROOF, provisional hand proof] The all-six pair count is the integral of a triple pointwise product on a board at an actual entry. Each of the three one-factor predictions on each of the three orientations is positive in probability below. Use two compact predictors on a dense subtable of bad roots, require the actual reverse and lift the common-symbol stars. If the count vanishes, all nine actual residuals correlate negatively with the corresponding partner products, outside any fixed loss at common roots.
+
+### 12.883. Hereditary test with a diagonal threshold and the actual count (2027-01-01)
+
+[Three root tests §§4–6](three-root-tests.md). [PROOF, provisional hand proof] The third correlation extends to arbitrary large subsets of the diagonal above a fixed positive price. The price floor holds on a positive fraction at typical roots in the fixed-loss sense. On the original diagonal the third hits sum to exactly $12P+2D_7$ over three axes. The independent all-six count can have positive limiting density even with subcubic diagonal count.
+
+### 12.884. Arbitrary fixed chains with all extra flags from the given list (2027-01-01)
+
+[Rooted triangle chains §§1–3](rooted-triangle-chains.md). [PROOF, provisional hand proof] In any list of $\Omega(n^3)$ loose triangles there are $\Omega_h(n^{h+2})$ chains of $h$ distinct first points at a common actual root. For every $i<j$ both additional triangles using the same two opposite points belong to the list. Four-face removal applied to arbitrary sublists gives enough arrows inside every large subset on most roots. Under subcubic counts the upper triangle of opposite positions and both reverse arm positions are absent.
+
+### 12.885. The remaining name coincidence is a prism (2027-01-01)
+
+[Rooted triangle chains §§3–4](rooted-triangle-chains.md). [PROOF, provisional hand proof] At every fixed positive density the reduced chains give $h^2+h+1$ entries on $h^2+2h+3$ points. With the two extra rows kept the only allowed coincidence is within one pair. Repeated-rectangle mass $o(n^5)$ excludes it after negligible loss, giving $2h^2+1$ entries on $2h^2+h+3$ points. The application at $O(n^2)$ witnesses uses the separate ordinary-scarcity inputs.
+
+### 12.886. Balanced disjoint packings on the triangle list (2027-01-01)
+
+[Triangle-chain packings §§1–4](triangle-chain-packings.md). [PROOF, provisional hand proof] A fixed number of passes in prescribed orientations can pack all but $o(n^3)$ flags into monochromatic $h^2$-position blocks per pass. The joint positions are asymptotically uniform against any prescribed $\exp(o(n^3))$ profiles. A greedy exponential potential enforces this together with logarithmic girth in the block membership graph, using the $O_h(n^{h-2})$ two-flag bound.
+
+### 12.887. Position capacities and simultaneous replacement on four projections (2027-01-01)
+
+[Triangle cubes §§1–3](triangle-cubes.md). [PROOF, provisional hand proof] A loose triangle list is a partial Latin cube on $b,t,s,z$. Give each flag a separate capacity in each position. Price binning and the chain count give fractional weights at most $K n^{1-h}$ covering up to any fixed loss. Rounding gives forward cubes disjoint from the original, each approximating **all four** triple projections from inside. All four original completions have the same prescribed colour.
+
+### 12.888. Linear control on every link of each forward cube (2027-01-01)
+
+[Triangle cubes §§2–4](triangle-cubes.md). [PROOF, provisional hand proof] Two indices are pinned by every off-diagonal output. A sum of pair proposal bounds deletes all collisions between distinct forward positions at negligible cost. Products of the star catalogues over link values remain admissible. Thus every forward cube has the hereditary linear (H) estimate at every pivot in every link. A reverse position has two specified matching directions only.
+
+### 12.889. A synchronized three-factor reduction on the original triangle list (2027-01-01)
+
+[Triangle cubes §5](triangle-cubes.md). [PROOF, provisional hand proof] At every fixed $b,z$ the exact identity $L_{jj}=L_{ij}L_{ik}^{-1}L_{jk}$ holds on the middle matching for $i<j<k$. The three factors are forward cubes from §12.888. Every link on the diagonal is an injectively relabelled original subtable. Forcing a witness in some link of every positive-density middle diagonal is equivalent to BES. No principle for forcing this return is proved.
+
+### 12.890. Failure of analytic descent even without Pasches (2027-01-01)
+
+[Triangle cube loss §§1–2](triangle-cube-loss.md). [PROOF, provisional hand proof] In the circle examples at fixed loss no dense sublink of the recovered middle satisfies (H) at even one pivot. Multiplying a Pasch-free example by a centred integer section keeps the subcubic saving and enforces a diffuse additive equation on the full triangle list, at input densities at least $3\delta/4$ for any fixed $\delta<1/2$.
+
+### 12.891. A quantitative loss from three faces or finitely many position tests (2027-01-01)
+
+[Triangle cube loss §§2–5](triangle-cube-loss.md). [PROOF, provisional hand proof] Three triple projections within $\epsilon n^3$ suffice to force normalized additive mean square at most $4\epsilon$. The linear cap in the fourth-power convention costs at least order $\epsilon^{-1/8}$ and a unary product comparison density at least order $\epsilon^{-1/2}$. Vanishing loss excludes (H) on all dense sublinks outside negligible exceptional values. Even at fixed positive coverage, balancing the sixteen scalar moment tests to vanishing error gives the same obstruction in both orientations. No zero-count counterexample is produced.
+
+### 12.892. Sharp linear dependence on the comparison density (2027-01-01)
+
+[Linear cap §§1–4](crossing-linear-cap.md). [PROOF, provisional hand proof] Keep two sparse slots and replace two in the common-label box integral. Cauchy and the remaining marginal bounds give a column Gram estimate, improving $C^4$ to $C$ in both the one-step and the walk estimates for comparison cap $C\ge1$. It applies to the fractional cap of §12.888. At every integer $C$ a product of tag classes with a cyclic addition rule and a bilinear phase attains both coefficients after catalogue rounding.
+
+### 12.893. The best linear coefficient from finite partitions (2027-01-01)
+
+[Linear cap §§5–6](crossing-linear-cap.md). [PROOF, provisional hand proof] Under (H) and additive box upper regularity at any fixed $C>0$ the coefficient $\min(C,C^4)$ suffices. Approximate the two arrays by cut steps, using (H) only for the residuals, and clip the common-label histograms of pairs of parts with the pivot still exact. Without the upper assumption, any prescribed uniform additive-error coefficient works if and only if (H) holds and the same coefficient works on every fixed partition budget.
+
+### 12.894. A compact diagonal lemma with moving finite types (2027-01-01)
+
+[Compact diagonal §§1–5](compact-diagonal.md). [PROOF, provisional hand proof] Use a Gaussian of row distance, balanced by positive scalings. Positivity supplies mass on the bad sets and entropy bounds the smoothing error for arbitrary compact kernels. Partition the matched diagonal according to the smaller scaling and charge both costs in the full product law. This avoids a quantitative assumption on compact approximation.
+
+### 12.895. Row restrictions and simultaneous diagonal tests (2027-01-01)
+
+[Compact diagonal §§6–7](compact-diagonal.md). [PROOF, provisional hand proof] Restrict the first argument alone in the matching square. A sequence of pivots from any positive-density sets suffices for countably many compact kernels and arbitrary moving row subsets and finite types. Orthogonal finite-type recodings of vector-valued kernels work as well.
+
+### 12.896. A finite maximal list of phase classes (2027-01-01)
+
+[Phase transport §§1–5](phase-transport.md). [PROOF, provisional hand proof] At half density with subcubic counts, take phases whose quotients have a cut dichotomy and whose swaps are in the same family up to bounded types. The largest nonzero compact projection energy would be carried by a finite list. Place the pivot-dependent images first on a larger finite list before testing their activation. The diagonal comparison forces the sum of maximal projections to vanish on the actual table, contrary to its scalar product with occupancy.
+
+### 12.897. Private characters under affine matchings (2027-01-01)
+
+[Adaptive characters §§1–6](adaptive-characters.md). [PROOF, provisional hand proof] Choose a character of the column group at each row, and a common arbitrary column weight. At half with subcubic counts the mean absolute row correlation vanishes for matchings given by affine isomorphisms with bounded subgroup offsets. Local frequency classes have summable energies. Pairing the row and column lists on the diagonal needs no orthogonality across the two orientations. This also treats moving masks on all three pairs of an additive splitting.
+
+### 12.898. Finite homomorphism readings on nonabelian groups (2027-01-01)
+
+[Finite reading classes](finite-reading-classes.md) and [transport](finite-reading-transport.md). [PROOF, provisional hand proof] Minimize conditional reading size among nonzero projections. Two equal-size readings either match by a permutation or have a smaller conditional quotient that kills the mixed projection. For matching isomorphisms or anti-isomorphisms with bounded lists of two-sided offsets this gives rowwise cancellation at half. With bounded exponent it implies cancellation against three pair tests on the noncommutative splitting.
+
+### 12.899. A two-matching energy obstruction for arbitrary partial tables (2027-01-01)
+
+[Matching parallelograms §§1–5](matching-parallelograms.md). [PROOF, provisional hand proof] For arbitrary abelian coordinates on one part a private frequency discrepancy forces simultaneous parallelograms on a positive proportion of matching pairs by (3). The scale in units of $n^2$ is at least order the reciprocal cut error. A bounded list of actual reference matchings predicts the chosen frequencies up to bounded lists outside an arbitrarily small incidence loss on high-bias rows.
+
+### 12.900. Rowwise small Latin quotients of the actual partial table (2027-01-01)
+
+[Private quotients §§1–6](private-quotients.md). [PROOF, provisional hand proof] In any partial table at half with subcubic counts, even a different bounded finite quotient of the entries at each row gives asymptotic cancellation of the signed column occupations within every selected name, averaged over rows, with any common column multiplier. The three cuts and a degree core give full finite joint images. Commuting congruences supply the conditional size and diagonal identifications without any ambient completion.
+
+### 12.901. Three predictions and the two defect budgets (2027-01-01)
+
+[Private quotients §§7–8](private-quotients.md). [PROOF, provisional hand proof] Vanishing mean global and own-row defects suffice. Track principal images of each joint list, charging the defect at the actual argument separately from mean-square errors. Arbitrary bounded pair-to-third predictors on all three pairs suffice in place of supplied Latin operations. The altered first-bit chart only refutes dropping the own condition at the explicit substitution.
+
+### 12.902. Approximate unit phases chosen at each row (2027-01-01)
+
+[Private phases §§1–4](private-phases.md). [PROOF, provisional hand proof] Use any unit phases on three vertex sets with product near one globally on the actual table and on the chosen row. The three cuts force a dichotomy for the means of any quotient chart. Local phase agreement gives the two lists. A separate degree estimate restores the correct ratio at the singular diagonal. Thus the mean absolute correlation with the chosen column phase vanishes at half under the subcubic hypothesis.
+
+### 12.903. Moving masks on unrestricted abelian labels of the entries (2027-01-01)
+
+[Private phases §5](private-phases.md) and [guide with checks](private-guide.md). [PROOF, provisional hand proof] A common approximate additive equation on the entries suffices, with no bound on the order of the finite abelian label group or density of the image. Split the column label into two summands and test all three pairs with the row, retaining the original vertex law. Fourier expansion after Cauchy uses a convolution with coefficient mass at most one. These restrictions on half-density sequences do not supply a biased test or imply general BES.
+
+### 12.904. Two popularity tests for sparse addition (2027-01-01)
+
+[Sparse addition](sparse-addition.md). [PROOF, provisional hand proof] In arbitrary abelian groups, row sharing bounds the number of popular differences. A second pruning at a fixed row and difference bounds the first alphabet of the four-face substitution. Tetrahedron removal then proves (D) on sets of at most $m$ names per axis. This is an alternative proof in the exact case of the earlier metric criterion.
+
+### 12.905. Relative excess at unequal fibre sizes (2027-01-01)
+
+[Unequal names §§1–4](unequal-names.md). [PROOF, provisional hand proof] The one-orientation relative upper bound for $C+F-1$ holds on every partial Latin base with hereditary (D), at arbitrary physical density. Take positive parts after summing separately on each name pair with common unary restrictions. At most $n^2/K$ aligned entries have one specified fibre size more than $K$ times another. A scale with positive excess then admits bounded padding. The uniform property over unrestricted lifts conversely implies hereditary (D).
+
+### 12.906. Sampling just two representatives for a metric chart (2027-01-01)
+
+[Unequal names §§5–7](unequal-names.md). [PROOF, provisional hand proof] A sampled table only has to detect cells of positive actual excess. At the two-sided angle error bound a hereditary ordinary cube lower bound on each sample suffices. For a metric group equation accurate to $e<1/8$ with separated output names this works even when testing the other two orientations. Choosing representatives of the first two axes costs no additional error. At saturation the fully aligned sign has a corresponding absolute relative cut estimate.
+
+### 12.907. Pinning with repeated output names (2027-01-01)
+
+[Pin classes §§1–4](pin-classes.md). [PROOF, provisional hand proof] At half density with subcubic count at one pivot, an approximate group chart with separation on distinct output values gives relative cuts between two pinned neighbourhoods. Disjointness from a common mate forces near-identical neighbourhoods for a pin class and excludes input distances strictly between $4e$ and $1-4e$ outside negligible vertex sets. At $e<1/10$ the direct transitivity argument retains every remaining entry.
+
+### 12.908. Merging profiles up to the eight-error threshold (2027-01-01)
+
+[Pin profiles §§1–5](pin-profiles.md). [PROOF, provisional hand proof] Cover each input by slowly many pinned neighbourhoods and use the relative cut estimate on the resulting pieces. Agreement at one occupied position of density at least a quarter forces near equality of output records by a comparison costing $8e$. The equivalence of records is exactly distance at most $4e$ after negligible vertex deletions. Sampling one piece per class preserves both inverse uniqueness requirements with $o(n^2)$ further lost entries. This permits $e<1/8$ throughout.
+
+### 12.909. Completion from the differences on rectangles (2027-01-01)
+
+[Rectangle completion](rectangle-completion.md). [PROOF, provisional hand proof] On a near-full partial Latin table with separated outputs suppose the two column readings of a row ratio agree to distance $h<1/2$ on almost all rectangles. A random fit uses two dominated triple marginals to recover the whole difference permutation up to small Hamming error. Products act on most rows and are near literal products of two good differences through one common intermediary. The short classes form a finite group of asymptotically the original order, abelian for abelian targets, agreeing with the table up to negligible edits.
+
+### 12.910. Recovering finite group names at saturation (2027-01-01)
+
+[Saturated names](saturated-names.md). [PROOF, provisional hand proof] Under the three subcubic counts at density tending to half, a bi-invariant chart accurate to $e<1/8$ and separated on distinct third values recovers a group of order $o(n)$. Three relative cut bounds give near equality of typical fibre sizes. A telescoping argument gives actual occupied rectangles on almost every ordered rectangle of names, so completion applies at $h=4e$. The groups need not have bounded order.
+
+### 12.911. The normalized universal group of the core (2027-01-01)
+
+[Exact names §§1–3](exact-names.md). [PROOF, provisional hand proof] In an exact chart the three images concentrate on true cosets in the given target. At linear minimum degrees every vertex lies in its coset. Apply this to the free presentation with a row and a column set to the identity. The group itself is finite of order $o(n)$ and its three name laws are asymptotically uniform. In particular the normalized integral presentation has full rational rank and index $o(n)$. The core and the normalizations matter.
+
+### 12.912. Finite-dimensional coefficients detected by finite orbits (2027-01-01)
+
+[Finite orbit test](finite-orbit-test.md). [PROOF, provisional hand proof] For weights of positive conditional density on all bounded-index cosets, a bounded-degree coefficient polynomial of bounded-dimensional unitary representations cannot vanish in weighted absolute mean without vanishing in mean. In the compact image limit translate a minimum-dimensional linear space with positive mass of monomial vectors. The finite orbit supplies clopen cosets testing every translated space.
+
+### 12.913. Reduction of all group degree readings to binary names (2027-01-01)
+
+[Binary reduction §§1–7](binary-reduction.md). [PROOF, provisional hand proof] In group lifts at the three-pivot cap, internal signed degrees are asymptotically functions of the elementary binary quotient. Bounded-dimensional components are excluded by the finite orbit test and private quotients. In high dimensions an almost-eigenvector at most reflections forces unweighted invariance through the three-reflection identity, contradicting the spectral gap. On the core one binary linear system suffices for all joint readings of exact group charts. A dihedral example rules out relying on mean zero alone.
+
+### 12.914. Private linear coordinates in a quadratic class (2027-01-01)
+
+[Quadratic fibres §§1–5](quadratic-fibres.md). [PROOF, provisional hand proof] Outside bounded polar rank modulo a fixed quadratic, two private quadratic classes are orthogonal even after private linear factors. In a class, impose all positive-level frequency relations on auxiliary random bits. The resulting Walsh expansion preserves joint laws with compact factors. Its seven-factor dual has a continuous value at zero controlled by mean error and transforms covariantly under quadratic signs.
+
+### 12.915. Quadratic changes on the actual diagonal (2027-01-01)
+
+[Quadratic diagonal §§1–4](quadratic-diagonal.md). [PROOF, provisional hand proof] At a typical pivot group the two countable frequency lists into cosets of the finite span of the multiplier bits modulo fixed levels. In each coset multiplication is an orthogonal matrix on compact coefficients with a bounded type budget. Apply the vector diagonal lemma to those coefficients. Sum in the auxiliary $L^2$ space and evaluate only the continuous dual at zero. This avoids rearranging an infinite series at a given point.
+
+### 12.916. Quadratic tests on the free binary quotient (2027-01-01)
+
+[Private quadratics §§1–4,6](private-quadratics.md). [PROOF, provisional hand proof] At the half cap with all counts subcubic, a different ordinary binary quadratic at each input has negligible correlation with the occupation sign even with a common bounded multiplier on the other input. The name equation may have $o(n^2)$ defects. Use projections onto the private linear algebra and pair the positive-weight quadratic classes on actual matchings. Their duals cancel on the diagonal but pair positively with occupancy. Exact binary charts on the normalized core can be selected separately by row.
+
+### 12.917. Three summands and third uniformity (2027-01-01)
+
+[Private quadratics §5](private-quadratics.md) and [guide with checks](names-guide.md). [PROOF, provisional hand proof] Under the additional binary $U^3$ inverse theorem, the individual signed degree functions with common multipliers have negligible mean $U^3$ norm over uniform binary names. Splitting one name into three summands permits arbitrary masks on the four triples of variables, even retaining the original vertex in the last mask. The remaining binary variance and general BES existence problems stay open.
+
+### 12.918. Two different long side lengths (2027-01-01)
+
+[Unequal thin §§1–3](unequal-thin.md). [PROOF, provisional hand proof] At part sizes $a,b,c$ let $u=M/b,v=M/c$ for $M$ entries and $A(t)$ be the linearly interpolated integer square divided by $t$. The two ordered reciprocal counts per edge at $Y,Z$ are at least the positive parts of $A(u)+2A(v)-2a-1$ and its transpose. Sort the two degree lists of ports in opposite orders, then divide opposite sizes as evenly as possible. Both lower bounds can be paid at equality without cancellation between vertices of different signs.
+
+### 12.919. Simultaneous realization for thin tables (2027-01-01)
+
+[Unequal thin §§4–5](unequal-thin.md). [PROOF, provisional hand proof] At each vertex realize two successive outdegrees by an oriented subgraph of a near-regular tournament or its directed complement. Glue exact port types with minimum intersection on both sides, then use a four-cycle-free lift. For every integer input there is a simultaneous multiplier of $b,c,M$ at most $\exp(O(a))$ attaining both ordered bounds with zero third count. In particular the limiting zero-witness region allowing unrestricted long sides is $p+q+\max(p,q)\le2$ for the two densities. This gives no such region on comparable parts.
+
+### 12.920. Charging local tests by the smaller side length (2027-01-01)
+
+[Local name cost §§1–2](local-name-cost.md). [PROOF, provisional hand proof] At any density, even unrelated lists of actual labels on overlapping rectangles permit independent internal tests of aligned mass minus vacancies. Under bounded shape and bounded ratio of list size to the smaller side, a fixed excess costs at least a constant times area times smaller side in ordered count. The weights need bounded load only on the matched entries. The direct proof uses a row partition before and after the energy stop.
+
+### 12.921. Vanishing variance at quadratic witness budgets (2027-01-01)
+
+[Local name cost §§3–4](local-name-cost.md). [PROOF, provisional hand proof] For the recovered group of order $m_*$, if $(N+n^2)m_*=o(n^3)$ then all three projections have vanishing mean of the individual cut norms within the group cells. This removes even the binary residual at $N=O(n^2)$ including for the normalized universal group of the core. A fixed failure costs order $n^3/m_*$ actual witnesses. No such input is presumed for general subcubic sequences.
+
+### 12.922. A scale alternative without a hypothesis on the base table (2027-01-01)
+
+[Scale dichotomy](scale-dichotomy.md) and [guide](names-guide.md). [PROOF, provisional hand proof] Put $\rho=1+N/n^2$ at the half cap. For any approximate three-way predictions of names, on subsequences of converging size laws either all three fibre sizes divided by $\rho$ are tight or they all diverge in physical probability. In the latter case the sizes concentrate on one common scale, the name table is near-full and every block may choose independent cut tests in all orientations. This branch is forced by one alphabet of size $o(n/\rho)$. It need not occur in a general BES candidate.
+
+### 12.923. Extremizing all three projected areas (2027-01-01)
+
+[Extremal names §§1–3](extremal-names.md). [PROOF, provisional hand proof] At arbitrary fixed positive projection exponents summing to one, positivity of the limiting free count normalized by the weighted geometric mean of the three areas is equivalent to failure of BES. An attaining sequence at positive value has a linear minimum-degree core after negligible deletions. The absence of a common bit on each two-part projection propagates the size dichotomy at the unknown density.
+
+### 12.924. Sharp cell comparison at an unknown density (2027-01-01)
+
+[Extremal names §§4–5](extremal-names.md). [PROOF, provisional hand proof] Use the three pair-product masses at each successfully predicted name cell. The cell supremum and weighted Hölder give (4)–(5) simultaneously on all projections. On the diverging branch the three relative sizes concentrate at one reciprocal scale and typical cells are themselves extremal. No shadow discrepancy input is required.
+
+### 12.925. The presentation of an extremal core (2027-01-01)
+
+[Extremal presentations](extremal-presentations.md). [PROOF, provisional hand proof] Under the distinct-name exclusion of bounded kernel, normalized exact group names on such a core give a finite universal group of order $o(n)$ and near-uniform vertex and name-pair laws. The integral index assertion needs only the additive exclusion. The individual upper factor for a fibre at equal exponents is $27/8$. No cap-density assumption.
+
+### 12.926. Diffuse extremum and the three-function test (2027-01-01)
+
+[Diffuse extremum §§1–2](diffuse-extremum.md). [PROOF, provisional hand proof] Allow three diffuse vertex laws with entry mass $(p_xq_yr_z)^{2/3}$. Its limiting supremum $d_*$ is positive exactly in the counterfactual dense-free case. At positive value all three entry marginals approach the corresponding vertex laws, a single physical scale captures the mass up to fixed factors at each precision, and (3) holds on arbitrary bounded tests.
+
+### 12.927. A shared information bound for the three projections (2027-01-01)
+
+[Diffuse extremum §§3–4](diffuse-extremum.md). [PROOF, provisional hand proof] After a simultaneous negligible truncation the three weighted shadow comparisons apply. The sum of three relative entropies is exactly $-3\log D$, so limiting pair information totals at most $3\log(1/(2d_*))$. The truncation handles the uncontrolled third side in each projection.
+
+### 12.928. Gaussian equality on a real additive factor (2027-01-01)
+
+[Gaussian relations](gaussian-relations.md). [PROOF, provisional hand proof] At the diffuse extremum, tight real vector labels approximately summing to zero on entries have only Gaussian limit laws, with common covariance and cross blocks minus half that covariance. Integrate the translated Gaussian tests and use the exact square in (5). Rank $k$ costs $2d_*\le(\sqrt3/2)^k$. Bounded Hilbert labels collapse even in growing dimension.
+
+### 12.929. A finite budget for small singular values (2027-01-01)
+
+[Extremal spectrum](extremal-spectrum.md). [PROOF, provisional hand proof] Prune negligible mass until the actual marginals dominate the vertex measures. Pair estimates from $L^{7/4}$ to $L^{7/3}$ prevent loss of second moments in near-kernel directions of the centered three-part sum. Every orthonormal family with vanishing residual spends the Gaussian rank budget.
+
+### 12.930. Conditioning without losing the individual marginals (2027-01-01)
+
+[Conditional relations](conditional-relations.md). [PROOF, provisional hand proof] Gaussian smoothing at every center in the additive plane gives the original three-function inequality conditionally, with each marginal depending on its own input alone. Conditional means kill alternating bilinear defects and conditional variances reduce nonconstant exponential dilations to a translated zero solution.
+
+### 12.931. Rigidity for positive triangular matrix labels (2027-01-01)
+
+[Triangular relations](triangular-relations.md). [PROOF, provisional hand proof] All tight fixed-size positive upper triangular charts with cyclic product tending to identity on the attaining law have only translated commuting Gaussian limits. The induction moves the diagonal actions across each new distance, treating zero and nonzero log weights separately.
+
+### 12.932. The physical cost of the Gaussian tails (2027-01-01)
+
+[Gaussian scales](gaussian-scales.md). [PROOF, provisional hand proof] After whitening, the log atom at the physical scale minus the log standard Gaussian density has a uniform upper bound and exponential lower tail in the limit conditional on almost every input. Thus any nonzero Gaussian direction requires each physical size divided by the typical inverse weight to diverge. One bounded side ratio suffices for a full centered gap.
+
+### 12.933. Real coordinates inside growing name tables (2027-01-01)
+
+[Weighted names](weighted-names.md). [PROOF, provisional hand proof] On the diverging branch under diffuse weights the internal cells again attain the same extremum. Their joint real additive laws converge in probability to the same global Gaussian. Pairwise independence of the limiting random marginal laws fixes their means and covariances.
+
+### 12.934. Two parallel lists with eight entries (2027-01-01)
+
+[Eight relators §§1–4](eight-relators.md). [PROOF, provisional hand proof] A closed list of four moves and a path with the same four columns starting on the same axis force equality at the path ends. Under independent incidence relabellings of eight dense minimum-degree blocks every prescribed physical endpoint pair has $\Omega(n^3)$ realizations simultaneously. One actual entry costs at most $n^3$ realizations.
+
+### 12.935. A reduction to uniformly short group identities (2027-01-01)
+
+[Rigid free tables §§1–4](rigid-free-tables.md). [PROOF, provisional hand proof] Failure of BES is equivalent to existence of dense free sequences with linear minimum degree and every same-part difference a product of at most 24 conjugated cell relators or inverses. Embed prescribed diagrams along diameter-three comparison graphs without loose triangles. This gives trivial pinned presentation, full pinned integral span and (1) for every bi-invariant metric, including an unweighted Hilbert gap.
+
+### 12.936. Separated errors and robustness to missing entries (2027-01-01)
+
+[Rigid free tables §§4–5](rigid-free-tables.md). [PROOF, provisional hand proof] The same reduction forces almost constant names on any one-separated axis at errors below $1/8$ off a negligible set. After $o(N^2)$ deletions retaining a linear degree floor the word budget for every pair is at most 50 by two actual incident entries and typical opposite pairs.
+
+### 12.937. Reading arbitrary predictions on two randomly identified blocks (2027-01-01)
+
+[Rigid predictions §§1–5](rigid-predictions.md). [PROOF, provisional hand proof] On the same construction using extremal blocks, a sample of $O(n^{2/3})$ output names gives a subexponential list for all equality comparisons on pairs with many common columns. A linear matching of equal pairs in one description conflicts with a positive density of unequal pairs in the other. The resulting bounded multiplicity alternative is uniform over all alphabets.
+
+### 12.938. Removing the remaining fixed quotient (2027-01-01)
+
+[Rigid predictions §§6–7](rigid-predictions.md). [PROOF, provisional hand proof] Use one additional dense block on two half-fibres and two new partner fibres per consecutive pair, avoiding mixed triangles on three distinct axes. Under the hypothetical failure one can thus require, simultaneously with the short group conclusions, that all approximate three-way predictions on a single sublinear alphabet have almost constant names on each entire part. Otherwise after passing to subsequences the alternative is bounded multiplicities away from negligible vertices.
+
+### 12.939. The eight-entry count on arbitrary marks (2027-01-01)
+
+[Eight count §§1–3](eight-count.md). [PROOF, provisional hand proof] On the original entries let $\eta$ be the normalized sum of products of two column degrees. A pair of synchronized two-step choices gives at least $(\eta^4-\sqrt{\nu_E\nu_F}-14/n)n^5$ injective realizations with a cycle in one mark and the path in the other. Both tracks start on the same axis. The loss is the ordinary return product.
+
+### 12.940. Packing at the quadratic budget (2027-01-01)
+
+[Eight count §4](eight-count.md). [PROOF, provisional hand proof] Under ordinary scarcity every positive-density mark at quadratic witness budget admits an entry-disjoint near-cover by eight-relator certificates on any one prescribed axis. With two separate marks of positive overlap in column degrees, there are $\Omega(n^4)$ actual cycles supporting a linear number of moving starts each.
+
+### 12.941. Sharp minimum length and the split cube (2027-01-01)
+
+[Shortest relations](shortest-relations.md). [PROOF, provisional hand proof] Planar free cancellation gives a bipartite cubic drawing, with one mismatch. Smoothing parallel pairs and counting bicolored faces excludes global minima below eight or equal to ten. At eight the graph is a cube and in a free table all thirteen vertices after the split are physically distinct. The corresponding sharp abelian length is six.
+
+### 12.942. Linear rounds of near-perfect endpoint matchings (2027-01-01)
+
+[Eight packing](eight-packing.md). [PROOF, provisional hand proof] Under ordinary octahedral scarcity prune an arbitrarily small entry fraction to ensure high shadow four-cycle degrees. The two-step count at each start survives arbitrary low-degree deletions and excludes small internal vertex pools. This allows linearly many adaptive matching rounds on all three axes with mutually disjoint entry supports and $O(n\sqrt{\nu+1/n})$ missed vertices per round.
+
+### 12.943. Arbitrary fan arity at the same three corners (2027-01-01)
+
+[Eight fans §§1–3](eight-fans.md). [PROOF, provisional hand proof] Following the endpoint Gram observation in the parallel Ramsey handoff, prune large diagonals and clip repeated pages per key. A compatibility estimate gives at most $L+\sqrt{Lb_0}$ leftovers or $(1+r)L$ for $L=O_{\delta,\epsilon}((k-1)K)$, where $K=\mathcal N/n^4$, $k$ is arity, $b_0$ is the forbidden ordered list length and $r$ its maximum degree.
+
+### 12.944. Disjoint rounds and a sharp scale for fan packing (2027-01-01)
+
+[Eight fans §§4–5](eight-fans.md). [PROOF, provisional hand proof] There are linearly many adaptive rounds on all three axes with mutually disjoint entry supports. Arity $o(n/K)$ permits sublinear leftovers without a list. A quadratic rule over an odd prime times addition gives the matching orders for prescribed subsets at positive density. It is not a free example.
+
+### 12.945. Exact costs eight and ten for specified pairs (2027-01-01)
+
+[Eight-ten §§1–2](eight-ten.md). [PROOF, provisional hand proof] Distance ten occurs precisely when eight fails and the pair has incident triples sharing one other coordinate and with third coordinates at distance eight. This follows by smoothing a parallel pair in the planar proof. The distinction between a specified pair and the global minimum is essential.
+
+### 12.946. Two unconditional packing numbers (2027-01-01)
+
+[Eight-ten §§3–5](eight-ten.md). [PROOF, provisional hand proof] On every part at minimum degree $\delta n$ the maximum numbers at pairwise distances greater than eight and ten are at most $\delta^{-8/3}(Kn^2)^{1/3}$ and $\delta^{-16}K$ respectively. Use two adjacent restricted corners at eight and one more incident entry at each end at ten. The latter bound survives requiring $\Omega_\delta(n^4)$ descriptions per close pair.
+
+### 12.947. Fourth powers at rich endpoints (2027-01-01)
+
+[Eight-ten §6](eight-ten.md). [PROOF, provisional hand proof] If each chosen endpoint supplies on average at least $c n^3$ pages, eight-separation gives at most $c^{-8/5}K^{3/5}n^{2/5}$ choices by a mixed fourth trace. This applies throughout the positive cut-uniform regime with a degree floor.
+
+### 12.948. Exceptional vertices attaining the eight bound (2027-01-01)
+
+[Exceptional rows](exceptional-rows.md). [PROOF, provisional hand proof] A pair of transposed random partial boards connected by a difference table gives $K=\Theta(1+m/l^2)$ and $\Omega(m)$ eight-separated vertices at order $\Theta(ml)$ with minimum degree linear. In particular $K=O(1)$ permits order $n^{2/3}$ exceptional vertices. Products separately give sharpness at ten.
+
+### 12.949. Compressing a physical presentation (2027-01-01)
+
+[Bounded octahedra §§1–2](bounded-octahedra.md). [PROOF, provisional hand proof] Distance-ten components give at most $O_\delta(K)$ generators per part, without losing any vertex. Latin conflicts and quadrangle discrepancies can be collapsed using finite unpinned proofs, preserving the presentation. At bounded $K$ under extremality the quotient is full.
+
+### 12.950. Metric tails at bounded ordinary count (2027-01-01)
+
+[Bounded octahedra §§3–4](bounded-octahedra.md). [PROOF, provisional hand proof] Maximize the normalized group order over subsequences and negligible deletions retaining a degree floor. At bounded $K$ in the two extremal regimes this yields a fixed positive resilience budget on a subsequence and simultaneous metric tail estimates within every class.
+
+### 12.951. A finite robust partition at arbitrary density (2027-01-01)
+
+[Robust ten](robust-ten.md). [PROOF, provisional hand proof] For arbitrary partial Latin tables at minimum degree $\delta n$, after a prescribed small loss one partition into $O_\delta(K)$ classes per part survives adversarial further losses of relative order $\exp(-O_{\delta,\epsilon}((1+K)\log(2+K)))$. Within each class proof cost is $O_\delta(K)$. Distinct classes need not be distinct in the presented group.
+
+### 12.952. Exact completion through all exceptional vertices (2027-01-01)
+
+[Terminal quadrangles §§1–5](terminal-quadrangles.md). [PROOF, provisional hand proof] A partial Latin table satisfying the quadrangle criterion with a near-full part of order $m$ and $\Omega(m)$ incidences into pairs of typical lists at every vertex embeds in its normalized group of order $(1+o(1))m$. Comparing two typical proposals and then two rectangles at each exceptional entry gives exact agreement everywhere.
+
+### 12.953. Equality detection at a putative positive free extremum (2027-01-01)
+
+[Terminal quadrangles §§6–7](terminal-quadrangles.md). [PROOF, provisional hand proof] With a minimum degree floor and $K=o(n)$ at positive volume extremality, the finite closure of §12.949 identifies exactly all same-part equalities in polynomial time. This uses the volume estimate for large cells. The ordinary scarcity input is separate. See §§12.956–959 for improved bounds.
+
+### 12.954. Global collision lengths and a failure of completion (2027-01-01)
+
+[Split polyhedra](split-polyhedra.md). [PROOF, provisional hand proof] Every even length at least twelve, as well as eight and infinity, occurs as the global minimum. Split an edge of a three-edge-connected bipartite cubic sphere graph. Each finite value is attained on a sparse free table with one finite pair. Adjoining one such component at length at least twelve shows the need for access to typical vertices in §12.952.
+
+### 12.955. Counting small nonlinear types at balanced names (2027-01-01)
+
+[Spectral name cost](spectral-name-cost.md). [PROOF, provisional hand proof] Under the crossed comparison of the parallel Ramsey session, group names of order $m$ with $k$ conjugacy classes, balanced fibres, fixed positive density $\delta$ and $K-m\delta^8=o(k)$ give cubic occupied-square counts if $k k_D=O(m)$ for a fixed $D$ with $\delta>1/(D+2)$. Here $k_D$ counts nonlinear irreducibles of dimension at most $D$. This uses the physical shadow fourth moment.
+
+### 12.956. A gap selected by mass growth (2027-01-01)
+
+[Polynomial proofs §§1–4](polynomial-proofs.md). [PROOF, provisional hand proof] Entropy of the radius-twenty partition supplies a scale with almost no mass increase over a fixed large dilation. A pair of typical rectangles propagates the resulting gap to every vertex. All finite same-part proof lengths at the indicated extrema are at most $(2+K)^C$ for a fixed exponent, also for the stated comparison trees. Enlarged parallel rules with one open hypothesis take $O(\log(2+K))$ rounds.
+
+### 12.957. No extra size hypothesis at the half cap (2027-01-01)
+
+[Polynomial proofs §5](polynomial-proofs.md). [PROOF, provisional hand proof] Every subtable of a quadrangle-consistent quotient has the hereditary cube bound by support Cauchy. The two-sided comparison of unequal names therefore supplies the near-full part even without a scale bound. The closure and polynomial length conclusions apply at half with subcubic counts and a minimum degree floor.
+
+### 12.958. Resilience by finite group order doubling (2027-01-01)
+
+[Log resilience](log-resilience.md). [PROOF, provisional hand proof] For every vanishing $\epsilon_n$, after preliminary relative loss $O_\delta(\epsilon_n)$, the normalized presentation survives all further relative losses $c_\delta\epsilon_n/\log(2+K)$ retaining the specified degree floor. Inclusion of surviving generators gives a surjection, so a change at least doubles the order. The proof includes metric tails and disjointness for each pair.
+
+### 12.959. Two necessary losses at half density (2027-01-01)
+
+[Long proofs at half](long-proofs-half.md). [PROOF, provisional hand proof] Two products of shifted full tables with the three-star mark have subcubic counts. Even after arbitrary negligible deletions the first requires length $K^{1-o(1)}$ for some finite pair. On the second a further $o(n^2/\log(2+K))$ deletion can still split an equality. These are examples with actual witnesses.
+
+### 12.960. The exact support term at unequal sizes (2027-01-01)
+
+[Unequal name trace §§1–3](unequal-name-trace.md). [PROOF, provisional hand proof] For cyclic group names with physical name laws near uniform and uniformly bounded relative masses, $\Lambda=(abc)^4\mathcal N/M^8\ge m$ eventually, with $M$ the actual entry count. Average compressed shadows at a fixed group product. The largest of the three support errors is absorbed by the largest physical shadow excess, without a rate of convergence to uniform.
+
+### 12.961. A positive class-number term at arbitrary density (2027-01-01)
+
+[Unequal name trace §§4–5](unequal-name-trace.md). [PROOF, provisional hand proof] With actual pair laws also close to uniform and subcubic occupied-square counts on all three axes, $\Lambda\ge m+\Omega_\delta(k)$, even for $k=o(m)$. Combine the third-power crossing test from the parallel Ramsey notes with variance on words also legal after transpose. This applies in particular to the terminal group of §12.953.
+
+### 12.962. Conditioning on commuting pairs at the half cap (2027-01-01)
+
+[Unequal name trace §§6–8](unequal-name-trace.md). [PROOF, provisional hand proof] At half with separate internal cuts on the name blocks, $\Lambda\ge m+16+(1-o(1))k$. Every input pair stays uniform after conditioning on transposability. With common cuts alone one still has $\Lambda\ge m+(\sqrt{16+2k}-\sqrt{k})^2-o(k)$ at the terminal group. These estimates retain the actual density in the normalization.
+
+### 12.963. Clipped page counts with prescribed endpoints (2027-01-01)
+
+[Eight layers §§2–3](eight-layers.md). [PROOF, provisional hand proof] Random independent incidence permutations in eight packet tables give $\Omega(n^3)$ injective diagrams at every prescribed endpoint pair. Clip the number of pages at each triple of roots before matching the two lists. At fixed endpoints this bounds the load of an entry by $O(n^2)$ at either endpoint and $O(n)$ elsewhere.
+
+### 12.964. Eight layers with no mixed loose triangle (2027-01-01)
+
+[Eight layers §§4–6](eight-layers.md). [PROOF, provisional hand proof] A ten-coordinate ternary schedule separates pairs of layers, prohibits mixed loose triangles and constrains only a forest of cube slots per coordinate. After bounded divisibility trimming the substitution multiplies sides by 729 and every four-set count on at most seven physical vertices by 5832. All eight comparison slots are in different layers.
+
+### 12.965. A sharp reduction at every physical pair (2027-01-01)
+
+[Eight layers §§1,7](eight-layers.md). [PROOF, provisional hand proof] If BES fails, a dense free sequence can be chosen with every distinct same-part pair at unpinned cost exactly eight, simultaneously on all three parts. The conclusion persists under fixed small maximum-degree and total erasures, with length at most 18 under small total erasures retaining a degree floor. The metric tail bound now has multiplier eight.
+
+### 12.966. Near-quadratic examples at the exact minimum length (2027-01-01)
+
+[Eight layers §8](eight-layers.md). [PROOF, provisional hand proof] Without assuming failure of BES the sphere step construction and the substitution give triangle-free linear systems of degree at least $N\exp(-O(\sqrt{\log N}))$ with at least $N^3\exp(-O(\sqrt{\log N}))$ injective eight-entry certificates at every same-part distinct pair. Their density vanishes.
+
+### 12.967. Simultaneous rooted patterns in the substitution (2027-01-01)
+
+[Rooted layers](rooted-layers.md). [PROOF, provisional hand proof] Any fixed list of linear tripartite patterns without loose triangles, with inter-root entry distance at least four and $e(S)<|S|$ on all nonempty nonroot sets with the roots adjoined, can be realized at every prescribed root assignment with $\Omega(n^{u-e})$ copies at fixed degree density. Condition on root permutations and amplify a second moment on disjoint tags. This includes fixed split cubic bipartite diagrams.
+
+### 12.968. Constant or bounded predictions with a linear error price (2027-01-01)
+
+[Layer predictions](layer-predictions.md). [PROOF, provisional hand proof] Simultaneously on the same reduction, any three-way prediction with $E$ errors has after $O(E/N)$ vertex removals either a single name per part or bounded multiplicity of each name, even without extremality of the input. Two independent packet graphs detect large cuts. A single equal pair with many common neighbours forces a prescribed linear matching of equalities across a third layer. The bounded alternative still allows injective names.
+
+### 12.969. Closed diagrams after the eight-layer substitution (2027-01-01)
+
+[Layer counts](layer-counts.md). [PROOF, provisional hand proof] For every fixed properly three-edge-coloured cubic graph without one- or two-edge cuts, the mixed part costs one power below the Latin upper bound. Prescribe boundary stubs, eliminate from leaves, then pay the random identifications across layers. In particular $K(B)=8K(T)/729^3+O(1)$ while the scheduled open proofs persist at every physical pair.
+
+### 12.970. Three-step routes with arbitrary endpoints on different axes (2027-01-01)
+
+[Flexible layers §§1–3](flexible-layers.md). [PROOF, provisional hand proof] The fixed pattern condition now allows paths of three entries between different-part roots. Choose the active layers after seeing the target digits. The progression-free subset $0,1,3,4$ modulo nine admits three overlapping step sets with empty joint intersection and all the needed full sumsets. Pair digits handle triangles involving two bundles. All witnesses still occur inside the original copies.
+
+### 12.971. A simultaneous bound on all subtuple loads (2027-01-01)
+
+[Flexible layers §4](flexible-layers.md). [PROOF, provisional hand proof] For a rooted pattern with excess $d=|U|-e$ on the unpinned variables, simultaneously keep $\Omega(n^d)$ realizations with load at $S$ bounded by $n^{d-\min_{L\supseteq S}(|L|-e(L))}$. A second moment and thinning lower bound the constrained maximum. Its singleton constraints give concentration at every root assignment without extra trials.
+
+### 12.972. Four sharp lengths on one table (2027-01-01)
+
+[Missing triples §§1–3](missing-triples.md). [PROOF, provisional hand proof] For every missing triple, including recovery after removing an actual triple, the lower bounds are seven conjugated relators and five signed incidence columns. The punctured cube and punctured $K_{3,3}$ give simultaneous equality at every prescribed triple on a fixed-factor substitution. At every distinct pair the group and integral costs are simultaneously eight and six. This uses all four patterns, no density-extremizing choice.
+
+### 12.973. Uniform loads and perturbations of missing triples (2027-01-01)
+
+[Missing triples §§4–5](missing-triples.md). [PROOF, provisional hand proof] The seven-slot lists have bounded load away from the three roots and linear load at each root entry. All four lists have total load $O(n^{d+r-2})$ per entry over all assignments of the $r$ roots. In particular the error tails at uniform independent triples compare to those on actual entries with factors seven and five in the respective metrics. Unconditional examples lose a subpower in density.
+
+### 12.974. Suppressing all five-term proofs at the same target (2027-01-01)
+
+[Five and seven §§2–3](five-seven.md). [PROOF, provisional hand proof] On any actual partial table erase all first centres of punctured grids at a missing target. The summed loss of seven-slot proofs in these separate experiments is at most $(3\sqrt\nu+\nu^{1/4})n^5$ for $\nu=\mathcal N/n^5$. Opposite the missing slot use the doubled six-cycle with three contractions and Schatten orders $2,4,4$. No independence between the two proof types is needed.
+
+### 12.975. Many targets of exact integral cost seven on original entries (2027-01-01)
+
+[Five and seven §§1,4–5](five-seven.md). [PROOF, provisional hand proof] At positive density with $K=\mathcal N/n^4=o(n)$ erase at most $\epsilon n^2$ entries to get $\Omega(n/K)$ disjoint missing triples with any one prescribed pair still present, both minimum costs seven, and $\Omega(n^2)$ injective proofs each. For $K=o(\sqrt n)$ require also maximum degree loss $\epsilon n$. Weight the sample by surviving seven-slot counts, then alter it on excessive dyadic bands at individual vertices.
+
+### 12.976. All three pair owners by four-face removal (2027-01-01)
+
+[Five and seven §6](five-seven.md). [PROOF, provisional hand proof] At bounded $K$, or with positive page mass of bounded multiplicity and $K=o(n)$, the targets can be meeting triples of genuine loose triangles. Hold one opposite output fixed. Three output variables and a matching argument admit tetrahedron removal because only the all-output face can have multiplicity. Any of the three owners completes the proof separately to an injective split cube.
+
+### 12.977. Restoring the page multiplicity on thin output boxes (2027-01-01)
+
+[Seven names §§1–2,6](seven-names.md). [PROOF, provisional hand proof] Allow $O(m^2)$ boxes of side $O(n/m)$ per opposite output capturing positive mass after clipping word multiplicity at $O(m)$. Clone three of the four face variables, keep the fourth on the whole part, then pay the first-face multiplicity back. This gives $\Omega(n^5)$ seven-slot proofs with all three pair owners, with the required split tests under $K=o(n)$. The criterion holds at $K=O(m)$ with group names of order $m$ and fibre cap $O(n/m)$.
+
+### 12.978. Linear disjointness and a class-number gain (2027-01-01)
+
+[Seven names §§3–4](seven-names.md). [PROOF, provisional hand proof] The squared root-slot loads cost at most $n^2\mathcal N$ via the third power of the paired matching matrix. The other three face slots suffice for every unpinned variable. In the group regime of §12.977, $K=O(m)$, there are $\Omega(n)$ internally disjoint proofs at each of $\Omega(n/k)$ disjoint loose triangles after a common small deletion, both costs exactly seven. Here $k$ counts conjugacy classes, since normalizing the first grid centre requires a commuting pair at the second.
+
+### 12.979. Two pair owners and reversal at the half cap (2027-01-01)
+
+[Seven angles §§1–4](seven-angles.md). [PROOF, provisional hand proof] With the three cut-uniform shadows of density $\delta>1/3$, at least $(3\delta-1)/2-o(1)$ of seven-slot proofs have two or three occupied target pairs. At $K=o(n)$ this gives either $\Omega(n^3/K)$ double negatives or as many loose triangles with proofs at cost at most nine. Both orientations of an angle can lose all five-term proofs together, since the centres avoid even the tips of the owners. This gives a quarter at half, with the $K$ assumption separate.
+
+### 12.980. Simultaneous changes and sharp local limitations (2027-01-01)
+
+[Missing triples §6](missing-triples.md) and [seven angles §5](seven-angles.md). [PROOF, provisional hand proof] In the substitution, at a linear family of actual loose triangles one deletion changes the minimum integral cost from five to seven. With $\nu=o(1)$ all distinct pair lengths and all missing group costs can stay at the universal minima. Locally, turning two arms really can change the minimum from seven to nine even with a third owner and arbitrarily many independent punctured cubes. Neither implication forces a fourth entry at the tips.
+
+### 12.981. Two independent mixtures at the missing entry (2027-01-01)
+
+[Short triangles §2](short-triangles.md). [PROOF, finite] Draw each of two row and column pairs independently as mixtures of iid samples with uniform marginals. Start on an actual entry. Either shift one coordinate with the other two pair owners present, or shift both across the two absent crosses of an induced matching and require all three owners. The three success masses sum to at least $d^2(1-d)^2-2d(1-2d)$ at ordinary table density $d$. No quotient, regularity lemma or uniformity assumptions.
+
+### 12.982. Clipping a lost row at one half (2027-01-01)
+
+[Short triangles (7a)–(7c)](short-triangles.md). [PROOF, finite] At half price on the two one-shift tests and full price on the two-shift test the lower bound is $d^2(1-d)^2-d(1-2d)$. Charge a lost row only on the part of its neighbourhood outside the opposite row and average the two orientations. The unequal-degree loss is absorbed by the second moments. The bound is strictly positive at $d=.43016$ and thereafter.
+
+### 12.983. Three owners within seventeen slots (2027-01-01)
+
+[Short triangles §§3–4](short-triangles.md). [PROOF, provisional hand proof] For $K=\mathcal N/n^4=o(n)$ and $d\ge .43016$, obtain $\Omega(n^3/K)$ missing triples with all three pair owners and group cost at most seventeen in the original table. Use posterior sampling at the three-corner key on each shifted axis. Trimming gives $O(K/n^2)$ at each endpoint pair. In the two-shift case the matching at the base output saves one factor of $K$. Either length nine suffices on this scale or there are certificates using actual induced pairs in the prescribed shadow. There is no word multiplicity or cut assumption.
+
+### 12.984. One deletion with short two-branch certificates (2027-01-01)
+
+[Short triangle loads §§1–4](short-triangle-loads.md). [PROOF, provisional hand proof] Under §12.983 make both minimum costs lie in $[7,l]$ at $\Omega(n/K)$ vertex-disjoint loose triangles, for $l=9$ or $17$ and with $\Omega(n^{(l-3)/2})$ certificates each, using at most $\epsilon n^2$ deletions. The lost degree can be at most $\epsilon n$ if $K=o(\sqrt n)$. The one-branch interior uses a second moment. At two branches, freeze the entire first one. A fixed first centre of a five-term certificate gives a partial Latin relation on targets, leaving at most $n$ choices on the two remaining coordinates. The trimmed Gram bound on the other branch gives only $O(K/n)$ normalized loss.
+
+### 12.985. A signed test of the actual fourth entry (2027-01-01)
+
+[Short triangle reversal §§1–2](short-triangle-reversal.md). [PROOF, provisional hand proof] Restrict the two transition matrices to each actual matching, without renormalizing. Under their ordered product the both-hit mass is $2R-M-L+V$, using forward hits $R$, total mass $M$, signed commutator $L$ against the occupied shadow, and double negatives $V$. At half with negligible one-shift success mass, $2R-M$ is twice the mean conditional box fourth power of the centered shadow up to $o(1)$. Positive limiting excess over $L$ gives $\Omega(n^3/K)$ actual witnesses when using the page laws and $K=o(n)$. This is a sufficient condition.
+
+### 12.986. Paired loose triangles with both middle labels (2027-01-01)
+
+[Short triangle reversal §3](short-triangle-reversal.md). [PROOF, provisional hand proof] In the half, negligible one-shift branch, the induced pair test has the same limiting mass with the four other crosses all present. Under $K=o(n)$ and $N=o(n^3/K)$ this yields $\Omega(n^4/K^2)$ pairs of actual entries centered on distinct length-three path components of the same two-label overlay, with opposite middle labels at group distance at most eighteen. It does not force an extension of either path.
+
+### 12.987. A single parity left on the open cube (2027-01-01)
+
+[Short triangle parity §§1–4](short-triangle-parity.md). [PROOF, provisional hand proof] At cut-uniform half with negligible one-shift tests on two axes, the three target signs on seven slots have asymptotically uniform pair marginals. All three page counts per three-corner key divided by $n$ converge to $1/16$ in mean square. If three-owner mass vanishes then the sign product tends to minus one, each of the three two-hit patterns has probability tending to a quarter, and the two incident profiles agree up to the dictated sign along almost all open paths as in (6). None of these identities proves a positive fourth test.
+
+### 12.988. Arbitrary local boards with exact lengths seventeen and nineteen (2027-01-01)
+
+[Short triangle model §§1–4](short-triangle-model.md). [PROOF, finite] For every Boolean root board make a partial Latin table with all pairs on each root axis admitting arbitrarily many independent eight-comparisons. On the active two-shift positions the reverse test is exactly complementary. Every loose triangle has both minimum costs seventeen or both nineteen, and the whole table is free. The local half test attains $1/16$ in the limit over binary inner-product boards. The marked root sets have vanishing relative size. [Two scripts](short-triangle-guide.md) check the physical examples and finite identities.
+
+### 12.989. Half cuts from missing targets of cost nine (2027-01-01)
+
+[Fifteen power §§2–3,8](fifteen-power.md). [PROOF, provisional hand proof] Let $U_l$ count distinct missing triples of group cost at most $l$ with all three pair owners. At $\liminf d\ge1/2$, $K=o(n)$ and $U_9=o(n^3/K)$, all three shadows converge to half in normalized cut norm. Use the actual uniform-output posterior on each axis, with a cutoff on the ordinary key mass. A low row rectangle bound first gives qualitative convergence. At a fixed small threshold private rows then have degree below $.01n$ and their cost is absorbed by the degree error on another axis. No witness bound is used.
+
+### 12.990. Transport through the three open steps (2027-01-01)
+
+[Fifteen rank §§1–3](fifteen-rank.md). [PROOF, provisional hand proof] At the same density and cube scale assume $U_{15}=o(n^3/K)$. Move the two outputs at a key through zero, one and two common matching letters. Low masses of successes of costs nine, eleven and thirteen give mean-square balance of the three successive domains. For independent uniform keys $D,E$ on two axes the open matching through $D$ accepts $1/8+o(1)$ of the conditional law of $E$ in mean absolute error. Shift its input independently on the second key. The resulting cost-fifteen mass has target atoms $O(K/n^3)$ after fixed-loss trimming.
+
+### 12.991. Rank one and opposite signs in two samplings (2027-01-01)
+
+[Fifteen rank §§3–4](fifteen-rank.md). [PROOF, provisional hand proof] Under §12.990 all three sign matrices approach a product of balanced signs on independent conditional page laws. On a defined path $z=P_Dy$, $f(s,t)=-g(s,z)h(t,z)$ with high probability. With an actual entry $(x,y,z)$ and fresh comparisons from $x,y$ the corresponding product has the opposite sign. Each lower-order moment on the open path is controlled by one incident degree. The key-domain estimate removes the extra path weight in the product approximation.
+
+### 12.992. Singular corner laws and diverging sixth traces (2027-01-01)
+
+[Fifteen pins §§1–4](fifteen-pins.md). [PROOF, provisional hand proof] Choose two pages of a common key uniformly. Keep the two endpoint outputs and either retain the first corner or sample it afresh at its output. Despite identical endpoint pair laws and nearly identical corner marginals the joint laws have total variation tending to one under §12.990. The normalized Gram inner product of the selected pair tends to zero and the pin carries diverging conditional mutual information bounded by $\log K+O(1)$. The punctured second moment in $n^7$ units and all three ordinary simultaneous sixth traces diverge.
+
+### 12.993. Three replacements of the very same actual entry (2027-01-01)
+
+[Fifteen labels §§1,4](fifteen-labels.md). [PROOF, provisional hand proof] Under §12.990, three independent posterior shifts given an actual entry give three asymptotically fair bits and the three arrays in (1). The sign product is negative at odd numbers of changes and positive at even numbers. The three two-change successes are disjoint up to negligible probability, each of mass $1/4$. The forward test of §12.984 saturates. If the actual four-set count is $o(n^3/K)$, every matching orientation has signed order discrepancy tending to $1/8$ and the two orders have vanishing common mass.
+
+### 12.994. A label list strictly between two scales (2027-01-01)
+
+[Fifteen labels §§2–3](fifteen-labels.md). [PROOF, provisional hand proof] For two posterior keys through an actual entry, a score on the keys captures its third label on lists of mean size $o(n)$ and rejects the shifted label. But lists of mean size $O(n/K)$ have vanishing success under §12.990. The mean sum of squared label masses under independent unnormalized page laws is $o(K/n)$. Split the retained entries into the two positive rectangles of a best sign product. A same-label pair in one rectangle is charged to a product error or to a nine-slot test. This needs no separate four-set assumption.
+
+### 12.995. A polynomial cost-fifteen bound near half (2027-01-01)
+
+[Fifteen power §§1–7](fifteen-power.md). [PROOF, provisional hand proof] For every partial Latin table set $R=1+\mathcal N/n^4$, $\Delta=(1/2-d)_+$, and $\Delta_{\rm loc}$ the maximum over parts of the mean individual positive deficit from half. Both $R^2\Delta+R^5/n+R^7 U_{15}/n^3$ and $R^2\Delta_{\rm loc}+R^3/n+R^5 U_{15}/n^3$ are bounded below by positive absolute constants. Compare opposite sign requirements on the same quadruple after closing the open path. The pin and the fresh weights have common mass at least of order $1/R$. Separate the exact diagonal in the posterior experiment. No cut, quotient or witness hypothesis is used.
+
+### 12.996. A computable overlap and posterior concentration test (2027-01-01)
+
+[Fifteen overlap §§1–5](fifteen-overlap.md). [PROOF, provisional hand proof] The raw overlap $I$ in (1) satisfies $I^2\ll\Delta+\sqrt{K/n}+(KU_{15}/n^3)^{1/3}$. Its lower bound at $d\ge1/3$ uses the reciprocal of one plus the normalized punctured second moment. There is also a lower test using only normalized endpoint Gram overlaps, with factor eight in (5). The posterior version (4) includes the observed off-key loss, diagonal and squared Frobenius norm. The common mass uses the retained $Y$ law with its own key weights and uniform keys on $X$.
+
+### 12.997. One deletion with certificates of length at most fifteen (2027-01-01)
+
+[Fifteen deletion §§1–6](fifteen-deletion.md). [PROOF, provisional hand proof] Use $(p,b)=(7,4)$ at $\Delta=o(R^{-2})$ or $(5,2)$ at $\Delta_{\rm loc}=o(R^{-2})$, in each case with $R^p=o(n)$. At $\Omega(n^3/R^p)$ distinct missing three-owner targets one may erase their own first centres. After a common deletion costing at most $\epsilon n^2$, at $\Omega_\epsilon(n/R^p)$ vertex-disjoint such triangles both costs are between seven and a common $l\in\{9,11,13,15\}$ with $\Omega(n^{(l-3)/2}/R^b)$ ordered surviving certificates. Save the last letter for internal transports, keep one key-mass divisor in the nine-slot conflict estimate, and charge each of the two branches separately at fifteen.
+
+### 12.998. Finite checks of the fifteen-slot estimates (2027-01-01)
+
+[Guide and scripts](fifteen-guide.md). [DATA] On 55 tables the tests compare 93,303 page pairs and 96,330 punctured assignments, 165 sixth traces and Gram overlaps, 495 posterior cutoffs and 103,081 conditional label laws. The second enumeration retains 621,896 assignments to missing three-owner targets on 18 boards with 375,719 slot conflicts and 864 squared bounds. These are local finite checks. No asymptotic proof is certified by them and no fourth entry is forced in general.
+
+### 12.999. Degree control by one common transport (2027-01-01)
+
+[Transported degree §§1–5](transported-degree.md). [PROOF, provisional hand proof] The maximum mean absolute normalized degree deviation $w$ from half satisfies $w\ll\Delta+S_0+S_1$ on every partial Latin table. Here $\Delta=(1/2-d)_+$, and $S_0,S_1$ are the raw nine- and eleven-slot success tests including repeats. Transport a raw page through a fresh matching. With inverse surviving mass clipped, its linear correction sees $d_x(d_x-1/2)$. Small initial masses cost little against $w$ by the fresh matching, and small survival on larger masses is charged by a square. Compare the full transported law against its restriction to positive deviations.
+
+### 12.1000. Two accuracy scales for the pin test (2027-01-01)
+
+[Transported overlap §§1–4](transported-overlap.md). [PROOF, provisional hand proof] With $v=\Delta+S_0+S_1,\ u=S_2+S_*$ for raw tests at lengths 9,11 and 13,15 respectively, the common mass $I$ in §12.996 is $O(\sqrt v+u)$. The same bound holds for the conditional four-corner sign error. A second-moment bound for the raw key masses removes the small keys from the opposite marginal. In particular (10) of the note gives $R^2\Delta+R^3/n+R^5U_{15}/n^3\gg1$ from the global density. The next estimates improve this power bound.
+
+### 12.1001. Conditional rank forces pin concentration (2027-01-01)
+
+[Transported rank §§1–3](transported-rank.md). [PROOF, provisional hand proof] At $v+u=o(1)$ one has $D_7vI_X\gg1$ on every axis. Here $D_7=1+n^{-7}\sum G_7^2\le1+K=R$. For each pair of rows take the mean square of their signed inner product in the raw column page law. Every column of this nonnegative array has uniform average $O(v)$ by restricting the two draws according to the test row. But the page-pair average is bounded below by the conditional rank-one estimate. Thus positive pin mass sits on $O(vn^2)$ row pairs. On most of that mass the endpoint Gram entries are at least of order $n^3/v$.
+
+### 12.1002. A shorter proof at either of two count scales (2027-01-01)
+
+[Transported rank §4](transported-rank.md). [PROOF, provisional hand proof] For every partial Latin table, $D^{2/3}(\Delta+K/n)+K D^{4/3} U_{11}/n^3+K D^{2/3}U_{15}/n^3\gg1$, $D=D_7$. On target counts $K$ can be reduced to the measured squared Frobenius parameter of the three raw transitions. In particular at $\Delta=o(R^{-2/3}), R=o(n^{3/5})$ there are either $\Omega(n^3/R^{7/3})$ distinct missing three-owner targets at cost at most eleven or $\Omega(n^3/R^{5/3})$ at cost at most fifteen. These count triangles in the original table.
+
+### 12.1003. Common protection with the new concentrations (2027-01-01)
+
+[Transported rank §5](transported-rank.md), [transported overlap §6](transported-overlap.md). [PROOF, provisional hand proof] If $D^{2/3}\Delta=o(1)$ and $RD^{4/3}=o(n)$, for some one $l\in\{9,11,13,15\}$ retain $\Omega_\epsilon(n/(RD^{2a}))$ disjoint triangles after a common deletion costing at most $\epsilon n^2$, with $a=2/3$ at nine and eleven or $1/3$ otherwise. Both minimum costs lie between seven and $l$, with $\Omega(n^{(l-3)/2}/D^a)$ ordered certificates per retained target. This uses the raw conflict bounds of §12.997 with no small-key divisor.
+
+### 12.1004. A four-step test giving actual fourth entries (2027-01-01)
+
+[Transported fourth §§1–3](transported-fourth.md). [PROOF, provisional hand proof] For symmetric nonnegative substochastic row and column kernels, compare their restrictions on the same matching by the entrywise minimum. On a four-step path of that common mass, both directed signs multiply on all subintervals except at cost twenty times the global four-corner defect. Of the five prefixes in a group of order four two must agree, forcing both directed signs positive. For positive semidefinite kernels of smaller trace $k$ this yields $\alpha^4\le20\eta+10k/n+10\sqrt{kq/n^3}$ with common mass $\alpha$, defect $\eta$ and genuine ordered successes $q$. The diagonal term uses repeated physical entries.
+
+### 12.1005. Separate powers before restricting to a matching (2027-01-01)
+
+[Transported fourth §§3–4](transported-fourth.md). [PROOF, provisional hand proof] The four-corner defect on powers of lengths $a,b$ costs at most $ab$ times the original defect by telescoping a sign grid. With the page transitions, $K=o(n)$ and $\Delta=o(1)$, positive common mass at any fixed lengths forces $U_{15}+N=\Omega(n^3/K)$. If both counts are negligible the two restrictions separate even at growing lengths with $ab\eta=o(1)$. This uses the two separate transitions, unlike the order comparison of §12.992. No universal overlap bound is known here.
+
+### 12.1006. Two spectral restrictions on each typical matching (2027-01-01)
+
+[Transported spectrum §§1–3](transported-spectrum.md). [PROOF, provisional hand proof] At $K=o(n)$, $\Delta=o(1)$ and $U_{15}=o(n^3/K)$, both operators (1) on almost every label have diverging multiplicity near zero. They agree on the row, column and punctured terms and differ in the sign on the true matching. Use the same alternative label for the two shadow ratios. Their covariance has mean squared trace norm in the Hilbert–Schmidt sense $O(v)$ by the array in §12.1001. Two independent draws give the positive-matching test. Quantitative eigenvalue and multiplicity bounds are in (2).
+
+### 12.1007. Finite degree, rank, path and covariance checks (2027-01-01)
+
+[Research guide](transported-guide.md). [DATA] Two scripts on 544 tables, including all 512 subboards of the ternary addition table, check 379,700 mixed tests, 35,147 positive clipped laws, 5,016 signed row restrictions, 27,906 pin positions and 4,424 covariance comparisons. The fourth-entry script checks all 256 step words and 74,473 positive-weight paths including an additional no-cross matching. These are finite checks of the local hand arguments. No general fourth-entry claim or formal certification.
+
+### 12.1008. An information bound for two rows with a pinned query (2027-01-01)
+
+[Pin information §§1–2](pin-information.md). [PROOF, provisional hand proof] Suppose both row-query projections are dominated by a constant times uniform row times the fresh query law, and the row-pair marginal is dominated by a coupling $P$ with equal marginals. If the pinned answers differ with constant probability, the independent error is $\Omega(1/(1+I_P))$. Bound the entropy of an answer word by $I_P+l h_2(e)$ and use the same majority predictor on both rows. A lazy binary cube gives the sharp order even for an endpoint law which is a mixture of two iid draws.
+
+### 12.1009. Opposite answers on the original corner (2027-01-01)
+
+[Pin information §§3–4](pin-information.md). [PROOF, provisional hand proof] The query bit is $f(x,y)f(x,t)$. On a punctured cube closed by $(x,y,z)$ and shifted using the column page law, the two answers at $x,s$ are opposite up to $O(\sqrt v+u+S_7)$ mass. The two projections are bounded by summing the same punctured count over different coordinates. The independent disagreement is the four-corner defect. This gives $1\ll S_7+L(\sqrt v+u)$ with $L$ one plus the smallest endpoint mutual information on the three axes.
+
+### 12.1010. A logarithmic loss at length fifteen (2027-01-01)
+
+[Pin logarithm §1](pin-logarithm.md). [PROOF, provisional hand proof] With $H=\log(2+K)$ one has $1\ll H^2(\Delta+K/n)+K H^4 U_{15}/n^3$. The full statement (1) separates $U_7,U_{11},U_{15}$ with second moments and $L$ from §12.1009. Thus $K H^2=o(n)$ and $\Delta H^2=o(1)$ suffice for $\Omega(n^3/(K H^4))$ distinct three-owner targets. No common mass assumption.
+
+### 12.1011. One deletion with the information loss (2027-01-01)
+
+[Pin logarithm §3](pin-logarithm.md). [PROOF, provisional hand proof] Under $K H^4=o(n)$ and $\Delta H^2=o(1)$, a deletion of at most $\epsilon n^2$ entries can leave $\Omega_\epsilon(n/(K H^4))$ vertex-disjoint loose triangles with both minimum costs between seven and fifteen. At seven use the antipodal six-cycle load with loss $O((K/n)^{1/4})$ only on a constant success. At higher lengths use the own-deletion losses from §12.997 and the squared Frobenius parameter. This does not assert an occupied pair between tips.
+
+### 12.1012. A single unresolved quadratic correlation in the shifted test (2027-01-01)
+
+[Pin variance §§1–5](pin-variance.md). [PROOF, provisional hand proof] Project the punctured measure onto each pair in turn. Two shifted quadratic terms cost $O(v)$. The unchanged signed mean pays for the maximum variance of the key masses. The remaining correlation (11) has both signs at the moved coordinate, with no independent resampling there. If $\chi$ is its maximum negative part then $\max_X\mathbb E(b_D^X-1/16)^2+\max\eta\ll v+u+\chi$. [Pin logarithm §2](pin-logarithm.md) gives the measured improvement. No better unconditional bound than $\chi\ll\sqrt v$ here.
+
+### 12.1013. Testing the actual fourth entry with averaged transport (2027-01-01)
+
+[Pin fourth §§1–5](pin-fourth.md). [PROOF, provisional hand proof] For a symmetric nonnegative positive semidefinite substochastic column transition $B$, take $A=\mathbb E_z M_z B M_z^{\mathsf T}$ on rows. For $\alpha=n^{-1}\sum A\gg1$ we have $1\ll (1+I)\eta+k/n+k q_B/n^3$ with $k=\operatorname{tr}B$ and $I$ the actual row-pair information. The two-step proof localizes to the support of $B+B^2$. Both error projections are controlled by Latin uniqueness and the row and column sums. For stochastic $B$, $\alpha\ge d^2$. There is no assumed pointwise overlap on a single label.
+
+### 12.1014. One step gives a lower-tail bound for independent errors (2027-01-01)
+
+[Pin collisions §§1–3](pin-collisions.md). [PROOF, provisional hand proof] A common representative row predicts the relative signs for all matched rows with the same word. On a principal restriction of $B$, positive predictions have at least half the weight by positivity. Charge errors by clipped increments of the surprisal of a prefix. Under the averaged transport $A/n$ the mass with independent query error $\le\epsilon$ is $O(H_B+\epsilon\log((2+\sum A^2)/\epsilon))$. Here $H_B$ is the weighted double hit including repeats. The genuine hits now require $B(y_i,y_j)>0$. For a partition of $k$ classes at fixed positive density, $k=o(n)$ and $\eta\log(2+k)=o(1)$ give $\Omega(n^3/k)$ genuine ordered hits within classes.
+
+### 12.1015. Lower tails for the page law (2027-01-01)
+
+[Pin collisions §4](pin-collisions.md). [PROOF, provisional hand proof] In the different experiment of §12.1009 the representative method gives (6) on every orientation. If $v+u+S_7=o(1)$, the page mass of pairs with independent query error $o(1/\log(2+r))$ tends to zero, with $r$ the squared Frobenius parameter. This controls a whole lower tail without any conditional independence at the physical pin.
+
+### 12.1016. Sign patterns on a common list of physical column pairs (2027-01-01)
+
+[Pin shattering §§1–3](pin-shattering.md). [PROOF, provisional hand proof] A weighted one-inclusion estimate gives $8H_B+32\epsilon d_{\rm pair}$ as an alternative bound for the mass in §12.1014. If $H_B=o(1)$ but a positive mass has independent error $O(1/\log k)$ for $k\to\infty$, a positive proportion of logarithmic query samples contain $\Omega(\log k)$ disjoint pairs realizing all sign patterns with $\Omega(\sqrt n)$ rows per pattern. The dimension argument uses the actual frequency of each word.
+
+### 12.1017. Separation and the sharp localized logarithm (2027-01-01)
+
+[Pin examples §§1–2](pin-examples.md). [PROOF, provisional hand proof] In an explicit binary-field family the independent query error vanishes and the old common mass for those same transitions is $O(1/r)$ at every pair of positive powers, with $r$ the field size. For each $g(k)=o(\log k)$ a different coordinate construction with the three-stars inner tables has density half, equal classes, $k=o(n)$, $\eta g(k)\to0$ and $q_B=o(n^3/k)$. The logarithm is sharp for this same-class conclusion. No corresponding obstruction for all hits is claimed.
+
+### 12.1018. Projection, word, localized example and dimension checks (2027-01-01)
+
+[Research guide](pin-guide.md). [DATA] Four local scripts cover 544 tables, 19,062 physical pins, 103,418 two-step paths, 30,335 principal quadratic forms, 4,377 word comparisons, three field examples and seven coordinate examples. All 65,536 word families on a binary four-cube and 12,600 weighted cutoffs were checked. Real entropy and numerical moment evaluations use floating point. No formal certification or general BES theorem.
+
+### 12.1019. The actual matching letter as query (2027-01-01)
+
+[Letter pin §§1–3](letter-pin.md). [PROOF, provisional hand proof] On a letter distribution $p$ of weighted degree $d_p\gg1$ use $F(s,y)$ on one endpoint and $1-G(s,z)$ on the other. The actual letter distinguishes them on every edge. Both input-query projections are dominated by uniform times $p$. With $I_p$ the endpoint information, the independent disagreement satisfies $E(p)\gg1/(1+I_p)\gg1/\log(2+n\sum p_x^2)$. The signed identity gives $2S(p)\ge E(p)+d_p(2d_p-1)$. A separate finite lower-tail bound uses clipped word increments.
+
+### 12.1020. One bit of type information and the optimal constants (2027-01-01)
+
+[Letter entropy §§1–5](letter-entropy.md). [PROOF, provisional hand proof] A matching within a word class is bounded by the smaller of the two opposite type-bit populations. The covariance error summed over a library of length $m$ costs $O(\sqrt m)$ since the type has entropy one. If $d_p\to1/2$ and $E(p)\to0$ then $\liminf I_p E(p)\ge1/2$, and the analogous success coefficient is $1/4$ if also $I_p(1/2-d_p)_+\to0$. Both are sharp for two orientations of each Boolean coordinate, with isolated letters outside the active alphabet. At equality for disagreement, $I_pD$ tends to one in mean absolute deviation on the actual edges and the conditional next-bit probabilities approach $\{0,1/2,1\}$ at a random prefix of order $I_p$.
+
+### 12.1021. A logarithm before transport (2027-01-01)
+
+[Letter pages §§1–2](letter-pages.md), [letter entropy §6](letter-entropy.md). [PROOF, provisional hand proof] For raw four-entry pages put $L=\log(2+K)$, $K=\mathcal N/n^4$. On any one axis $1\ll L(S_0+w)$ using just its own mean absolute degree error and success. Keep keys of constant mass and second moment $O(K/n)$, then apply §12.1019 within each key. If $K\to\infty$ and $wL\to0$, $\liminf(\log_2 K)\mathbb E_D S(\lambda_D)\ge1/1024$ on each axis separately. This last assertion needs no key concentration assumption.
+
+### 12.1022. Paying for rare keys with positive degree errors (2027-01-01)
+
+[Letter pages §§3–4](letter-pages.md). [PROOF, provisional hand proof] At $\Delta+S_0=o(1)$ the punctured projection gives $\Pr(b_D<1/32)\ll\sqrt{S_0+w}$, using no transport. For $j_D$ the raw integral of the positive degree error, $\mathbb E j_D^2\le S_0$. Separate the exceptional keys and use the signed identity on a full draw and a positive-error draw elsewhere. This gives $w\ll\Delta+S_0^{2/3}$. Weighting by $1/\max(b_D,\theta)$ instead gives $w\ll\Delta+S_\theta^{\rm wt}+\theta^2$. The new cutoff is a small constant times $1/\sqrt L$.
+
+### 12.1023. Three owners at cost at most nine (2027-01-01)
+
+[Letter pages §§5–6](letter-pages.md). [PROOF, provisional hand proof] $1\ll L\Delta+L^{3/2}K/n+K L^{5/2} U_9/n^3$ for all partial Latin tables. The clipped positive semidefinite matrix has trace at most $K/\theta$ and operator norm at most one. The targets need only be counted on the support of the nine-slot test. Permitting one fresh transport instead gives $1\ll L(\Delta+K/n)+rL^2 U_{11}/n^3$ by §12.999, with the squared Frobenius parameter $r\le K$. If $wL=o(1)$ the latter conclusion also holds with $U_9$. No assumption about $S_7,S_2,S_*$ or true hits enters.
+
+### 12.1024. Keeping many certificates while killing cost five (2027-01-01)
+
+[Letter pages §7](letter-pages.md). [PROOF, provisional hand proof] When $\Delta L=o(1)$ and $J=(1+K)L^{5/2}=o(n)$ one deletion of at most $\epsilon n^2$ entries preserves $\Omega_\epsilon(n/J)$ vertex-disjoint loose triangles with both costs in $[7,9]$ and $\Omega(n^3/L^{3/2})$ certificates each. Keeping the number of pages at a key in the internal load estimate saves a square root of the weight cap. With $J=(1+K)L^2=o(n)$ allow nine or eleven slots and $\Omega(n^{(l-3)/2}/L)$ assignments. The maximum loss at each vertex can also be at most $\epsilon n$ if $J=o(\sqrt n)$.
+
+### 12.1025. A finite pattern protects the exact minimum (2027-01-01)
+
+[Letter exact §§2–3](letter-exact.md). [PROOF, provisional hand proof] The nine, eleven and seventeen slot patterns with the actual owners have integral and group costs exactly their lengths. Independently mark small classes of vertices by each name and keep all-blank entries together with entries mapping to pattern slots. Projection to the pattern with blanks sent to the identity protects both lower bounds simultaneously. A constant fraction of any nonnegative weighted injective list can survive, at deletion cost at most $\epsilon n^2$. The loss can concentrate on at most $\epsilon n$ exceptional vertices. At every vertex of original degree at least $C_\epsilon\log(2n)$ we can preserve a fixed positive fraction of that degree.
+
+### 12.1026. Exact minimum nine in an original subtable (2027-01-01)
+
+[Letter exact §§1,4–5](letter-exact.md). [PROOF, provisional hand proof] For $\Delta L=o(1)$ and $KL^{3/2}=o(n)$ this deletion gives $\Omega_\epsilon(n^3/(K L^{5/2}))$ distinct targets of both costs exactly nine with $\Omega_\epsilon(n^3/L^{3/2})$ injective ordered certificates each. A family of $\Omega_\epsilon(n/L)$ loose triangles can be taken vertex-disjoint. With $KL=o(n)$ allow nine or eleven. Above the strict density threshold of short triangles, in particular at $d\ge.43016$, $K=o(n)$ suffices for exact nine or seventeen and linearly many disjoint loose triangles. These minimum costs are in the subtable only.
+
+### 12.1027. The logarithmic order on an actual page direction (2027-01-01)
+
+[Letter field §§1–5](letter-field.md). [PROOF, provisional hand proof] Adapt the Hamming syndrome construction suggested by the parallel Ramsey thread. Use a field dilation of the address and a balancing parity. For either colour of full Latin tables, regular of density half, raw nine-slot success on one prescribed axis has order $1/\log K$ while the other two axes have positive lower limits. The conditional field formula for a $P$ key uses $R_3$ times the second index in (4). Ignored smaller factors give $K(\log n)^a=o(n)$ for any prescribed fixed $a>0$, with $\log K\sim\log n$. At the designated letter pivot the actual ordered box count is $(1/16+o(1))n^3$. This example does not settle the maximum over the three raw tests.
+
+### 12.1028. A genuine localized hit of the same order (2027-01-01)
+
+[Letter field §6](letter-field.md). [PROOF, provisional hand proof] At the $P$ pivot in that construction the $B$-weighted double hits also have order $1/\log K$ excluding repeats. Keys with $j_2=j_3$ force all closures in the principal factor to coincide. This condition on a rectangle is just equality of two physical syndromes. Two applications of Cauchy give at least $1/(256q)$ of page-pair mass there. The ignored coordinates make repetitions negligible in the product. This is a lower example for a weighted count with many unrestricted hits.
+
+### 12.1029. A reciprocal moment test for an actual fourth entry (2027-01-01)
+
+[Letter witness §§1–4](letter-witness.md). [PROOF, provisional hand proof] Checked the projections and two-draw comparison of [shared pin §§1–2](ramsey/shared-pin.md). Keep $p$ equal to the open path probability, clip at four bits and sum the heavy-word costs for all prefixes. For two independent raw row pairs with normalized disagreement distances $D_1,D_2$, (3) bounds the truncated reciprocal of $D_1+D_2$. When $d$ is bounded below, $r_X\to\infty$ and $H_*\to0$, $\liminf 4p\,\eta\,\log_2 r_X/m_X^3\ge1$. With $K=o(n)$ a fixed strict reverse margin gives $\Omega(n^3/r_Y)$ actual ordered distinct hits on the common-key support. This needs an upper bound on the four-corner error.
+
+### 12.1030. Letter tests and sharpness checks (2027-01-01)
+
+[Research guide](letter-guide.md). [DATA] Five local scripts cover 1,632 ordered tables, 194,480 local type distributions, 49,857 directed word classes, three exact pattern systems and 5,890 pattern four-sets, all 4,194,304 full cells at field size eight, 524,288 equal-syndrome pairs and 55,998 shared query records. The field checks exposed and led to correction of one coefficient before these final runs. Numerical entropy comparisons use floating point. No formal certification or general BES theorem.
+
+### 12.1031. A two-axis cost for reading an address (2027-01-01)
+
+[Letter address §§1–3,6](letter-address.md). [PROOF, provisional hand proof] With an arbitrary family of Latin tag rules indexed by the output vertex, let $a$ be same-key collision of the own reading, $p$ its change probability on a shift of one passive endpoint. The tag alphabet must have log size $\gg\log(1/a)/p$ when both are small. Reorder the same two paths so the opening becomes a query with conditional collision $a$, and predict from a short list on its other endpoint. Keeping the two start indices different is essential. For a single field multiplier per vertex with identity reading one has $a+p=1$.
+
+### 12.1032. A list prediction inequality on every partial table (2027-01-01)
+
+[Letter list §§1–3](letter-list.md). [PROOF, provisional hand proof] For any total reading $C(x,z)$ put $p$ equal to its disagreement at a fresh $z$ on a raw row pair and $a$ to its collision on the two true matches at the same-key pin $\Pi$ of [shared pin](ramsey/shared-pin.md). Write $w_x=\sum_s A(x,s)$, $m=\mathbb E w_x$, $\zeta=\mathbb E w_x^2$. For $b>1$ and integer $l\ge1$, $m(I+1)\ge l\log_2 b\,(\zeta-\sqrt{ba}-(3l-1)p/2)$ for the raw pair information $I$. Longest common prefixes replace $1$ by $\log_2(l+1)$ and $(3l-1)/2$ by $l$. The projection onto the actual query is dominated by uniform. Retain the weight $w_x$ to obtain $\zeta$ before comparing to the input marginal.
+
+### 12.1033. Collisions on the support of a real pivot (2027-01-01)
+
+[Letter list §3](letter-list.md). [PROOF, provisional hand proof] At fixed positive density and $p\le\zeta/8$ one gets $\log(1/a)\ll_d 1+pI$, and $mpI\ge(\zeta^2/4-o(1))\log_2(1/a)$ when $p,a\to0$. If $p=o(1)$ and the sum of $K/n$ and the mass of equal answers without both actual crosses at the pin decays polynomially, there are $\Omega(n^{3-o(1)}/r_Y)$ distinct-arm hits. The error concerns the support of actual common-key realizations. No estimate for it from density alone.
+
+### 12.1034. The iterated logarithm within an address model (2027-01-01)
+
+[Letter address §§4–7](letter-address.md). [PROOF, provisional hand proof] Start with any full Latin table with one balanced reading per vertex, add a clock and three binary vectors with rule (6). The maximum raw success on any two axes is $\gg\log(2+\log(2+K))/\log(2+K)$ for either colour. Apply §12.1032 within the actual colour, using the full completion's reading on the holes. The fresh-address errors cost $O(1/q)$ absorbed by the same-reading mass. Thus [shared vectors](ramsey/shared-vectors.md) attains the order within this rule. The constant corrections of clock stars lie outside it.
+
+### 12.1035. A single binary vector for all three raw tests (2027-01-01)
+
+[Letter clock §§1–3](letter-clock.md). [PROOF, provisional hand proof] Checked the clock differences and cancellation in the parallel [clock stars](ramsey/clock-stars.md) construction and compressed its three vectors to a common vector with two offsets. Use the same mask on the union of three addresses, counting overlaps once. The active equations determine each column up to constants. The output order is $4q^2 2^q$ before ignored factors. Both half-regular colours simultaneously attain $S_0,H_*=\Theta(1/\log K)$ on every part, proving order sharpness of §12.1021 on the maximum. Repeats can again be made negligible. Unrestricted genuine hits on exactly seven vertices still number $(1/16+O(1/q))n^3$ per colour and pivot orientation.
+
+### 12.1036. Leading coefficient of the compressed example (2027-01-01)
+
+[Letter clock §§4–6](letter-clock.md). [PROOF, provisional hand proof] For the compressed construction $(\log_2 K)S_0\to39/512$ on both colours and all three axes. The unequal-slot mass contributes $74/(1024q)+O(1/q^2)$ from three tests on a 24-position mask and two accidental address equalities. Equal slots have uncoloured probability $1-(1-1/q)^2(1-2/q)$. Four generic coincidence patterns on that event give rank nine on eight colour bits and one constant, adding $4/(1024q)+O(1/q^2)$. No claim that this is the optimal coefficient.
+
+### 12.1037. Checks for list prediction and the clock coefficient (2027-01-01)
+
+[Guide and check index](letter-guide.md). [DATA] Three further local scripts passed. The two tag readings were compared on 1,195,776 records. The list check covered 48,845 conditional lists and 29,268 information inequalities. The compressed clock script checked 12,288 inversions, 4,096 shift identities, 14,016 clock keys and four symbolic ranks. A second solver, working modulo constant vectors, attained all 512 patterns on each of the four explicit minors. The incidence and binary tests are exact, the log tests numerical. No formal certification.
+
+### 12.1038. Two local crossing counts force label complexity (2027-01-01)
+
+[Thin neighbours §§1–5](thin-neighbours.md). [PROOF, provisional hand proof] In any induced vertex set of the two large parts retain the original missing-label matrix $M$ and divide induced adjacency $P$ by the original label count $a$. If $\delta$ is the internal mean row sum and $1/a+u+q\le e^{-t}$ for internal common absences and the two reciprocal counts, then for large $t$, $\delta\ge2/t$, every rank at most $t/(\log t)^2$ label projection leaves mean square at least $2^{-30}\delta^6$ in $PM$. At one end discard moves reading a low value on their own label. Reverse the others and sum the pair count on classes of similar columns. Both charges are on actual entries.
+
+### 12.1039. A restriction beyond the cubic side length (2027-01-01)
+
+[Thin caps §§1–4](thin-caps.md). [PROOF, provisional hand proof] On $a,n,n$ let $\xi=1/a+(2/3-d)_++(Q_Y^\circ+Q_Z^\circ)/(a^2 n)$. The label variance in thin deficit and a bound on squared codegrees give $\sup_z\sum_v g_z(v)^2\ll\xi n$ for the centered missing Gram and $\operatorname{tr}P^4\ll\xi n/a$. Protect signed first-exit values up to a variable even length at a selected root. One application of §12.1038 gives $\xi^2 n/a\gg H\exp(-C\sqrt{\log(2+H)})$ with $H=\log(2n/a)$. The following iteration supersedes this scale.
+
+### 12.1040. Iterating on residual label directions (2027-01-01)
+
+[Thin iteration §§1–4](thin-iteration.md). [PROOF, provisional hand proof] Put $L=\xi^2 n/a$ and $b=\log\log(1/\xi)$. As $\xi\to0$, $\liminf (\log L)\log\log b/(b\log b)\ge1$. At each restriction project away the leading local covariance directions of $M$, then apply §12.1038 and another first-exit argument. A schedule of order $\log b/\log\log b$ steps forces the available fourth return below the fourth power of the retained density if the inequality fails. In particular $n=\omega(a^3(\log a)^A)$ for every fixed $A>0$ at density $2/3-O(1/a)$ or higher and $O(an)$ large-part ordered successes. This leaves a gap to the known constructions and gives no half-density improvement on equal parts.
+
+### 12.1041. Unequal pivot budgets and one active boundary (2027-01-01)
+
+[Two-scale version](thin-one-pivot.md). [PROOF, provisional hand proof] Let $\beta=\xi$ and let $\alpha$ omit the $Y$-count term. A single pair equation controls both quadratic forms, giving $\alpha\beta n/a\gg1$ and §12.1040 with this product instead of $L$ when $\beta\to0$. On $a,b,c$ with large-side degree fractions $p,q$ bounded away from zero and one, use $b+c$ instead of $n$ and $(2-2p-q)_+$ in the budgets. Only this boundary has to be approached. With the second test unrestricted we obtain the quadratic side bound at the first optimum. The attempted extra one-sided logarithm loses the ratio of ambient to restricted size in the column norm.
+
+### 12.1042. Abundant tip pairs at a common replacement (2027-01-01)
+
+[Tip replacements §§1–4](tip-replacements.md). [PROOF conditional on triangle removal, provisional] In every dense partial Latin table almost every actual $(x,b,c)$, up to an arbitrarily small fixed exceptional budget, admits $\Omega(n)$ replacements $i$ for which $(i,b)$ and $(i,c)$ are each the tips of $\Omega(n)$ loose triangles. Apply removal then restrict at $c$ to the product of its abundant opposite-tip set and its actual neighborhood. A second application inside this restriction gives both tests. At subcubic count both pairs can be required absent even in the larger sparse-count host. This supplies two certified holes, not a fourth entry.
+
+### 12.1043. Seven binary entries by crossing two tip lists (2027-01-01)
+
+[Tip seven §§1–4](tip-seven.md). [PROOF conditional on triangle removal, provisional] Two triangles with tips $(i,b,v),(i,u,c)$ and center $(x,b,c)$ produce target $(x,u,v)$ with $\Omega(n^5)$ injective ordered assignments over any positive-density table. The squared target multiplicities sum to at most $n^7 r_X$, $r_X\le K$, by reshuffling the tip matrix Gram and using the parallel prism-pages estimate. At $r_X=o(n)$ this gives $\Omega(n^3/r_X)$ originally missing targets, each with $\Omega(n^2)$ injective certificates. Even without the moment condition, after deleting at most $\epsilon n^2$ entries the same orders hold at exact minimum binary cost seven with infinite integral and word costs. In the latter conclusion all target pairs are absent. No three-owner conclusion here.
+
+### 12.1044. Finite checks of the restrictions and the two tip lists (2027-01-01)
+
+[Thin iteration checker](code/check_codex_thin_iteration.py) and [tip checker](code/check_codex_tip_seven.py). [DATA] Exact integer and rational checks passed on 12,057 tables, 12,309 induced restrictions, 2,636 residual moments, 9,170 first-exit comparisons including 6,827 signed ones and 2,240 unequal orientations. The second script checked 54,319 triangles in the new subtables and 104,162 assignments including 21,679 injective ones on 87 tables, both fourth-norm comparisons, all 128 template masks and an integral separating functional. These are local finite checks only.
+
+### 12.1045. Local density from three distance packings (2027-01-01)
+
+[Owner balls](owner-balls.md). [PROOF, provisional hand proof] Suppose same-part distances on the entries obey $d_Z\le2+d_X+d_Y$ cyclically. If all three packing numbers at fixed separation are at most $m$, discard an arbitrarily small $O(\epsilon n^2)$ set and partition the remaining entries into dense partial Latin tables of side $O(h_j)$ and diameter $O(r_j)$ with $h_j\asymp (n/m)r_j^P$, $P\ge1$ prescribed. Use the last large ball at each point, assign the entry by its largest radius, then pack disjoint stars on the opposite projection. The sum of $h_j^2$ is $O(n^2)$. Only the subsequent loose triangle count needs triangle removal.
+
+### 12.1046. Short words with three owners at every positive density (2027-01-01)
+
+[Owner words §§1–4](owner-words.md). [PROOF conditional on graph triangle removal, provisional] Put $R=1+\min_X\|J_X\|_F^2/n^8\le1+K$ for the eight-fan endpoint Gram. At $R=o(n)$ every fixed positive-density mark has $\Omega(n^3/R)$ distinct originally missing three-owner targets with word cost $O(R^\epsilon)$ for every fixed $\epsilon>0$. Each of the three tip comparisons can separately avoid all four vertices on the other axes. Each tip pair occurs on $\Omega(n/R)$ loose triangles. A selected $\Omega(n^2/R^\epsilon)$ targets can have disjoint proof and owner entry sets across targets. No fixed uniform length in $R$ or actual fourth edge follows.
+
+### 12.1047. Ordered short proofs by earlier key compression (2027-01-01)
+
+[Word spanners](word-spanners.md). [PROOF, provisional hand proof] For ordered lists in which every relator has cost above $L$ in the preceding entries the length is $O(n^p)$, for example $(L,p)=(17,17/9),(19,11/6),(35,9/5),(51,16/9)$. Bound exceptional letters by charging to the last low occurrence, and sample an alphabet of keys already available before each kept occurrence. Repeated pairs in an arbitrary ordered list cost only $O(n^{3/2})$ excess at $L\ge7$. Random arrival times give common disjoint sublists each proving almost all entries. The power bounds are improved in §12.1048.
+
+### 12.1048. Clean ladders and the limiting generation exponent (2027-01-01)
+
+[Clean ladders](clean-ladders.md). [PROOF, provisional hand proof] For every $k\ge3$ a subset of $O_k(n^{3/2+1/k})$ actual entries proves the table with length $4k-1$ using internally injective punctured ladders or a single entry. In the doubled graph on pairs of letters the number of ordered exceptions to a latest-entry proof with private forbidden sets of size $r$ is $O_k(\sqrt{1+r}\,n^{3/2+1/k})$. Count closed walks with directed restrictions by cutting into halves ending at the bad step, with a separate opposite-edge bound. Outside any fixed $\epsilon n^2$ exceptions one gets $\Omega(n^{1-2/k})$ ladders disjoint off each entry, improved to $\Omega(n/(1+K)^{1/(k-2)})$ when this grows. Sparse samples show that the infimum of uniform exponents with some fixed word length is $3/2$ over all tables.
+
+### 12.1049. All eight words without the three owners (2027-01-01)
+
+[Owner words §5](owner-words.md). [PROOF conditional on graph triangle removal, provisional] At $\Omega(n^3/R)$ targets of §12.1046 all eight words on the six points have $n^{1-\sigma}$ entry-disjoint proofs each of length $O(R^{\sigma/3})$, for every fixed $0<\sigma<1$. Every used entry meets the six points in at most one vertex. Substitute fresh clean ladders for every occurrence. The disjointness here is within one target. This does not certify occupancy.
+
+### 12.1050. Tests of directed walk restrictions and three owners (2027-01-01)
+
+[Walk checker](code/check_codex_clean_ladders.py) and [metric checker](code/check_codex_owner_balls.py). [DATA] Small exact tests passed on 117,332 closed walks, 510,238 projected walks, 24 injective ladders, 27,388 page identities, 2,224 last low tests and 4,120 early key selections. The second script checked 575 tables with 34,983 oriented loose triangles and 63 metric decompositions. These are finite checks only.
+
+### 12.1051. Sparse observations force dense word coverage (2027-01-01)
+
+[Ladder sampling §§1–2,4](ladder-sampling.md). [PROOF, provisional hand proof] For any host of triples, sample independently with expected size $s\gg n^{3/2+1/k}$, with diverging ratio. Uniformly for every adaptive partial Latin mark, its relative sample size up to $o(1)$ is a lower bound for its clean $(4k-1)$-slot coverage on the entire host. Count only seeds included in the sample. On dense partial Latin hosts this gives a sufficient criterion for $\omega(n^2)$ actual witnesses from any positive mark of the sample admitting a one-separated bi-invariant model to error $10^{-15}/(4k-1)$, conditional on bounded kernel. At sampling exponent $3/2$ on the complete product no fixed length need give positive coverage.
+
+### 12.1052. Eight short words on three-owner targets in a sparse free table (2027-01-01)
+
+[Free ladders §§1–6](free-ladders.md) and [sampling §3](ladder-sampling.md). [PROOF, provisional hand proof] Partial Latin tables of size $\Theta(n^{5/3})$ without a four-entry witness can have in every fixed positive fraction of their entries $\Omega(n^2)$ originally missing three-owner targets with all eight words on the six vertices provable in that fraction. At $k>6$ use length $4k-1$ and $n^\alpha$ proofs per word, all interiors disjoint for that target, for any fixed $0<\alpha<1/3-2/k$. Count a small family of robust completions, then use an explicit two-list argument to transfer the dense eight-corner count to the sparse sample. The construction has density tending to zero. It precludes an inference from this local abundance alone.
+
+### 12.1053. Five-slot integral lists and clean nine-slot substitutions (2027-01-01)
+
+[Grid lists](grid-lists.md). [PROOF conditional on graph triangle removal, provisional] Two applications of ordinary triangle removal give $\Omega(n^4)$ punctured integral grids on every positive-density table, using $a,e,(b,d)$ in the second graph. With $K=o(n)$ the six marginal estimates in five and seven yield $\Omega(n^3/K)$ missing targets with $\Omega(n/K)$ internally vertex-disjoint minimum integral proofs of length five. A single small deletion allows these bounds with infinite word cost. Gluing two copies proves all but $\epsilon n^2$ entries integrally from groups of nine other entries, with $\Omega(n/K)$ replacements per entry disjoint off it. No three-owner claim at five.
+
+### 12.1054. Finite checks of the free construction and integral grid counts (2027-01-01)
+
+[Two-list checker](code/check_codex_free_ladders.py) and [grid checker](code/check_codex_grid_lists.py). [DATA] Small tests passed on 5,128 eight-corner patterns, 760 replays including 2,084 graph rejections in the mark, and 611 loose triangles on 825 free tables. The grid checker passed 124,845 triangles on 624 tables, 52,892 missing assignments and 18 noncommuting examples, including the obstruction to using the integral substitution as a word. These checks do not verify the asymptotic claims.
+
+### 12.1055. Ordering two of the three tips (2027-01-01)
+
+[Ordered tips §§1–4](ordered-tips.md). [PROOF, provisional hand proof] Every positive-density table with arbitrary vertex orders has $\Omega(n^3)$ loose triangles with the meeting before the tip on at least two axes, with linear rank gaps. The two axes cannot be prescribed in this generality. For one row class of size $r$ refine by sampling $O(n/r)$ matching rectangles, controlling errors on scale $r^2n$ without any removal input. Apply two reversal tests to the same triangle. The proof permits tournaments admitting uniform finite partitions on induced subsets.
+
+### 12.1056. An arbitrary third comparison (2027-01-01)
+
+[Ordered tips §§5–6](ordered-tips.md). [PROOF, provisional hand proof with cited dependencies] Under a lower cut hypothesis on a single shadow patch, the third comparison can be an arbitrary tournament. At half with $N=o(n^3)$ a single directed rectangle in any one comparison suffices. Apply the vanishing-positive case of moving glue twice, with the two masks depending on different inputs.
+
+### 12.1057. Balanced flow and a prescribed tip pair (2027-01-01)
+
+[Tip circulation](tip-circulation.md). [PROOF, provisional hand proof] At the subcubic half cap retain all loose triangles positive on $X$ in an arbitrary tournament. The directed measure from $Y$ meeting to tip has equal marginals up to $o(1)$ in total variation. If $p$ is the retained fraction and the $Y$ order is linear, $\Pr(X+,Y+)\ge p^2/2-o(1)$ and $p\ge(1-\sqrt{7/9})/2-o(1)$ using reverse words. For two linear orders the sharp joint interval is $[1/6,1/3]$ by displacements and three stars over cyclic translations. The conditional interval given $X+$ is $[1/3,2/3]$.
+
+### 12.1058. A trace estimate from actual triangle phases (2027-01-01)
+
+[Phase triangles](phase-triangles.md). [PROOF, provisional hand proof] Give each pair shadow unit complex phases with product one on actual entries. Under constant positive cut density the mean real product on all shadow triangles is at least $-1/2-o(1)$. For a positive Gram block matrix with unit diagonal blocks, $-6\operatorname{Re}\operatorname{tr} ABC\le\sum_{\rm cyc}\|A\|_F^2$. Compress jointly at a fixed singular threshold, paying at most one squared Frobenius unit per pair in the limit by the cuts. Spectral tails are paid only in operator norm.
+
+### 12.1059. Rotation stability and a simultaneous order bound (2027-01-01)
+
+[Circular tips](circular-tips.md). [PROOF, provisional hand proof] At constant positive shadow cuts a prescribed joint positive rate $p_{XY}$ equals $1/6$ in the limit exactly for matched ranks approaching circular translations in mean. The finite odd-triple count is $mI-\sum(i-\pi(i))^2$. The three centered cyclic differences have off-diagonal inner products $p_{XY}-1/4+o(1)$. The triangle phase bound then gives $\sum p_{XY}\ge23/36-o(1)$, with a further strict gap by ordinary triangle removal at fixed density. No joint sharpness claim.
+
+### 12.1060. Sharp signed bound and four-class stability (2027-01-01)
+
+[Signed tip stability](signed-tip-stability.md). [PROOF, provisional hand proof] Under constant positive cuts, on each actual entry prescribe three incident signs with product $+1$. The positive proportion on loose triangles is at least $1/4-o(1)$. Equality forces four asymptotically equal classes on each part with $\mathbb F_2^2$ sum zero up to $o(n^2)$ exceptions and the unique quadratic sign rule modulo vertex gauges. The trace equality leaves four singular directions of size $1/2$. Reflections across the limiting row vectors force four orthogonal lines. Includes the six-vertex parity specialization and its equality cases.
+
+### 12.1061. Joint extremizers and a measured fourth-entry criterion (2027-01-01)
+
+[Signed tip probes](signed-tip-probes.md). [PROOF, provisional hand proof] Any fixed list of near-minimum tests reads zero coordinates of one uniform vector in a binary subspace in the limit. Pair disagreement is near $0,1/4$ or $3/8$. Arbitrary distributions of such tests give a physical discrepancy on vertices tested against common pairs. If a positive fraction have balls of size below $b$ at a fixed radius then $bK\gg n$, giving $\omega(n^2)$ actual witnesses at bounded $b$ by the ordinary scarcity inputs. At half a separated positive fraction forces $\Omega(n^3)$ by propagation of bounded ball sizes and a gap in metric scales before using saturated names. Diverging packing size alone fails. Existence of separating tests is open in general.
+
+### 12.1062. Small tests of the orientation, trace and equality arguments (2027-01-01)
+
+[Order checker](code/check_codex_circular_tips.py) and [sign checker](code/check_codex_signed_tips.py). [DATA] Passed 46,233 permutations, 77,170 arm pairs on 500 tables, 59,556 modular identities, 804 rational scalar tests and 112 Gram blocks. Of all 576 labelled Latin tables of order four, precisely the 144 Klein isotopes gave a factored sign tensor positive exactly on the table. On four reduced tables 16,384 vertex masks agreed with the classification. Also 1,080 signed tables and 45,900 pairs of quotient probes. The computations check finite implications only.
+
+### 12.1063. Cubic intercalates directly from the separating tests (2027-01-01)
+
+[Signed tip probes §§2–3,6](signed-tip-probes.md). [PROOF, provisional hand proof] This strengthens §12.1061 and replaces its longer route through ordinary scarcity and metric rounding. At every fixed positive common cut density, a linear-size separated set on even one axis for the joint physical test implies $\Omega(n^3)$ intercalates, including inside any fixed positive-density mark on that set. Use the actual binary test-vector equation and binary six §6. The additional four-face proof uses triangle removal for records with a common replacement row, a list of popular pair sums and tetrahedron removal. [Finite checks](code/check_codex_signed_tips.py) passed on 10,813 generators, 63,638 quadruples and 46,156 noncollapsed preimages. These are conditional transfer statements, with the separation of actual profiles unproved in general.
+
+### 12.1064. Regular subcubic boundary for the signed test (2027-01-01)
+
+[Signed tip stability §7](signed-tip-stability.md). [PROOF, provisional hand proof] The $1/4$ bound fails without constant shadow cuts. An order-$108$ partial table uses four binary names and three ternary coordinates with offset comparisons. It has $3,456$ positive and $23,328$ negative shadow triangles including actual entries by [direct enumeration](code/check_codex_signed_tips.py). Taking a product with one colour of three stars leaves positive proportion $4/31+o(1)$ on loose triangles at regular density $4/27$ and $N=o(n^3)$. Repeating the ternary coordinates gives arbitrarily small limiting fractions at correspondingly small fixed densities. This concerns the signed diagnostic only.
+
+### 12.1065. Signed triangle cost on nonconstant shadows (2027-01-01)
+
+[Shadow frames §§1–2](shadow-frames.md). [PROOF, provisional hand proof] Normalize an incident pair by the inverse square roots of the two physical degrees, assuming a positive minimum degree on nonisolates. Let $E$ sum the squares of all fixed-index limiting singular values of the three unsigned matrices. For any compatible unit phases the real normalized triangle trace is at least $-E/6-o(1)$. Quantize each leading signed truncation, test its modulus against the unsigned shadow and pay only its macroscopic Frobenius cost before compressing the positive block matrix. The bound need not be positive after conversion to positive-triangle mass.
+
+### 12.1066. Equality gives finite real frames (2027-01-01)
+
+[Shadow frames §§3–5](shadow-frames.md). [PROOF, provisional hand proof] At real saturation each cost is $r/4$, with three tight vector laws of second moment $I_r/4$. The relative pair densities are twice absolute inner products. On supported triples the representatives can be reoriented to sum to zero. A cluster of representatives in one part generates a segment in the next by iterated differences. Varying the point on a segment would make $x+c/x$ constant on an interval, impossible. Thus the supports are finite, uniformly at fixed degree floor. These conclusions concern the mark itself.
+
+### 12.1067. One unsigned type and the fourth entry (2027-01-01)
+
+[Frame probes §§1–4](frame-probes.md). [PROOF, provisional hand proof] In a fixed unsigned row type, two-row membership indicators are binary sums of column and symbol bits. For a type with two representatives take an extra linear form vanishing on their span. A reference unsigned partition works for an arbitrary distribution of asymptotically saturating tests, by comparing both operator approximations on joint cells. For the physical common-triangle discrepancy this gives $b\mathcal N\gg n^5$ under the small-ball hypothesis, and cubic intercalates under linear packing on a single side via §12.1063. No constant-cut assumption. Saturation and separation remain extra hypotheses.
+
+### 12.1068. Connected nonconstant equality examples (2027-01-01)
+
+[Frame examples §§1–4](frame-examples.md). [PROOF, provisional hand proof] Four groups of indices and signed pairs give connected equality systems with unequal lengths. Rank $r$ yields ordinary positive loose proportion $2/(r+4)$ in these regular examples. A tag construction has a linearly separated test family. A different product variant at half the former density has subcubic four-entry counts while retaining equality. Thus one such test alone cannot give cubic supersaturation.
+
+### 12.1069. At most four representatives per unsigned type (2027-01-01)
+
+[Four per profile §§1–3](four-per-profile.md). [PROOF, provisional hand proof] Representatives in one type have equal mass. At three or more they are orthogonal, all active cross readings having half the squared length. One-coordinate flips exchange the two remaining parts. Comparing two- and three-coordinate flips bounds projections of arbitrary rows. Isotropy now bounds the type size by four. Thus each local binary chart in §12.1067 needs at most two bits.
+
+### 12.1070. An endpoint gap in the real equality systems (2027-01-01)
+
+[Frame gap §§1–7](frame-gap.md). [PROOF, provisional hand proof] Pair density cap $3/2$ relative to products of the entry marginals forces rank four. Above dot $1/2$ on the same side, equality in an alignment inequality forces a maximal letter. The mixed case fails by counting incidences. Among maximal letters a Gram component has specified degree and common-neighbour count. Rank six is excluded by a fourth moment and the missing unit difference. Hence at regular density at least $1/3$, subcubic BES count plus real saturation imply constant cuts and the balanced four-class rule. Compactness gives an unspecified strict extension below $1/3$. This is conditional on the signed energy equality.
+
+### 12.1071. Four-representative components (2027-01-01)
+
+[Four profile components §§1–3](four-profile-components.md). [PROOF, provisional hand proof] Such a component, rescaled to mass one, is one of four explicit finite systems of ranks $4,5,5,6$. Compare the two readings of a nonzero residual sum against the same second-part mass. The nonconstant components all have maximum relative pair density two. This classification does not treat arbitrary smaller types.
+
+### 12.1072. Physical realization and a finite optimization (2027-01-01)
+
+[Frame realization §§1–3](frame-realization.md). [PROOF, provisional hand proof] For any finite system with maximum relative pair density $D$, the exact regular density range is $(0,1/D]$ and under subcubic BES counts it is $(0,1/(2D)]$. Round class sizes, use an arbitrary thinned rectangular Latin filling in each occupied class triple, randomize independently over an auxiliary tag table and use three stars for the second range. Over nonconstant systems the minimum $D_*$ exists and $3/2<D_*\le2$. Thus the diagnostic has a critical regular density in $[1/4,1/3)$, with no zero-count realization asserted.
+
+### 12.1073. Finite tests of the nonconstant signed arguments (2027-01-01)
+
+[Frame test](code/check_codex_shadow_frames.py) and [endpoint test](code/check_codex_frame_gap.py). [CHECK, local] Exact arithmetic on 3,072 class triangles, 32,512 physical entries, 166,912 sign tests, 64,512 ordered intercalates and 1,440 two-line coordinates. The second checker covers the four component lists, 2,304 ordered completions, 53,760 unequal four-coordinate supports and the scalar endpoint comparisons. Neither finite testing nor the hand arguments constitute formal verification.
+
+### 12.1074. Three representatives force four below pair density two (2027-01-01)
+
+[Four per profile §4](four-per-profile.md). [PROOF, provisional hand proof] Below cross cap one in dot magnitude, same-side readings obey the same cap by a finite translation. After projecting on three representatives, orient active second-part signs even and third-part signs odd. Any two different residuals force a forbidden same-part reading of at least one, or an opposite-pattern cross of that size. The sole residual has squared length $1/4$ in rescaled units, and its double gives the fourth representative. This is subsumed by the next step.
+
+### 12.1075. A single repeated unsigned type forces constant kernels below cap two (2027-01-01)
+
+[Two profile gap §§1–4](two-profile-gap.md). [PROOF, provisional hand proof] Start with any two representatives on one side with identical unsigned profiles and maximum relative pair density below two. Their half sum and half difference yield two orthogonal plane directions. Any nonorthogonality across the two residual lists forces both lists singleton, then exceeds the allowed second moment. In the orthogonal case the rows obtained from residual sums and differences exhaust the entire frame on their span. Each list must again be singleton and the last possible extra direction exceeds the plane budget. Consequently any example lowering $D_*$ below two must have all unsigned types singleton.
+
+### 12.1076. Recovering all triangle answers from unsigned classes (2027-01-01)
+
+[Frame answers §§1–3](frame-answers.md). [PROOF, provisional hand proof] For distinct rows the same-part absolute inner product is the larger of the two directed maxima of the absolute difference of the readings of the other row along one row's actual entries. Strict slack at both maxima would iterate a nonzero translation. Thus the absolute cross readings and actual class triples determine every predicted triangle answer. At regular density $d>1/4$ with subcubic BES count and real energy saturation, two tests differing on $\Omega(n^3)$ physical shadow triangles already force constant cuts. This conclusion needs no separation on a linear set.
+
+### 12.1077. Sharp quarter for disagreement at saturation (2027-01-01)
+
+[Frame answers §4](frame-answers.md). [PROOF, provisional hand proof] Under §12.1076 the disagreement proportion is in $\{0,1/4,3/8\}+o(1)$ by the joint binary quotient law at constant cuts. At density $1/4$ the two-index connected example, twisted by a nonzero functional and multiplied by one colour of three stars, has subcubic counts and limiting disagreement $1/6$. The [physical checker](code/check_codex_shadow_frames.py) obtains 65,536 differences on 393,216 triangles. The [system checker](code/check_codex_frame_gap.py) verifies 1,536 same-side recoveries, 9,120 predicted answers and 2,134 rational residual comparisons. No universal existence of these tests or zero-count construction follows.
+
+### 12.1078. All readings of a maximal vector (2027-01-01)
+
+[Frame maxima](frame-maxima.md). [PROOF, provisional hand proof] Suppose the original maximum absolute cross dot product is $T<1$. If $x$ has greatest squared norm $A$, its absolute dot with every other class on any part belongs to $\{0,A/2\}$. A missed class and common neighbour first give complementary values $h,l$. For unequal values the only exceptional same-part reading in $(0,1/2)$ is $h-l$. The corresponding row permutes both high lists by involutions, so is unique if present. Its frame equation would repeat the unsigned type of $x$. In its absence the high and low vertices of one entry have different marginal absolute readings, impossible.
+
+### 12.1079. The two kinds of completion at maximal letters (2027-01-01)
+
+[Frame turns §§1–3](frame-turns.md). [PROOF, provisional hand proof] Scale squared lengths to have maximum two, with second moments $sI/4$, $1<s<2$. The opposite-part neighbours are $x/2\pm e_i$ and other nonorthogonal rows are $x/2+K$. The latter list has total mass $s/2-4p_x$ by the second moment. At a single completion $|K\cdot e_i|=1/2$. If every maximal anchor has only singles, the possible short parameter $d_i=1/2$ needs separate treatment. The maximal indices force opposite signs by conditional zero means, giving the same repeated-profile obstruction as for the other parameters. Thus all letters are maximal in this case.
+
+### 12.1080. Three possible lists of lengths (2027-01-01)
+
+[Frame turns §§4–5](frame-turns.md). [PROOF, provisional hand proof] A double completion gives orthogonal inactive vectors $K\pm e_i$. All doubles form a product of the short lists. Applying the mass identity in both orders of two short indices gives $(R-C)(b(R+C-D)-2RC)=0$ cyclically on the half squared lengths. A mean-zero test then forces a single shorter squared length $3/2$ or $4/3$, of mass twice or three times the maximal mass respectively. A shared neighbour accounts for the inactive classes.
+
+### 12.1081. Residues and the short lines (2027-01-01)
+
+[Frame exclusion §§1–3](frame-exclusion.md). [PROOF, provisional hand proof] At the short parameter $1/m$, $m=2,3$, all $m$-scaled inner products are integral. For $m=2$ twice every class vector is in the integral span of maximal vectors by the two completions. All shorter classes have the same nonzero residue list up to sign. This gives equiangular lines with common absolute cosine $1/3$, using one additional coordinate at $m=3$. The rank bound, short incidence counts and second moments rule out both mixed cases.
+
+### 12.1082. Finishing the one-test optimization (2027-01-01)
+
+[Frame exclusion §§4–5](frame-exclusion.md). [PROOF, provisional hand proof] In the all-maximal case a same-part edge has $c-4$ common neighbours, $c=2L/r$ for $L$ classes per part. The fourth tensor moment gives $c\le2(r+2)/(10-r)$ with equality excluded by a missing direction. With edges only rank seven and $L=14$ survive. On the eight neighbours of one letter, two-step paths in the residual graph must close to four-cycles, implying a repeated unsigned type. Thus the infimum $D_*$ of §12.1072 is exactly two. [Exact checks](code/check_codex_frame_exclusion.py) cover 333,264 mass identities on rational grids, seven mixed integer candidates and all 2,835 labelled residual graphs.
+
+### 12.1083. Sharp density threshold for a single real test (2027-01-01)
+
+[Frame exclusion §6](frame-exclusion.md). [PROOF, provisional hand proof] Under the regular-core convention, real energy saturation on one test and $o(n^3)$ four-entry sets on at most seven letters force constant shadow cuts and the balanced four-class quotient whenever $d>1/4$. On dropping the count hypothesis the threshold is $d>1/2$. The boundary examples attain nonconstant equality in each case. With irregular degrees and subcubic counts, $m_Um_V>d/4$ on all pairs suffices for the four-class conclusion in entry marginals, where $m_U$ lower bounds the positive normalized degrees. No existence of saturation in a BES-free instance follows.
+
+### 12.1084. Cubic improvement on the linear phase bound (2027-01-01)
+
+[Frame excess §§1–3,7](frame-excess.md). [PROOF, provisional hand proof] For the positive three-block matrix of §12.1065 with identity diagonal and sum of the three off-diagonal squared norms at most $3r/4+\epsilon$, the exact maximum of $-\operatorname{Re}\operatorname{tr} ABC$ is $r/8+(\epsilon/3)^{3/2}$ at sufficiently small nonnegative $\epsilon$ for fixed $r$. At $r=4$ one can take $\epsilon\le3\cdot10^{-6}$. The Schur slack controls the squared distances between incident leading subspaces. The leading singular cubes pay for the energy of the tails, and the remaining loss is absorbed in that slack.
+
+### 12.1085. Sharp positive proportion for small nonconstant energies (2027-01-01)
+
+[Frame excess §§4–7](frame-excess.md). [PROOF, provisional hand proof] At macroscopic unsigned energy $3+3t^2$, $0\le t\le1/1000$, the limiting weighted positive proportion on loose triangles for a real admissible signing is at least $1/4-3t^3/(4(1-t^3))$. This is attained on regular tables at each fixed $0<d\le1/(1+4t)$, and with subcubic counts for $d\le1/(2(1+4t))$. Concentrate one extra bit on a single compatible index triple to make both trace inequalities sharp. Spreading the perturbation across the indices attains the signed trace alone over a wider range. [Checker](code/check_codex_frame_excess.py) covers 10,201 slack tests, 52 local models and 26,624 class triangles.
+
+### 12.1086. Localizing the perturbation inside a single triple (2027-01-01)
+
+[Frame localization](frame-localization.md). [PROOF, provisional hand proof] For fixed sufficiently small $t>0$ depending on the minimum positive degree, equality in §12.1085 forces a balanced four-class quotient in actual entry marginals. The extra unsigned direction on each axis is supported on just one class, with compatible selected indices. Leading-vector cancellation on actual entries and an integrated signed-density test exclude exceptional letters of squared length near three. Conditional variance kills all variation inside a class. This also proves the stated density ranges for attaining the proportion are sharp in this small-$t$ regime.
+
+### 12.1087. The simultaneous binary quotient and its capacity (2027-01-01)
+
+[Frame joint excess §§1–3](frame-joint-excess.md). [PROOF, provisional hand proof] At fixed small positive $t$, any finite list of minimizing real tests comes from quotient maps of a common elementary binary group of order $M$ in the limit. The common perturbation is supported at the joint zero label and centered there. Conditioning on the joint zero block gives $tM\le1/2$ by variance. Under regularity $d(1+tM)\le1$, or at most $1/2$ in the subcubic case. Two projections of joint image size $m$ disagree on a weighted fraction $(1/2-2/m)/(1-t^3)+o(1)$.
+
+### 12.1088. Sharp list size and bounded typical row packing (2027-01-01)
+
+[Frame joint excess §§4–5](frame-joint-excess.md). [PROOF, provisional hand proof] The largest possible separated list has size $(M-1)(M-2)/6$ for the largest power of two $M\ge4$ allowed in §12.1087. A mixture of full tables of order three and the six triples permuting $(0,l,l)$ for $l=1,2$ realizes every allowed size parameter up to the covariance endpoint. For arbitrary distributions of asymptotically minimizing tests, outside $o(n)$ letters each part has at most $M$ classes of vanishing common-triangle disagreement diameter. [Checker](code/check_codex_frame_joint.py) covers all 256 signed sums, 675 local pair probabilities and 224,126 pairs of kernels. These are restrictions on signed diagnostics. Neither the existence of the tests nor a zero-count construction is supplied.
+
+### 12.1089. A finite prefix detects the quarter obstruction (2027-01-01)
+
+[Frame exclusion §7](frame-exclusion.md). [PROOF, provisional hand proof] For every fixed regular density margin above $1/4$ and fixed output tolerance, a sufficiently long **fixed** unsigned singular prefix and a sufficiently small positive slack in its signed trace test force the shadow and four-class conclusions, provided the actual four-entry count has sufficiently small cubic coefficient. Above $1/2$ drop the count hypothesis. The diagonal argument rules out loss between the prefixes and the limiting energy. No cutoff computed.
+
+### 12.1090. Controlling exceptional letters from the leading trace (2027-01-01)
+
+[Near half signs §§1–3](near-half-signs.md). [PROOF, provisional hand proof] In a finite law on actual triples with relative pair densities at most $1+\delta$, take real signs of product one. The conditional signed pair means are allowed to be fractional. If the weighted positive proportion on independent triangle queries is at most $1/4$, the three fifth signed singular values are $O(\delta)$. The leading Schur penalty gives mean square residual $O(H)$ on the actual law. Every exceptional long sum has just one possible second label, so four-class rounding fails on only $O(H)$ mass. This closes the operator estimates at $H=O(\delta^2)$.
+
+### 12.1091. Sharp density-only quadratic loss near half (2027-01-01)
+
+[Near half signs §§4–7](near-half-signs.md). [PROOF, provisional hand proof] For asymptotically regular partial Latin tables at $d$ with $o(n^3)$ four-entry sets, put $\delta=1/(2d)-1$. As $\delta\downarrow0$ after taking order limits, the infimum of positive loose triangle proportions is $1/4-3\delta^2/16+o(\delta^2)$ both for real admissible pair signs and for individual signs on the six vertices. No energy hypothesis. With unrestricted counts take $\delta=1/d-1$. Exceptional vertices cannot improve the leading coefficient. The centered conditional class laws pay for excess compatible hole triangles. A four-slot decoration with one distinguished idempotent coordinate per compatible class triple realizes the coefficient. [Checker](code/check_codex_near_half_signs.py) covers 787,424 slot readings and 200 rational laws. No uniformity in the order or count of actual fourth entries is asserted.
+
+### 12.1092. Linear sign penalty and exact density envelope (2027-01-01)
+
+[Exact signs §§1–5](exact-half-signs.md). [PROOF, provisional hand proof] For fixed sufficiently small $\delta=1/(2d)-1\ge0$ at asymptotically regular density $d$ with $o(n^3)$ four-entry sets, the limiting positive proportion for every real sign test of product one on almost all entries is at least $(1-\delta)/(4-4\delta+3\delta^2)$. With no count assumption take $\delta=1/d-1$. Minimize actual pair mismatch over primary labels and gauges, then the eight minimizing responses at any one vertex give linear cost even on vertices with high error. Expand about the upper cap, keeping the three-deficit term exactly. This argument uses only qualitative rigidity at the constant kernel.
+
+### 12.1093. A fixed integer alphabet forced by equality (2027-01-01)
+
+[Hole classes §§1–4](hole-classes.md). [PROOF, provisional hand proof] At positive $\delta$ in §12.1092 the bound is sharp exactly when $L=(1+\delta)/\delta$ is integral. Each compatible triple of primary classes then has its own partitions into $L$ equal parts. Missing kernel pairs are equality in these partitions, and no incompatible triple of supported types can have all three pairs missing. The allowed pairs have cut density $1/2$ in the subcubic setting. The equality patterns are realizable, including with just one auxiliary coordinate and four offsets eliminating incompatible missing triangles. One six-vertex signing suffices.
+
+### 12.1094. Joint answers require three families of transverse planes (2027-01-01)
+
+[Joint hole tests §§1–4](joint-hole-tests.md). [PROOF, provisional hand proof] At the fixed-density envelope, mix the actual additive law with the law of missing triangles of the first test to get independent pairs and a common uniform binary quotient $H$ of order $4m$, $m\mid L$. The four forbidden neighbor labels at any vertex comprise a plane on which all answer maps are bijective. When $m=L$ a forbidden triangle gives three disjoint directions. When $L=2m$ all directions cannot be identical, using both the actual and missing triples.
+
+### 12.1095. Sharp separated-answer count on the density envelope (2027-01-01)
+
+[Joint hole tests §§5–7](joint-hole-tests.md). [PROOF, provisional hand proof] Let $Q$ be the largest power of two dividing $L$. For $L$ sufficiently large the sharp number of pairwise separated answers of attaining real tests is $1$ for $Q\le2$, $Q^2$ for $4\le Q<L$, and $9Q^2/64$ for $Q=L$. Use the three direct-sum directions at dyadic $L$, and shifts including an explicit ternary pair of arrays otherwise. The six-vertex version attains the same numbers. [Checker](code/check_codex_exact_half.py) verifies 256 corner pairs, 48 rational laws, 4,405,248 vertex triples on 14 physical examples, and 478 choices of a third plane. No physical separation from many tests is available at this fixed positive deficit.
+
+### 12.1096. Arithmetic gap on the quarter grid (2027-01-01)
+
+[Hole arithmetic §§1–3](hole-arithmetic.md). [PROOF, provisional hand proof] Put $v=\delta/(1+\delta)=1/L$. The excess over the envelope is at least a constant times $v^3\operatorname{dist}(4L,\mathbb Z)+v^4\operatorname{dist}(L,\mathbb Z)^2$. Restrict deficits to one compatible primary block and normalize by the actual two degrees. First-order errors cancel between a triangle trace and the three squared norms. The resulting almost-integer quantities sum to exactly $4L$ in each row. This is a uniform finite inequality for small $v$ before the fixed-density transfer.
+
+### 12.1097. Interpolated orders and an exact fourth-order coefficient (2027-01-01)
+
+[Hole arithmetic §§4–6](hole-arithmetic.md). [PROOF, provisional hand proof] Matching upper order in §12.1096 for all sufficiently small $v$. Assign consecutive alphabet sizes to the sixteen blocks with equal frequencies at each primary label, with shifts on a common fine cyclic grid. Thin or refill part of the deleted diagonal. At $v=(1-t)/p+t/(p+1)$ for $t\in\{1/4,1/2,3/4\}$ and $p\to\infty$ the minimum limiting excess is $(9t(1-t)/16+o(1))v^4$. The exact infimum at arbitrary off-grid $v$ remains open.
+
+### 12.1098. Irregular degrees change the exponent of the sign loss (2027-01-01)
+
+[Irregular signs §§1–6](irregular-half-signs.md). [PROOF, provisional hand proof] Without any degree assumption the infimum of limiting ordinary positive proportions is $1/4-\Theta(v^{3/2})$ as $v=1-2d\downarrow0$ with subcubic counts, or $v=1-d\downarrow0$ in general. Against a four-row sign matrix, recombining two honest samples gives positive probability at least $1/4$ by simplex stationarity. Pair the loss from wrong signs at low vertices with the opposite-pair gain in the good region. Two deleted subsquares give a concentrated example with leading loss $3/(16\sqrt2)$ in $v^{3/2}$ units. [Checks](code/check_codex_hole_laws.py) cover 40 interpolations, 1,600 rounding parameters, 100 numerical degree normalizations, 947,200 vertex triples and 1,200 conditional laws. The optimal irregular leading constant is not claimed. No general fourth-entry implication.
+
+### 12.1099. Positive inertia on one actual pivot (2027-01-01)
+
+[Real shadow inertia §§1–4](real-shadow-inertia.md). [PROOF, provisional hand proof] For a rank-$r$ real predictor $U$ on one opposite board, detecting $d$ occupied pairs with $e$ false positives, the ordered actual count including repetitions satisfies $Q_T+2ne\ge 2d^2/(nr(r+1))$. This also holds with squared predictor masses for $|U|\le1$. Use the positive index of the trace form on $r$ by $r$ matrices. For the exact signed occupancy board of rank $r$, $Q_T\ge L-D/2+D/(2r)$ with $L$ all shadow triangles and $D$ all matched pairs. An almost full two-colouring has $Q+2nh+ne\ge(n^2-h-e)^2/(4nr)$ at that pivot, with $h$ holes and $e$ wrong sign predictions. Here $Q$ is the monochromatic count. These improve the real constants of [shadow rigidity](shadow-rigidity.md), under the explicit certificate assumptions.
+
+### 12.1100. Sharp real rank endpoints in three orientations (2027-01-01)
+
+[Real shadow inertia §§5–6](real-shadow-inertia.md). [PROOF, provisional hand proof] In a full Latin table with no distinct monochromatic hit at a specified pivot, the ordinary real rank $r$ of the sign board satisfies $n\le4r$. Equality forces all line sums to vanish and a pairing in each signed pivot list by globally opposite rows and columns. Explicit examples for $r=1,2,4,8$ work simultaneously at all pivots, hence orders $4,8,16,32$ with only repeated monochromatic hits. Products preserve normalized equality but acquire distinct hits. [Checker](code/check_codex_shadow_inertia.py) covered 4,080 opposite mates, 824 mark tests and 812 colour tests, including 459 squared-error comparisons. This is a finite conditional result.
+
+### 12.1101. Binary addition tables partitioned into four-entry-free marks (2027-01-01)
+
+[Real shadow inertia §7](real-shadow-inertia.md). [PROOF, provisional hand proof] The order-32 example with the column bits interchanged gives a two-colouring of binary addition with no monochromatic four-set on at most seven letters. On order $m=32^k$ use the colour vector to get $2^k$ equal regular classes of $m^{9/5}$ entries each with the same avoidance. If one keeps a fixed mark of density $\alpha=2^{-k}$ and then forms a product with an unrestricted full Latin factor, the normalized ordered count is exactly $\alpha^6$ at each pivot. This is a finite construction and its elementary product consequence. No priority claim or fixed-density counterexample.
+
+### 12.1102. Isolated pairs and short components at the real rank threshold (2027-01-01)
+
+[Matching quartets §§1–4](matching-quartets.md). [PROOF, provisional hand proof] Suppose $M\ge n^2/2-o(n^2)$, $N=o(n^2)$ unordered witnesses, all three physical sign ranks at most $n/4+o(n)$ and $L\ge D_Z/2-o(n^2)$ for each pivot. The latter is a quadratic-scale lower bound on shadow triangles. In each list remove entries of genuine reciprocal hits. At near equality the two-hole edges are isolated except for $o(n^2)$ total comparisons. Their paired whole-row sums have mean span dimension $o(n)$. Representatives are independent. In the union of three random lists these two facts exclude large components and, with one more list, four-vertex stars in mean. A slowly decreasing edge-frequency threshold now gives a deterministic graph covering the pair law, with almost all letters in pairs and balanced bipartite quartets.
+
+### 12.1103. Common quartets and full eight-entry cells (2027-01-01)
+
+[Matching quartets §§5–7](matching-quartets.md). [PROOF, provisional hand proof] For a row pair one has exactly $c_F-h_Y+q_Y=c_G-h_Z+q_Z$ with common-neighbor counts, two-hole comparisons and true double hits. By convexity a quartet on one list system captures the partner mass of the other. The remaining two sorts of pairs form alternating four-cycles up to vanishing loss. Thus after $o(n^2)$ deletions the mark projects onto a nearly full order $(1+o(1))n/4$ partial Latin table with eight entries on each retained triple of quartets. The two neighbors of each active letter in a pair rectangle are exhausted inside that triple, excluding the apparent six-entry alternative. The two-hole comparisons outside individual cells cost only $o(n^2)$ even on the original board.
+
+### 12.1104. Exact classification by three independently signed boards (2027-01-01)
+
+[Quartet equality §§1–5](quartet-equality.md). [PROOF, provisional hand proof] Under the exact hypotheses of §12.1102, including $N=0$, one has $n=4r$. The mark is precisely an eight-entry lift over a Latin table of order $r$ with three sign boards, each giving product $-1$ on every four-corner comparison of distinct matched base cells at the opposite pivot. The boards must be Hadamard. Use the globally opposite mates, common-neighbor identity and orthogonality across different unsigned classes. The two signs on a letter are read separately toward the other two parts. Every single-mark solution admits a complementary avoiding colour on a full host. For full two-colourings in the exact or near case the half-density and triangle hypotheses follow from the ranks and the corresponding monochromatic count bound.
+
+### 12.1105. Odd matching cycles and the analytic exclusion at twelve (2027-01-01)
+
+[Odd matching cycles §§1–3](odd-matching-cycles.md). [PROOF, provisional hand proof] For two odd permutations in a common order-$r$ Hadamard board all relative cycle lengths have the same 2-adic valuation and are at most $\pi/(2\arcsin(1/\sqrt r))$. For $r>4$ each occurs an even number of times. Normalize one list to a positive diagonal. Subtract the Cayley transform of the other signed permutation from $H-I$ to obtain an invertible skew matrix pairing each eigenspace with the inverse-eigenvalue space. A second orientation on the Latin base forces every length even. At twelve only transpositions remain, which would give a binary translation table. This excludes simultaneous equality at physical order 48.
+
+### 12.1106. Finite classification of the real endpoint through order eighty (2027-01-01)
+
+[Finite odd lists §§1–3](finite-odd-lists.md). [COMPUTER-ASSISTED, provisional] The maximum number of independently odd orientations of a common base is one at twelve, two at sixteen and zero at twenty. Together with the elementary divisibility test and the binary examples, the exact orders through 80 in §12.1104 are $4,8,16,32$. [First checker](code/check_codex_odd_lists.py) verifies 98,232 relative cycles and 179,200 physical comparisons. [Second checker](code/check_codex_skew_lists.py) branches on normalized skew arrays, producing 2, 38 and 424 arrays with possible repetitions up to equivalence. At sixteen every one of the 1,596 final branches has an explicit odd binary circuit by five lists. At twenty some position in row zero is already uncovered relative to the diagonal. No assertion for larger orders.
+
+### 12.1107. A two-output matrix and the exclusion of shared pairings (2027-01-01)
+
+[Quartet frequencies §§1–3](quartet-frequencies.md). [PROOF, provisional hand proof] A fixed subspace $W$ of whole row sums captures at most $b(\binom b2 s\dim W+E)$ block columns in the two-entry setting with block size $b$, $s$ output classes and $E$ external equal-sign comparisons. Group witnesses by the actual pair of outputs. Adding the two comparisons gives diagonal two and skew off-diagonal after charging exceptions. With $W$ from one uniform matching this forces the two partner partitions on any one quartet to have vanishing mean overlap under §12.1102. This removes any extra upper bound on leading singular mass or cycle assumption.
+
+### 12.1108. Stability and simultaneous sign reconstruction (2027-01-01)
+
+[Quartet transport §§1–7](quartet-transport.md). [PROOF, provisional hand proof] Compress the difference of the two physical Grams to balanced modes within each quartet. Up to $o(n^2)$ in trace norm this is diagonal with entries $4n(p-q)$ for the local frequencies. By §12.1107 and the rank bounds each board uses one dominant direction per quartet, different from the other incident direction. This recovers the eight-entry rule after $o(n^2)$ deletions. The three quotient boards satisfy $\|AA^\top-mI\|_*=o(m^2)$ and exact oddness on every surviving complete test. For a full two-colouring the two marks share the same chart though the quotient tables may differ. Even through erased cells the two real coefficients satisfy the exact signed relation (3) after small deletion. [Checker](code/check_codex_quartets.py) covered 624 local templates from 11,025 matching triples, 52,188 ordered row identities, 13,101 two-output matrices and 1,024 lifted corner correspondences. No unrestricted rank supply, exclusion of dense partial odd bases, or general BES theorem.
+
+### 12.1109. Combined rank and signed triangle criterion (2027-01-01)
+
+[Quartet transport §8](quartet-transport.md). [PROOF, provisional hand proof] For an arbitrary mark put $d=M/n^2$, $P=\sum fgh$, $\bar r$ the mean ordinary sign rank and $V_i=D_i-M^2/n$. The mean ordered distinct count, at most $4N$, is at least $P/8+n^3(d-1/2)(d-1/4)+\sum V_i/3+M^2/(2n\bar r)-M$. At $d\ge1/2-o(1/n)$ with $P\ge-o(n^2)$ and $N=o(n^2)$, the average cap $\bar r\le n/4+o(n)$ therefore suffices for §12.1108. For full two-colourings only the average cap and monochromatic budget are needed. The [checker](code/check_codex_quartets.py) passed 1,298 combined budgets including all masks on cyclic orders through three. The spectral and signed triangle assumptions are not obtained on arbitrary partial tables.
+
+### 12.1110. Composition directions of signed Latin tables (2027-01-01)
+
+[Composition directions §§1–3](composition-directions.md). [PROOF, provisional hand proof] For a real square trilinear tensor the three spaces of directions polarizing norm composition against all slices are closed under pair contraction. Two nonzero spaces force equal dimension $1,2,4,8$. For two odd boards $H,K$ on $XY,XZ$ reading the same signs on actual cells, let $k=H1=K1$. The $X$ direction $k$ gives the signed permutation sum $\sum k_a M_a=2J-H^\top K$. Join opposite crossed owners in each letter graph. The component counts satisfy $c_Y=c_Z\le c_X$. The two boards extend by a common $X$ switch to three common odd boards exactly at equality. Compatibility of the first two is an extra assumption.
+
+### 12.1111. Component tests, relative cycles and the star boundary (2027-01-01)
+
+[Composition directions §§4–5](composition-directions.md). [PROOF, provisional hand proof] Component indicator products give (6), and an odd-sized $Y$ or $Z$ component suffices for extension. Relative cycles at the two common pivots have length $2\bmod4$, including on intact cycles with §12.1108's exact erased-cross rule. With three independent boards the product of their three readings has product $-1$ on every such cycle at every pivot. In any signed star factorization the subgroup of the vertex permutations generated by $(P_a P_b)^2$ has $1,2,4$ or $8$ orbits. The order-sixteen example has two, against four label components. [Checker](code/check_codex_composition_directions.py) tested 16,453 reduced switched instances through order four plus both large examples. These do not resolve unbounded order.
+
+### 12.1112. Large composition spaces force order at most eight (2027-01-01)
+
+[Composition size](composition-size.md). [PROOF, provisional hand proof] The orthogonal complement of the common direction space carries a faithful reversed representation if nonzero, forcing associativity of that space. In dimension four the volume element then separates the two spaces. Products of complementary vectors land in the four-space, impossible above order eight by an isometric input outside it. Thus beyond eight two compatible pivots have just one or two components each. In particular signed star factorizations have at most two vertex orbits under squares of two-mate products.
+
+### 12.1113. Angular and multiplicity bounds from letter components (2027-01-01)
+
+[Component cycles §§1–4](component-cycles.md). [PROOF, provisional hand proof] A single odd board suffices to restrict component polarizations to each real spectral space of a relative permutation's symmetric part. The residual two by two Gram gives (3) and mixed Clifford divisibilities. With four components all even lengths between nonsingleton labels have multiplicity divisible by four when all cycles are even. This excludes the third pivot on the explicit order-sixteen signed factorization without enumeration. With independent odd boards on two pivots at $m>8$, $8\nmid m$, either tested letter graph has at most two components.
+
+### 12.1114. Arithmetic of the two-dimensional quotient (2027-01-01)
+
+[Composition arithmetic](composition-arithmetic.md). [PROOF, provisional hand proof plus arithmetic checks] For three common boards (1) fixes the sum of the three line residues. At two components per part normalize the integral signed block totals as a two-dimensional multiplication. The three products of complementary sizes have equal squarefree parts. This excludes order 24 by hand. The [integer filter](code/check_codex_component_cycles.py) also excludes 72. At 28, 32 and 44 the only arithmetic survivor has a singleton in each part, forcing a Steiner loop. The common signing is an additional condition.
+
+### 12.1115. Two-list normal forms rule out one odd cover at 24 and 28 (2027-01-01)
+
+[Relative lists](relative-lists.md). [COMPUTER-ASSISTED, provisional] Fix two lists with a non-transposition relative cycle. Signed periodic off-diagonal blocks and the three-cycle quotient give just 588 and 76 branches to test, including isomorphisms. The [column recursion](code/check_codex_relative28.py) excludes every branch by one unfillable position. A [second computation](code/check_codex_relative24.py) at 24 fixes an extra three-way rotation, enumerates all lists and leaves at least 96 uncovered positions per branch. No shared-sign condition. Under §12.1109's exact two-colour rank hypothesis only physical orders $4,8,16,32$ survive through $112$. No unrestricted count consequence or formal verification.
+
+### 12.1116. One-board exclusion at order 32 (2027-01-01)
+
+[Relative lists §6](relative-lists.md). [COMPUTER-ASSISTED, provisional] The four-cycle branch gives a cubic graph on eight vertices from the string autocorrelations. Normalize the other blocks at the first row and use the even shifts remaining at the second. The [checker](code/check_codex_relative32.py) rules out all 3,784 completed branches with 606,312 last-stage search nodes. Fourteen needed a position beyond $(0,2)$. No claim of independent verification at this order.
+
+### 12.1117. The order of two odd lists is attained on one cycle (2027-01-01)
+
+[Relative order §§1–4](relative-order.md). [PROOF, provisional hand proof] For two odd matchings in a common Hadamard board, their relative permutation has order $L$ equal to its longest cycle length. For any odd-prime requirements attaining the full powers in $L$, one qualifying cycle gives qualifying mass at least $\prod(1-1/p)$ by the spectral projection on its rows. Inserting primes in increasing order forces the simultaneous intersection. On a longest cycle the signed-period projection gives $\mathbb E(\gcd(l,d)/l)^2\le d/L$ for a uniform vertex's length $l$ and every divisor with the full 2-part. No common-sign hypothesis across orientations.
+
+### 12.1118. Two independent directions excluded at 36 (2027-01-01)
+
+[Relative order §§4–5](relative-order.md). [COMPUTER-ASSISTED, provisional] By §12.1117 all relative types are pure at order 36. The [block search](code/check_codex_relative_order.py) gives no board for six sixes and no extension to a cover for four nines. Hence any two odd directions force all transpositions, impossible. At one direction $3^{12}$ is unresolved. Testing actual relative pairs gave 20,468 cases. Under §12.1109's exact two-colouring rank condition only $4,8,16,32$ survive below $160$, all attained.
+
+### 12.1119. Alternating paths through erased crosses (2027-01-01)
+
+[Relative paths](relative-paths.md). [PROOF, provisional hand proof] Under the real erased-cross rule of §12.1108 any alternating component of $e>0$ edges forces the full triangular sign block of order $\lceil e/2\rceil$. The positive Gram excess pays simultaneously for the excess squared norms of all such blocks. Every path and cycle has $o(m)$ edges uniformly in the two lists. If only $o(m)$ vertices are off closed cycles, the negative Gram excess also transfers simultaneous maximal prime exponents through a growing cutoff. Open-path mass need not be small from the hypotheses used here. Checked 67,964 subpaths. No unrestricted BES inference.
+
+### 12.1120. Bounded returns on a flat pair (2027-01-01)
+
+[Flat words](flat-words.md). [PROOF, provisional hand proof] A nearly flat orthogonal matrix intertwining signed permutations in normalized Frobenius norm transfers fixed letters to bounded opposite cycles via finite Cesàro windows. On a convergent subsequence either all bounded cycle masses vanish on both sides or each has finite support, with common limiting signed order $L$ attained on mass at least $\varphi(L)/L$. The unsigned $h$-return probability is then at most $\gcd(2h,L)/L$. Walsh tests give 10,852 exact pairs, with differing unsigned distributions in 4,022. No exact order control on exceptional letters.
+
+### 12.1121. Open paths versus positive short returns (2027-01-01)
+
+[Return cycles](return-cycles.md). [PROOF, provisional hand proof] For two high-degree lists exact erased comparisons and the trace-norm hypothesis of §12.1119 suffice. Any positive limiting mass at a fixed half-length forces almost all letters onto true closed cycles of bounded length. The maximal length, common 2-part and divisor inequalities of §12.1117 hold on the limiting law. In particular any fixed excess over one quarter of letters on intercalates forces all but a vanishing fraction there. The word test in §12.1120 also works for approximate oddness. [Checker](code/check_codex_flat_words.py) tested 7,200 finite windows with arbitrary completions.
+
+### 12.1122. Joint orbits of signed lists (2027-01-01)
+
+[Flat orbits](flat-orbits.md). [PROOF, provisional hand proof] Positive mass of bounded orbits for any fixed tuple forces bounded orbits off a vanishing fraction on both sides. Fixed positive-sign mass $a$ controls the opposite orbit sizes by $1/a$, via bounded connected pieces. Apply this to generators of the kernel of one bounded orbit action. In a bounded limit the two finite marked groups coincide, so at a normalized reference the simultaneous generator inversion extends to an automorphism. Positive-mass types must have sign intertwiners. Unbounded orbits are not excluded.
+
+### 12.1123. Same-alphabet copies and a sharp eight-start bound (2027-01-01)
+
+[Repeated subtables](repeated-subtables.md). [PROOF, provisional hand proof] Every switch component of a full square of order at least three has an odd cycle by row and column sums. Two disjoint identical signed copies on the same labels force zero between them. For four fixed labels on a sign board there are at most two complete order-four subtables. More generally the two commuting paths based at three lists can close at any specified fourth label on at most eight starts. With $Z$ real zeros the summed squares over closing labels are at most eight times the number of starts plus $2Z$. The binary order-eight example is sharp. The check covered 14,448 closing paths and 65,712 separated comparisons.
+
+### 12.1124. Inverse agreement at three distinct lists (2027-01-01)
+
+[Inverse agreement](inverse-agreement.md). [PROOF, provisional hand proof] Relative to a common reference, distinct other lists agree with each other's inverse on at most $m/6+10$ starts of a sign Hadamard board, or $m/6+o(m)$ for high-degree lists of §12.1119. A returning row has two exceptional columns under a signed shift, separated by the four-letter obstruction. Short cycles up to length four through such a row are impossible at positive mass. Five or six successive columns yield the bound by orthogonal projections. [Tests](code/check_codex_flat_words.py) covered 5,376 triples and 51,680 return row entries. No sharpness asserted.
+
+### 12.1125. Pfaffian norm of a signed cycle frequency (2027-01-01)
+
+[Cycle norms](cycle-norms.md). [PROOF, provisional hand proof] At multiplicity two modulo four, $m-4/(2+\lambda+\bar\lambda)$ must be a norm from the cyclotomic field. This uses the skew form on the frequency space with an unnormalized cycle basis. The length product is square by even multiplicity. For a primitive eighth root, primes $3\bmod4$ admitting a square root of two must have even valuation in $(m-4)^2-8$. This excludes $4^{10}$ at order 40 via the prime seven.
+
+### 12.1126. Infinite arithmetic exclusions and two more single-axis cases (2027-01-01)
+
+[Cycle norms §§3–4](cycle-norms.md). [PROOF, provisional hand proof] For $m>4$ congruent to four modulo eight, even relative lengths force frequency $\mathrm i$ of multiplicity two modulo four. Thus $m-2$ is a sum of two rational squares. This excludes two directions throughout $m\equiv44\bmod72$. At $44,68$ every remaining odd maximum length would be a prime power whose prime does not divide the order. Consequently even one odd cover is impossible at those two orders.
+
+### 12.1127. Order forty excluded at one orientation (2027-01-01)
+
+[Order forty](order-forty.md). [COMPUTER-ASSISTED, provisional] After §12.1125 the only possible non-involution pairs have relative type $5^8$ or $6^6 2^2$. The [exact checker](code/check_codex_forty.py) tested 7,060 and 8,544 normalized completions respectively. Every board had a position with no possible further disjoint odd matching through it, in 5,204,354 final search nodes. Together with §§12.1118 and 1126 this leaves only $4,8,16,32$ below $n=192$ for a full Latin two-colouring with mean real sign rank at most $n/4$ and no monochromatic four-set on at most seven letters. All four are attained. No unrestricted BES inference.
+
+### 12.1128. Power law at positive inverse agreement (2027-01-01)
+
+[Inverse agreement §4](inverse-agreement.md). [PROOF, provisional hand proof] At limiting inverse agreement $\delta>0$ the product with the opposite overall sign has limiting order $5\le L\le 1/\delta$. The two exceptional columns at a typical returning row lie in the same bounded cycle and their forward separation is between three and the cycle length minus two. Above $1/8$ only $L=5,6$ remain. The local exclusions were checked as part of §12.1124. The [same script](code/check_codex_flat_words.py) includes 2,557 small joint-orbit checks for §12.1122.
+
+### 12.1129. Three products at the actual entry (2027-01-01)
+
+[Three Gram matrices §§1–6](three-gram.md). [PROOF, provisional hand proof] Full Latin two-colouring. At $p=(x,y,z)$ of sign $a$, write $w_i$ for the number of opposite double crosses minus same double crosses against another same-sign arm at $i$. Then $(gh^\top)_{xy}+a d_z=2(1-w_X-w_Y+w_Z)$ with the original line sums. Pair this with the Gram differences on all three parts. For $Q$ the ordered distinct same-hit count divided by $n^2$, $\mathcal E=\sum_F\|FF^\top\|_F^2/n^3\le11.5(3+2Q)$. Thus even $N=O(n^2)$ gives linear real ranks and $O(n^{3/4})$ operator norms with no rank input. At $N=o(n^2)$, if the two kinds of opposite-count multiplicities are both diffuse, the boards are near Hadamard and opposite comparisons have subquadratic total.
+
+### 12.1130. Separating concentrations gives a four bound per board (2027-01-01)
+
+**Correction.** See §12.1145 for the exceptional-letter estimate. Use the revised joint argument in [§9](three-gram.md) for the stated rates.
+
+[Three Gram matrices §§7–9](three-gram.md). [PROOF, provisional hand proof] Put $S=\sum d_x^2/n^2$ over all parts, $T=\sum u_i(p)^2/n^3$ for the opposite counts, $H_i$ their mass at incidences with $u_i\ge n^{5/6}$ divided by $n^2$. Then $\mathcal E+3S+4T\le12+O(Q+n^{-1/6})$ and individually $\mathcal E_f+S+2H_Z\le4+O(Q+n^{-1/6})$. Large incidences are counted twice up to the allowed error but have negligible Gram-difference cost by the individual row bound. Pairing the row and column estimates for $f$ cancels the slack at large incidences of the two remaining pivots. A fixed positive violation forces $\Omega(n^2)$ actual monochromatic four-sets using at most seven letters. No assumption on short returns or ordinary ranks.
+
+### 12.1131. Quartets under a harmonic fourth-moment condition (2027-01-01)
+
+[Energy quartets](energy-quartets.md). [PROOF, provisional hand proof] For $N=o(n^2)$ and $\mathcal E\to12$, nearly full opposite pair multiplicities give partial involutions negating one incident row and preserving the other. The total incidence at exceptional letters is negligible by counting distance-two pairs without degree assumptions. The two involutions yield four-cycles. Actual mate uniqueness reconstructs common eight-entry cells for both colours, with three near-Hadamard boards and erased tests. This uses only the harmonic mean of $\|F\|_F^4/\|FF^\top\|_F^2$ at most $n/4+o(n)$. We make no assertion controlling the number of tiny nonzero singular values.
+
+### 12.1132. A single extremal board forces the two endpoint partitions (2027-01-01)
+
+[One-board quartets §§1–4](one-board-quartets.md). [PROOF, provisional hand proof] Assume only $N=o(n^2)$ and $\mathcal E_f\to4$. A $Z$ comparison of the opposite kind typically negates both rows and columns. Simultaneous near agreement on two boards costs linearly many genuine hits. This bounds all incidences of small exceptional sets, including near-parallel pairs between boards. The almost perfect opposite pairing at $Z$ cancels the products at good letters. Equality then rules out large incidence concentration at $X,Y$ too. Nearly equal row pairs at $Y$ and column pairs at $X$ recover the two endpoint quartet partitions, with almost full fourfold lists.
+
+### 12.1133. The other end and the third partition (2027-01-01)
+
+[One-board quartets §§5–8](one-board-quartets.md). [PROOF, provisional hand proof] At a $Y$ mate comparison the sign relation on almost all rows selected by that column extends to near opposition of the two whole $g$ columns. A rare symbol pair would have product nearly a signed $f$ column. A second column and the two real $Z$ comparisons then give linearly many equal-cross answers on that same rare pair, impossible in aggregate. The four symbols at a fixed two-by-two subarray have a unique four-set by these near oppositions and exclusion of approximate twins. The three partitions recover eight-entry cells with $f=rsA_{ij}$, $g=upB_{ik}(r,q)$, $h=vqC_{jk}(s,p)$. For each $k$ one of the two last dependencies is absent. This gives exact erased transport on $A$.
+
+### 12.1134. A complete reduction and the finite third-board obstruction (2027-01-01)
+
+[Two-board reduction](two-board-reduction.md). [PROOF, provisional hand proof] In a complete lift of §12.1133, comparing one rigid symbol with another symbol, the signed closing product forces even length and removes a row dependence. Majority then gives a second ordinary board. The return assumption for the incomplete argument is removed in §12.1135. Full lifts on binary bases of order $2,4,8$ realize energies $(4,2,4)$ with $N=0$ via a linear twist. This precludes the analogous finite conclusion for three boards.
+
+### 12.1135. Two fixed boards without any return hypothesis (2027-01-01)
+
+[Majority board §§1–5](majority-board.md). [PROOF, provisional hand proof] From $N=o(n^2)$ and $\mathcal E_f\to4$ alone, $\max(\mathcal E_g,\mathcal E_h)\to4$ and $\min(\mathcal E_g,\mathcal E_h)\ge2-o(1)$. Two ordinary boards have exact erased transport and every closed relative cycle is even on the retained quotients. The common majority mask would be predicted by a rank-one sign board or its product with $A$, but each predictor fails on its own list. Factor agreement makes these failures incompatible across linearly many disjoint lists. A finite two-sign test costs $512(\sqrt{2\epsilon+e}+\Delta)$, with the square-root order needed for abstract failed comparisons. [Integer checks](code/check_codex_majority_board.py) include 21,786 local laws, 273 swaps and 87,380 predictor distances.
+
+### 12.1136. Two spectral levels on the remaining board (2027-01-01)
+
+[Last board](last-board.md). [PROOF, provisional hand proof] The normalized remaining Gram has eigenvalues $2(1\pm a_n)$ each $m$ times and $n-2m$ zeros up to mean squared error $o(1)$, $0\le a_n\le1$. Truncate the high singular values before intertwining the two quartet Grams. For $\liminf a_n>0$ the dependence reduces to the product of two signs on complementary near-orthogonal signed supports. Finite twists give intermediate values. The [common integer checker](code/check_codex_three_gram.py) for §§12.1129–1136 passed 864 tables including 11 linear twists and 19 subset examples, 139,182 identities each for entries and Gram differences, 33,316 signed support Gram entries and 65,536 erased bijections. These are local tests only. We have no unbounded construction, exclusion of the partial quotient, or unrestricted BES deduction.
+
+### 12.1137. Fourier projections at the actual cycle lengths (2027-01-01)
+
+[Cycle projections §§1–4](cycle-projections.md). [PROOF, provisional hand proof] The relative row permutation gives a cyclic sequence with one sign change exactly per true or opposite double cross. Use a host quadratic form testing projected row differences on harmonics up to $2r-2$ of each cycle, with the global constant removed. A fixed gap below $1/4$ at $r\to\infty$, $r\le n$, gives $\Omega(n^2 r)$ monochromatic four-sets using at most seven letters in every full Latin two-colouring. At degree one alone a fixed gap below $(4-\sqrt{15})/32$ suffices for $\Omega(n^2)$, by the zero-or-two-change argument. No host gap assumed universal.
+
+### 12.1138. Macroscopic cycles and a further rank obstruction (2027-01-01)
+
+[Cycle projections §§5–7](cycle-projections.md). [PROOF, provisional hand proof] At $N=o(n^2)$ if almost all row pairs have a relative cycle longer than $(3/4+\epsilon)n$, almost all have exactly two changes, $S=o(1)$ and $\|L_X\|_F^2=o(n^3)$. For cross products above $\rho n$ in absolute value with $\rho>1/\sqrt2$, use the small independence number on every neighbourhood in two auxiliary graphs with $o(n)$ edges. Reciprocal-degree weighting controls all incidence at exceptional letters. The two incident energies are at most $(8-\sqrt2)/(3-1/\sqrt2)+o(1)$. Two such long-cycle axes give $2+1/\sqrt2+o(1)$ on all three. [Finite checks](code/check_codex_cycle_projections.py) cover 104,968 cyclic words, 156 tables and 1,190 numerical kernel tests.
+
+### 12.1139. Entry parity and signed positive rectangles (2027-01-01)
+
+[Matching defects §§1–3](matching-defects.md). [PROOF, provisional hand proof] For full Latin two-colourings $(-1)^{\sum_i(u_i+q_i)(p)}=(-1)^{1-n}\lambda_x\lambda_y\lambda_z a_p^n$, with $\lambda$ the products along the lines. When $B+Q=o(1)$ odd orders therefore give an approximate product of three balanced vertex signs, even orders an approximate binary quotient or three near constants. With columns ordered by the actual matching, $A$ the sign board and $D$ the matched diagonal, $E=(AD+DA^\top)/2-I$ records all positive-product rectangles. Its row sum is $w_Y-w_X-w_Z$. At the joint zero $E$ has zero row sums, bipartite support, and norm at most $\sqrt n-1$.
+
+### 12.1140. Opposite frequencies and a parity of matching permutations (2027-01-01)
+
+[Matching defects §§4–5](matching-defects.md). [PROOF, provisional hand proof] In this exact regime the matching permutation at $z$ has sign $\lambda_z\operatorname{sgn}(\det f)$ and all relative permutations are even at $n>2$. A positive eigenvalue $\mu$ of $E$ of multiplicity $2s$ requires $((n-1-\mu^2)^2-4\mu^2)^s$ square already in $\mathbb Q(\mu^2)$ by paired Pfaffians. A spectral space of dimension $r$ on $v$ vertices satisfies $nr\le v^2$. If nonempty support has maximum degree two, its cycles have odd half-lengths, cover at least $2n/3$ vertices, and have constant biases separately on each side.
+
+### 12.1141. Joint-zero classification below sixteen (2027-01-01)
+
+[Clean orders](clean-orders.md). [COMPUTER-ASSISTED, provisional] The orders below sixteen admitting $B=Q=0$ are exactly $1,2,4,8$. In particular two ordinary Hadamard sign boards in one common colouring at order twelve force a monochromatic four-set. At order eight a six-cycle really occurs, and a nonempty case has seven exceptional lists on each of the three axes. [C++ enumeration](code/check_codex_clean_twelve.cpp) checks the 72 normalized completions at twelve and all 39,916,800 permutations fixing the distinguished match. There are nine nonempty representatives and 2,664 restored switch trials. [Direct completion test](code/check_codex_clean_switches.py) shares the first representatives but rebuilds the remaining lists, again rejecting all trials. Neither the general two-colouring at twelve nor the unrestricted BES problem follows.
+
+### 12.1142. A single cycle on any matched Hadamard board (2027-01-01)
+
+[Single cycle §§1–4](single-cycle-defect.md). [PROOF with finite calculations, provisional] If a permutation on a Hadamard board has a positive-product graph consisting of one cycle and isolates then its order is eight or twelve, even without any other lists. In the zero-sum normalization the two squared skew coefficients on a frequency plane have sum $2l+1-\alpha$ and product $\alpha$ where the cycle has length $2l$ and $\alpha=2-2\cos(2\pi j/l)$. Their first sequence has sum $l(l-1)$ and product at most $l^2$. A logarithmic minorant contradicts this for $l\ge169$, leaving 26 modular nonsquare checks after the preliminary tests. With twisted frequencies the determinant bound is four and the finite exclusion uses 249 even half-lengths.
+
+### 12.1143. Multiplicity four at logarithmic degree (2027-01-01)
+
+[Matching defects §6](matching-defects.md). [PROOF, provisional hand proof] Suppose $\mu^2$ has degree $d$ and conjugates at most $b^2$ for a nonzero defect eigenvalue at the joint zero. For $n>(256(1+b)^4)^d$ the multiplicity of $\mu$ is divisible by four. Expand the square root of the conjugate product at infinity by an integral series and separate the polynomial truncation by the simple largest root. For degree-two supports all cycle lengths occur evenly if every half-length is below $\log_{144} n$.
+
+### 12.1144. Cleaning odd rectangles by deleting letters (2027-01-01)
+
+[Rectangle cover](rectangle-cover.md). [PROOF, provisional hand proof] For any sign board let $p$ count ordered positive matched rectangles at one orientation, $p_z$ the pivot counts, $r,c$ the absolute off-diagonal Gram row sums of the two sides. A positive comparison on $(i,y,z),(t,v,z)$ gives $n\le p_z+(r_i+c_y)/2+\min(r_t,c_v)$ by the exact commutator. Since $\sum r,\sum c\le p$, a fractional cover costs at most $2p/n$ and deleting at most $9p/n$ letters gives exact oddness with the original cross signs. Every surviving pair of lists has alternating paths of length $O(\sqrt n)$. The [joint checker](code/check_codex_matching_defects.py) tests 13,091 entry parities, 78,546 row sums, 238,800 ordered cover inequalities and the integer exclusions in §12.1142. A small monochromatic count alone does not give $p=o(n^2)$.
+
+### 12.1145. Repair of the exceptional-letter estimate (2027-01-01)
+
+[Three Gram matrices §§7–9](three-gram.md). [CORRECTION, provisional hand proof] The [Round 8 audit](audits/codex/round8-gram.md) correctly points out that the line estimate at exceptional $x$ does not pay for small comparisons on the other two matchings. The separate middle bound of (10) now costs $O(Q+n^{-1/12})$. For (11) keep the mixed term $4W_X$. Reserve fraction $3|d_x|/n$ at starts with $\lambda|d_x|\le u_i<\lambda n$, $i\ne X$, $\lambda=n^{-1/6}$ and $\lambda<|d_x|/n\le1/3$. The starting incidence weights sum to $O(n/\lambda)$ before counting partners. Weighted row Cauchy therefore saves $6W_X$ in (12) up to $O(Q+\lambda)$. This preserves the rates of (9) and (11), including the asymptotic equality deductions in §12.1130.
+
+### 12.1146. The occupied first arm and a fourfold gain (2027-01-01)
+
+[Common answers §§1–3](word-mass-witness.md). [PROOF, provisional hand proof verifying the Round 8 result] At a shared pin first dominate by the independent query law, then interchange columns in the ordered failure $(1,0)$. This gives the factor four of [Round 8 D §2](literature/round8/04-actual-witnesses.md) in the entropy charge of letter witness. At positive density, $r_X\to\infty$ and $H_*\to0$, $\liminf p\eta\log_2 r_X/M^3\ge1$. With $K=o(n)$ a fixed gap below one gives $\Omega(n^3/r_Y)$ actual four-sets using at most seven letters. At the stated half-density limits the necessary coefficient for vanishing hit mass is $2^{-21}$, replacing $2^{-23}$. The information version with $w=\min(1,cnP_X)$ gives $\liminf cp\eta I/((\mathbb E_{P_X} w)^3 M^3)\ge1$ for $I\to\infty$.
+
+### 12.1147. An information criterion without thinning rows (2027-01-01)
+
+[Common answers §§4–6](word-mass-witness.md). [PROOF, provisional hand proof] Weight the entire retained square on answer cell $C$ by $P_X(C)/U(C)$. For single-draw mass $\rho$ at that prefix the weighted square has mass at least $\rho^3/(M(p-M+\rho))$. The chain rule for the relative entropy of the answer laws changes the budget at cost $O(\sqrt{l\log(1/M)})$. Thus at density bounded below, $I=I_P(X;S)\to\infty$, $H_*\to0$, we need $p\eta I/M^3\ge2\int_0^1 t^2/(1-M/p+tM/p)\,dt-o(1)\ge2/3+M/(6p)-o(1)$. No row regularity and no general upper bound on this product. The [finite check](code/check_codex_word_mass.py) covers 925 partial tables and includes 482 thinned tests with strictly positive net charge.
+
+### 12.1148. Fragmented relative cycles and the zero-mode test (2027-01-01)
+
+[Harmonic balance §§1–2,5](harmonic-balance.md). [PROOF, provisional hand proof] The six-slot test of [Round 8 C §3](literature/round8/03-signed-structure.md) also controls fragmented pairs. At $N=o(n^2)$, $\Lambda_0(W)\ge z_W/4+\mathbb E W1_{s_{xt}=2}(1-l_{xt})/9-o(1)$ where $l_{xt}$ is the longest relative cycle fraction. Hence $\Lambda_0(1)=o(1)$ forces a cycle of length $(1-o(1))n$ on almost all pairs, $S=o(1)$, $\|L_X\|_F^2=o(n^3)$ and the energy consequences of §12.1138.
+
+### 12.1149. Paying for both signs of the first harmonic (2027-01-01)
+
+[Harmonic balance §§1–5](harmonic-balance.md). [PROOF, provisional hand proof] At $N=o(n^2)$ a pair with two changes has limiting projected square at least $41/400$ outside negligible mass. Charge inactive columns at density at most $2/3$ nearest the two sign centres, then use the global balance to pay for any mean on the changing cycle. Each pair with zero changes pays at least $1/4-o(1)$, absorbing the deficit from the pairs with four or more. Thus the same $41/400$ is necessary for $\Lambda_1(1)$ on every row part. If $\Lambda_0(1)=o(1)$ even the first sine and cosine on a longest cycle require host number at least $8(1-(2/3)\sin(3\pi/8))^2/\pi^2-o(1)$. The [checker](code/check_codex_harmonic_balance.py) verifies the three supporting planes by rational intervals and the six-slot rule on 349,520 words. There is no general upper estimate on the host number.
+
+### 12.1150. Screening one draw at the half-density limit (2027-01-01)
+
+[Common answers §§7–8](word-mass-witness.md). [PROOF, provisional hand proof] Under $\Delta+S_0=o(1)$ on the raw page laws, $\liminf\eta I\ge 2^{-21}C_*$ with $C_*>2.814$ on each ordered pair of axes. Screen the first draw only, charging its actual positive cross to $S_0(Y)$. If a fraction $t$ of the pin mass passes, use $t^2$ up to $1-1/\sqrt2$ and the tangent thereafter as a lower bound for positive predictions in units of the original square. Bounded $I$ instead implies $\eta\to 2^{-17}$ by the positive semidefinite query Gram and $I\ge1-o(1)$ by the single shift. [Finite checks](code/check_codex_word_mass.py) cover 58,904 mass splits and 2,148 positive charges. This refinement requires the raw one-shift hypothesis. The small-hit criterion without that assumption remains §12.1146–1147.
+
+### 12.1151. An ordered row overlay at bounded information (2027-01-01)
+
+[Negative capacity §§1–3](negative-capacity.md). [PROOF, provisional hand proof] For a row pair the minus frequency at a pivot equals its codegree minus $T_0+T_0^\top$ plus the plus frequency. The same two subtracted terms occur on the other pivot. At half and $N=o(n^3)$ bounded information in the page law forces $S_0(X)/m_X\to1/8$. Under $\Delta+S_0=o(1)$ both minus fractions tend to $1/4$ on typical page pairs, giving (6) including the entropy cost of restrictions. The two-input conclusion at the inverse Frobenius scale builds on [signature slices §6](ramsey/signature-slices.md).
+
+### 12.1152. Disjoint use of the same missing crosses (2027-01-01)
+
+[Negative capacity §4](negative-capacity.md). [PROOF, provisional hand proof] Assign each ordered minus record to the larger of the two raw transition weights. At half with small shifts and four-corner error, $K=o(n)$ and $N=o(n^3/\min(r_X,r_Y))$, this gives $4\nu_Z\ge(1-o(1))(m_X^2/r_X+m_Y^2/r_Y)$, and an additive entropy version. A fixed relative violation forces actual witnesses on that scale. Small four-corner error remains a hypothesis.
+
+### 12.1153. A trace penalty for shared minus records (2027-01-01)
+
+[Negative returns §§1–4](negative-returns.md). [PROOF, provisional hand proof] Without any four-corner error hypothesis, under $\Delta+S_0=o(1)$, $K=o(n)$ and $N=o(n^3/\min(r_X,r_Y))$, if the two individual ratios $4\nu_Z r_X/m_X^2,4\nu_Z r_Y/m_Y^2$ tend to $1+a^2,1+b^2$ and $4\nu_ZK/m_Y\to c<\infty$, then $(1-ab)_+\le \sqrt c(s+\sqrt{s^2+4(a+b)})/2$, $s=\min(a,b)$. Only the central factor in the return test must stay positive semidefinite. [Finite checks](code/check_codex_negative_capacity.py) include 556 nonzero order discrepancies.
+
+### 12.1154. Joint equality gives sparse spectrum and local tournaments (2027-01-01)
+
+[Negative returns §§5–7](negative-returns.md). [PROOF, provisional hand proof] At the same low actual count and joint individual equality $a=b=0$, allow $\nu_ZK$ unbounded. Both row and column restrictions are close to the same scaled minus mask. The reversal identities and cubic Jensen on the actual matchings force $\operatorname{tr}R^3=o(\operatorname{tr}R^2)$ for both normalized full matrices $R$. At almost every anchor, the minus partners carry a tournament up to negligible errors, cut-close to half. This is a necessary local law.
+
+### 12.1155. One-axis chains after joint equality (2027-01-01)
+
+[Negative returns §§6,8](negative-returns.md). [PROOF, provisional hand proof] In §12.1154 the same-axis shift using $R^l$ tends to $1/8$ for every fixed $l\ge2$ while the one-step shift vanishes. For any fixed finite list of such powers a common small deletion gives $\Omega(n^3/\operatorname{tr}R^{2l})=\omega(n^3/\operatorname{tr}R^2)$ distinct originally missing three-owner targets with both minimum costs exactly $8l+1$ and $\Omega(n^{4l-1})$ injective assignments each. The two axes can both be included.
+
+### 12.1156. An ordered response bound on actual matching images (2027-01-01)
+
+[Projected negatives §§1–3](projected-negatives.md). [PROOF, provisional hand proof] For a row Gram $A$ from a mixture, use $S$ and $e$ for success with $A$ and $A^2$. Inequality (1) controls the overlap at a physical record against any column query matrix of bounded sums. The two ordered answers differ in mass by a difference of conditional degrees. The opposite answer is charged to the square with the common pivot retained. Applying the inequality to the matching image of $A$ itself gives the trimmed squared-sum bound (3). [Checks](code/check_codex_projected_negatives.py) include 6,192 tests.
+
+### 12.1157. A diverging minus budget from one source (2027-01-01)
+
+[Projected negatives §§4–5](projected-negatives.md). [PROOF, provisional hand proof] If the transported single shift and the original single shift tend to zero at half with vanishing line errors then $1\ll \nu_Z r_X(e+\sqrt{S+w_X})$. In particular $\nu_Z r_X\to\infty$ when the ordinary square also has vanishing success. A bounded budget instead gives $\Omega(n^3/\operatorname{tr}A^4)$ three-owner targets at cost seventeen for $r_X=o(n)$. This comparison does not require the other raw page law.
+
+### 12.1158. Conditional pivot information and raw atom tails (2027-01-01)
+
+[Matching information §§1–4](matching-information.md). [PROOF, provisional hand proof] The likelihood ratio given the projected pair is the raw weight divided by its pivot average. The lower tail (1) gives a mutual-information drop at least $\log_2(1/\delta)-O(1/m)$, $\delta=\min(1,e+\sqrt{S+w_X})$, with the common-fraction biased input. The original input obeys the fixed-path tail bound (3), giving $r\nu\prod\delta_j\gg_l1$ for small single-shift and line errors. The use of both laws is explicit.
+
+### 12.1159. A growing path of matching comparisons (2027-01-01)
+
+[Matching depth §§1–5](matching-depth.md). [PROOF, provisional hand proof] For a prescribed path with $l\le L\to\infty$, test only one-coordinate changes by its comparisons and their same-axis squares as specified in (1). When $w+K/n+\sqrt{rU_l^{\rm path}/n^3}\le2^{-L}$, typical input pairs satisfy $\log_2(n A)\ge\log_2(1/\nu)+lL/2-l(l-1)/4-O((l+1)\log L)$. State renormalization retains a nonnegative Gram factorization and costs at most $2+o(1)$ per step on both norm and trace. The path restriction matters in view of §12.1160.
+
+### 12.1160. A second coordinate using only one source part (2027-01-01)
+
+[One source §§1–6](one-source-nineteen.md). [PROOF, provisional hand proof] At $r_X=o(n)$ the short triangles density margin gives $U_{19}\gg n^3/r_X$, and the separate computer-assisted cyclic rows input gives $U_{21}\gg n^3/r_X$ at $\liminf d>620/1551$. At vanishing line errors from half and $U_{17}=o(n^3/r_X)$ one gets $\omega(n^3/r_X)$ originally missing three-owner targets of minimum word cost nineteen in the original table. Use (4) on the transported side. A single small deletion protects both minima with $\Omega(n^8)$ ordered injective derivations per target. [Checks](code/check_codex_matching_depth.py) include the 33-vertex template. See the [guide](negative-guide.md) for all assumptions. The fourth entry is not obtained from these targets.
+
+### 12.1161. Matching lengths and a single pivot (2027-01-01)
+
+[Pivot loads §§1–5](pivot-loads.md). [PROOF, provisional hand proof] For partial Latin tables of order $n$ and an arbitrary row partition with $K$ classes, conditional positive excess above half at individual columns has mean $O(e^{-c\sqrt h})$ with $h=(\log^*(n^3/Q_Z)-\log^*K)_+$. Only the designated pivot count is used, including repeats. Normalize the paired list by its own length and remove the children whose matching load more than doubles. This costs a bounded number of refinements per phase at comparable column scale. Equation (10) controls the total column loss through the restarts. There is no density hypothesis.
+
+### 12.1162. Two endpoint caps for a hidden label (2027-01-01)
+
+[Fractional pivots §§1–4](fractional-pivots.md). [PROOF, provisional hand proof] The same positive excess $H>0$ for an arbitrary coupling over the label gives $\log^*(1/q)\le\log^*\max(K,J)+O(1+\log(2/H)\log(2L/H))$ with the two marginal caps $L,J$ as specified there. One may change the label reference measure. Repeated samples and their weights must still be accounted for in physical applications. [Finite checks](code/check_codex_pivot_loads.py) include 130 fractional and 170 partial Latin laws.
+
+### 12.1163. Testing the cross at each actual matching (2027-01-01)
+
+[Matching trace tests §§1–4](matching-trace-tests.md). [PROOF, provisional hand proof] Real coefficient matrices with mean trace norm at most $R$ and total absolute load at each tested position at most one give sign error $\le 2(1/2-d)_++O(e^{-c\sqrt h})$ in $n^2$ units at $h=(\log^*(n^3/Q_Z)-\log^*R)_+$. The upper bound for nonnegative tests drops the deficit. This controls ordered tournament samples in product lists, including anchor masks, under both projection bounds. A mixed two-step forward test has squared-sum control but even positive semidefinite transitions can give linear reverse load.
+
+### 12.1164. Four row answers on the original entries (2027-01-01)
+
+[Matching answers §§1–3](matching-answers.md). [PROOF, provisional hand proof] Under the one-pivot gap and half density, the first answer is balanced separately on both outcomes of the second, in absolute mean. A positive semidefinite row transition of mass $m$ thus gives $11$ mass at least $m/8-o(1)$. Two pivots give all four weights. In particular at one pivot a gap over the raw page trace $K$ gives $U_9\gg n^3/\operatorname{tr}A^2$, and a gap over $\operatorname{tr}A^2$ gives $U_{17}\gg n^3/\operatorname{tr}A^4$. Only missing targets with all three owners are counted.
+
+### 12.1165. Fixed lengths with two uniform hole marginals (2027-01-01)
+
+[Fixed-length owners §§1–6](fixed-length-owners.md). [PROOF, provisional hand proof] Under the two-pivot gap at half one law on missing targets with three owners has the three individual owner laws and two tip hole laws arbitrarily close to uniform on their respective sets. Its atoms are $O_\epsilon(\max(1,\operatorname{tr}A^{2j})/n^3)$ with row cost $8j$ for $j=1,2$. The remaining tip being occupied on positive mass forces many actual four-sets. There are separate integer matchings. The simultaneous five-role conclusion uses the local paired-rounding lemma conditionally. [Finite checks](code/check_codex_matching_answers.py) include 39,760 hole projections.
+
+### 12.1166. Symbol-preserving assignments in fixed colours (2027-01-01)
+
+[Fixed-length replacements §§1–6](fixed-length-replacements.md). [PROOF, provisional hand proof] For disjoint marks in $T$, if $\log^*(n^3/Q_Z(T))-\log^*R\to\infty$ with $R$ the maximum marked trace in (1), match all but $o(n^2)$ marked entries to distinct original holes. The row changes cost eight or sixteen within each respective mark, preserving the symbol in that mark. No density floor or other pivot is needed. Use a single posterior from conditionally independent mark keys, then one off-matching trace test of the actual symbol in each Hall cut. [Checks](code/check_codex_seven_transfer.py) cover 36,864 cuts. Two arms alone do not ensure the third.
+
+### 12.1167. Testing the two ends of a punctured cube (2027-01-01)
+
+[Seven-slot transfer §§1–2](seven-slot-transfer.md). [PROOF, provisional hand proof] The seven-slot count with all three owners differs in $n^5$ units from $d^2\mathbb E_D(\sum_s\lambda_D(s))^2$ by at most $K^{3/4}(\|F-d\|_\Box+\|G-d\|_\Box)$. The diagonal term is at least $d^{10}$. After Cauchy on the closed page, the two open paths give $CC^\top C$ with squared Hilbert-Schmidt norm at most $K$. Their common arbitrary endpoint test survives. [Checks](code/check_codex_seven_transfer.py) include 432 signed tests and rotation on 18,772 targets.
+
+### 12.1168. Seven-slot supply at unbounded word multiplicity (2027-01-01)
+
+[Seven-slot transfer §§3–6](seven-slot-transfer.md). [PROOF, provisional hand proof] At fixed positive density, (4) gives mass $\ge1/M$ using all three owners with $\log^*M\le\log^*\max(2,K)+O_\delta(1+\mathcal I_+)$ in terms of the page entropy, hence $O_\delta(1+\log(2+K))$. Use the actual owner of the closing pair to project the first page and trim high conditional loads on the second. In particular at $\log(2+K)=o(\log^* n)$ there are at least $n^{3-o(1)}$ originally missing three-owner targets at cost at most seven. No tetrahedron removal or group hypothesis enters this deduction.
+
+### 12.1169. Constant lengths at arbitrary positive density (2027-01-01)
+
+[Fixed-length density §§1–5](fixed-length-density.md). [PROOF, provisional hand proof] At fixed positive density and $\log^*n-\log^*\max(2,\operatorname{tr}A^j)\to\infty$, $j=1,2$, at least $n^{3-o(1)}$ originally missing targets have all three owners and at least $n^{4j-1-o(1)}$ injective proofs at word cost $8j+1$. The loss factor has height at most $\log^*\max(2,\operatorname{tr}A^j)+O_\delta(1)$. No four-set hypothesis is used. A common small deletion makes both costs exact on the selected families, including length seven under the separate §12.1168 condition. [Rational checks](code/check_codex_fixed_lengths.py) give all three incidence minima. No fourth old entry follows.
+
+### 12.1170. Three views of the punctured cube (2027-01-01)
+
+[Seven flattenings §§1–3](seven-flattenings.md). [PROOF, provisional hand proof] For seven possibly distinct densities with absolute pair projections at most one and individual absolute cube moments at most $K\ge1$, the normalized output $W$ has Schatten $4/3$ norm at most $K^{3/4}$ in each of the three views. The open path Gram rearranges to the product of three paired operators. Retain the first $k$ left directions on each of two axes to obtain $\|W-W'\|_2\ll K^{3/5}d_3(W-W')^{1/20}$ for unary product discrepancy $d_3$.
+
+### 12.1171. Replacing all seven proof slots (2027-01-01)
+
+[Seven flattenings §§4–7](seven-flattenings.md). [PROOF, provisional hand proof] For input errors at most $D$ in $d_3$ the output costs $O(D\log^3(4/D))$ against unary products without a moment assumption, and $O(K^{3/5}D^{1/20})$ in probability $L^2$. The antipode uses a hexagon and independent signs shared at its three singular indices. The other changes use contraction in the changing label at fixed other labels, even for unit $L^2$ tests. Pair marginals at homogeneous input need only small shadow box errors, with rates in (9)–(10). [Checks](code/check_codex_seven_flattenings.py) include 14,091 Gram entries and 10,240 sign assignments.
+
+### 12.1172. Joint tests on the physical tips of two arms (2027-01-01)
+
+[Seven tip tests](seven-tip-tests.md). [PROOF, provisional hand proof] An arbitrary fixed joint test on both tips survives the two-arm comparison, with error $O(K^{3/4}D^{1/8})$ for each arm change plus the seven-output $L^1$ error. It cannot depend on the pivot. At half and $K\gamma+K^{3/2}\epsilon=o(1)$ in (5), uniform qualified seven-slot proofs have all three owner marginals asymptotically uniform. Each tip pair reads the actual hole mask times the predicted density (6). If also $K^{12}d_3(n1_T-d)=o(1)$ all three hole marginals approach uniform simultaneously. A weighted three-set example shows why projection means alone do not suffice in the model.
+
+### 12.1173. A relative estimate for arbitrary Latin quotients (2027-01-01)
+
+[Seven fibres §§1–3](seven-fibres.md). [PROOF, provisional hand proof] At base size $m$, $R=\max(1,\mathcal N_T/(mn^4))$, mean within-cell unary discrepancy $\varepsilon$, the distance between $G_7/(mn^2)$ and the base prediction on any partial Latin mask of name triples is $O(R^{3/5}\varepsilon^{1/20})$ in the absolute mean (1). Compress the full operator to the mask. Each normalized block on a single row fibre retains its matrix scaling, so a common list of singular vectors can be used across the different cells of a row. The same proof permits arbitrary fixed colour words with the corresponding errors. [Checks](code/check_codex_seven_fibres.py) include 149,261 prescribed-slot encodings and 6,433 lifted assignments.
+
+### 12.1174. Six marginals on group lifts at the scale of a fibre (2027-01-01)
+
+[Seven fibres §4](seven-fibres.md). [PROOF, provisional hand proof] At mean absolute density error $o(1)$ from half, $h=n/m\to\infty$, $R^{12}\varepsilon=o(1)$ and $\sum_e N(T_e)=o(m^2h^3)$, an arbitrary group base has $(1/8+o(1))n^3/m$ missing targets with $(2^{-7}+o(1))mn^2$ injective proofs each. Their three individual owner laws and all three tip hole laws approach uniform for one common choice of targets or proofs. Opposite pairs use the actual cell, not a resampling of the pivot. The conditions concern which seven-slot targets are present, without proving a fourth old position.
+
+### 12.1175. Shared fibre tests and an actual-hit alternative (2027-01-01)
+
+[Seven fibres §§5–8](seven-fibres.md). [PROOF, provisional hand proof] Replace $\varepsilon$ by one shared centered row error and the three mean local shadow cuts, by the three shared errors alone, or by just two shared errors and degree error on the third part. Under the local half and bounded relative moment assumptions of (7), with two shared errors tending to zero, a fixed defect on the left of (1) forces $\Omega(n^3/m)$ true four-sets separately at each of those two pivots. A single shared error plus the other two supplied cuts gives the prescribed pivot under the same defect. The latter is not known to be forced. Permuted binary cells separate the two kinds of tests at bounded $R$. [Checks](code/check_codex_seven_shared.py) include 26,624 compatible words, 1,542 square contractions and 480 bounded queries.
+
+### 12.1176. Global half density for the two specified pivot tests (2027-01-01)
+
+[Seven fibres §9](seven-fibres.md). [PROOF, provisional hand proof] The local half-density assumption in the two-axis actual witness criterion can be replaced by global $d\ge1/2-o(1)$ on an arbitrary partial Latin quotient. Use (13) with the minimum of the two proper pivot counts and their exact repeated-arm price $d/h$. At $R=O(1)$, $h\to\infty$ and $\omega_X+\omega_Y=o(1)$ a fixed discrepancy from the half-density seven-slot prediction gives $\Omega(n^3/m)$ actual four-sets separately at each pivot. This includes arbitrary finite group bases, with prediction $2^{-7}$ on legal triples. [Checks](code/check_codex_seven_shared.py) include 5,760 box tests and 768 repeat identities. A source of such discrepancy in the low-count regime is still needed.
+
+### 12.1177. The two polar factors on one actual pivot (2027-01-01)
+
+[Polar pivots](polar-pivots.md). [PROOF, provisional hand proof] The symmetric-part identity (3) compares the crossed move to the ordinary paired move, including a trace lower bound on every label. At half with cut-small shadow errors and few actual hits, the normalized nuclear norm $u$ and the distinct-pair operator norm $\gamma$ must satisfy $1/4\le u^2/2+\gamma(1-u^2)+o(1)$. The singular energy beyond $\sqrt n\,\sigma=2u$ in the squared excess sense is at most $(4\gamma+o(1))^2$. No unconditional smallness of $\gamma$ is used.
+
+### 12.1178. Singular energy on opposite physical boards (2027-01-01)
+
+[Polar scales](polar-scales.md). [PROOF, provisional hand proof] A common random offset on the logarithmic singular-value axis loses $O(1/W)$ in the sum of squared residuals at width $W$. Apply to both directions of the same physical pair of arms. Under the local cut and low-count hypotheses, opposite boards couple their squared singular weights up to bounded multiplicative factors at each fixed loss. For groups this extends to conditionally independent boards with the same abelianized difference. On one table at bounded fourth moment only boundedly many intervals are needed independently of the allowed loss.
+
+### 12.1179. Testing a common matrix list at a vertex fibre (2027-01-01)
+
+[Polar fibres](polar-fibres.md). [PROOF, provisional hand proof] The two tests (1) use the polar factor in one cell and the paired operator in another sharing one input name. At low count, a fixed deficit in mean sign rank below $h/2$ forces both tests positive. At bounded local moment this forces positive squared off-diagonal overlaps of the lists in both orientations. The singular tail in (3) uses the nuclear norm on the opposite board. Fixed violations imply cubic actual counts under the cuts, or $\Omega(n^3/m)$ at global near-half density without the cuts.
+
+### 12.1180. A fourth-moment price for each separated interval (2027-01-01)
+
+[Scale returns](scale-returns.md). [PROOF, provisional hand proof] In balanced group lifts of order $m$ with $k$ conjugacy classes, vanishing mean local cut errors from half and $Q_Z=o(n^3)$ force $K\ge m s_4^2+1/16+k(D_\tau-o(1))/256$. Use the actual ordered rectangle density $s_4$. Each board with two logarithmically separating ranges carrying at least $\tau$ squared singular mass in each pays at least two in the interval cost. Condition first on compatible name words to charge the remaining term at scale $k$ even when $k=o(m)$. No local cube bound. [Checks](code/check_codex_polar.py) include 5,056 mixed tests, 4,635 offset integrals and 120 overlap tests, using floating point for the SVD.
+
+### 12.1181. Centering the four output readings separately (2027-01-01)
+
+[Centered output words](centred-output-words.md). [PROOF, provisional hand proof] The difference of the actual crossing operator from independent outputs in the same fibre has fourth trace exactly the transposed correlation of the fully output-centered rectangle word. On a group base it controls any two bounded physical tests with loss $(V_{\rm tr}/k)^{1/4}$. It alone must pay the entire $1/16+k(D_\tau-o(1))/256$ in §12.1180. Two unconditioned steps give (6) on arbitrary Latin bases.
+
+### 12.1182. A coefficient for arbitrary Latin bases (2027-01-01)
+
+[Base compression](base-compression.md). [PROOF, provisional hand proof] Minimize the fourth Schatten power over symmetric signed matrices supported on allowed name steps with fixed sum, optionally capping entries. Pinching to one direction per board preserves a separate diagonal allowance in the actual pivot test. The coefficient is $k$ for groups. At fixed finite cap it is asymptotic to the maximum $m$ exactly for Latin bases close to abelian charts as specified in §3, using rectangle completion. [Integer tests](code/check_codex_centred_outputs.py) include 54 lifts and 108 compressions.
+
+### 12.1183. An actual count from all three centered coordinates (2027-01-01)
+
+[Three centered pivot](three-centred-pivot.md). [PROOF, provisional hand proof] At every density (3) bounds the actual ordered hit rate below by a four-shadow model minus two incident operator errors and a fourth-root loss of coefficient at most $1/4$. The new moment uses only the tensor component centered in all three physical coordinates. The separated-interval price survives on this component. [Checks](code/check_codex_three_centred.py) cover 29 tables and 106,041 signed entries, including a positive diagonal allowance at order sixteen.
+
+### 12.1184. Products of nongroup bases and eight independent boxes (2027-01-01)
+
+[Product compression](product-compression.md). [PROOF, provisional hand proof] The uncapped coefficient multiplies and is strictly larger than one on each nontrivial Latin base. It grows on products with unboundedly many bounded nontrivial factors. In any family where it grows, for predetermined partial fillings, uniform ordered pairs of images on the output and eight-wise independence across boxes give actual-to-model comparison on arbitrary bounded cross tests chosen afterwards, at unrestricted fibre size. Delete the self steps and omit two-step returns to the same board before estimating the mean fourth power.
+
+### 12.1185. Three centered steps with a choice of fillings (2027-01-01)
+
+[Three centered steps](three-centred-steps.md) and [guide](polar-guide.md). [PROOF, provisional hand proof] On any partial Latin base randomize only the label axis with uniform ordered two-image marginals. At $m,h\to\infty$ six-wise independence across boxes gives simultaneous comparison on all bounded cross tests and adaptive choices from prescribed menus of size $r$ when $r^6=o(h)$. At $m\to\infty$ and arbitrary $h$, twelve-wise suffices with the two matched fillings fixed. The two-arm model must have positive mass to give actual counts. [Checks](code/check_codex_centred_steps.py) cover 5,250 paths, 5,532 ordered box-set coincidences and 15,016 pairs of permutations. There is no unrestricted adaptive mark or general BES conclusion.
+
+### 12.1186. Six independent affine boxes on a Boolean base (2027-01-01)
+
+[Six affine boxes](six-affine-boxes.md). [PROOF, provisional hand proof] Sample the free columns of the affine matrices first. At a fixed pivot the projected zero-sum flows on up to six vertices have strictly larger total row and column span than their dimension. This gives joint surjectivity of the cycle constraints with high probability. Use the same conditional iid small marginals in the failure branch, then repair singularities locally. The result has exact six-wise independence with uniform ordered pairs of images. The eight sign tests of [pivot obstruction](ramsey/pivot-obstruction.md) separate a 32-colour profile from all seven-tag models. A signed test shows a failure of the independent-pivot computation with arm menus of size $2h$.
+
+### 12.1187. Eight independent boxes and a linear objective on seven vertices (2027-01-01)
+
+[Eight affine boxes](eight-affine-boxes.md). [PROOF, provisional hand proof] Take output $j-i$ but frequency index $i+j$. The dimension inequality holds on all grids involving up to eight boxes by (3), using ordered leading positions. On an odd cyclic base, with high probability some adaptive 242-colouring separates even the convex hull of all seven-tag profiles by (7). The condition inside each box is uniform ordered pairs of images. The previous sufficient twenty-wise hypothesis in [lift profiles §8](lift-profiles.md) thus has a lower bound of nine for the unrestricted growing-size profile problem. A nine-box obstruction to surjectivity is internal to the construction. [Checks](code/check_codex_affine_boxes.py) include 1,278 nonzero flow spaces, 9,284 containing row spaces and 18,000 direct sign evaluations.
+
+### 12.1188. An adaptive count deficit on both colours (2027-01-01)
+
+[Half marks](affine-half-colours.md) and [guide §5](polar-guide.md). [PROOF, provisional hand proof] Uniform affine output permutations with eight-wise independence admit a two-colouring whose centered shadows have vanishing global endpoint cuts even with base weights. On each colour all three independent-pivot calculations give $1/16+o(1)$ but the ordered actual output count is $3/64+o(1)$. The other two counts remain at $1/16+o(1)$. There are $(11/64+o(1))n^3$ unordered monochromatic four-sets using exactly seven physical letters. Independent resampling on precisely the same coloured $XY$ boards restores the output count to $1/16+o(1)$. [Integer checks](code/check_codex_affine_half.py) cover 19,776 descriptions on three explicit base orders, including 824 forced negative products. This two-colour result does not separate every seven-tag model. No conclusion of subcubic counts or failure of BES.
+
+### 12.1189. Three uniform images in the adaptive examples (2027-01-01)
+
+[Binary completion](binary-completion.md). [PROOF, provisional hand proof] The entire flow argument works over the binary field if the tested frequencies have $l$ trailing zeros. Complete the exposed prefix uniformly to a basis when possible, redrawing locally otherwise. This gives uniform affine maps on binary vector spaces with exact ordered triple marginals inside each box, with the six- or eight-box independence unchanged. The two-colour count deficit and the separation from convex mixtures both persist in their respective examples.
+
+### 12.1190. Between four and six uniform images at eight boxes (2027-01-01)
+
+[Image requirements](image-budgets.md) and [guide](polar-guide.md). [PROOF, provisional hand proof] At growing sizes a common randomized axis with six uniform images inside each permutation and independence across any eight boxes gives the universal joint seven-tag profile comparison on all pivots. Three uniform images can fail by §12.1189. This concerns adaptive statistics, with no negative existence inference. For varying axes four uniform images suffice at twelve independent boxes, and two suffice at sixteen with a vanishing mean ordinary octahedron test. The pivot estimate uses cancellation at singleton old letters. A repeated source coordinate uses four-image conjugation of the same derangement on both copies and the product duplications of [duplicated coordinates](ramsey/duplicated-coordinates.md). [Checks](code/check_codex_image_budgets.py) cover 451,584 ordered triple images, 226 conjugation rows, 13,977 words and 300 Gram powers.
+
+### 12.1191. A linear list of approximate sign characters on any Latin table (2027-01-01)
+
+[Sign lists](latin-sign-lists.md). [PROOF, provisional hand proof] For a full Latin table of order $h$ the triples of signs with product $+1$ off a fraction $\delta\le10^{-12}$ of entries have a list of size at most $4h/3$ up to $8\delta$ errors on each part and compatible constant flips. The factor tends to one as $\delta\to0$. Use the three coordinate isometries to increase the number of copies of an approximate character. A smallest failing sublist for a positive operator test admits success at least $3/8$ everywhere, amplified to more than $3/4$ on sixteen copies using pairwise separation, then pulled back. Trace bounds the size. No repair to exact characters is assumed.
+
+### 12.1192. Four moves on two occurrences of the same endpoint name (2027-01-01)
+
+[Endpoint rigidity](endpoint-rigidity.md). [PROOF, provisional hand proof] At the unshuffled pivot of a full lift with PSD base crossed-pair operator, two-image uniformity at the shuffled endpoint and eight independent boxes, vanishing two-colour counts imply the actual negative product equation. On two physical letters of the same unshuffled endpoint name repeat the equation at two distinct output names. A small common partition of ordered pairs drops the dimension of each active Gram to $o(h^4)$, forcing rank-one signs in mean on the individual boards. See §12.1197 for the averaged replacement of this partition requirement.
+
+### 12.1193. An actual two-colour conclusion using two unshuffled pivots (2027-01-01)
+
+[Paired endpoint witnesses](paired-endpoint-witness.md). [PROOF, provisional hand proof] With the hypotheses of §12.1192 at both unshuffled pivots over an abelian base, share one physical output across an actual square at each pivot. Four comparisons on at most three candidate lists exclude the balanced case. The return tie cost is $O(m^{-1/2})$, including groups of exponent four. On a base sign board four independent increments indexed by corners give fifteen uniform tests whose products multiply to one by toggling each corner's own increment. Thus a positive product has probability at least $1/15$. [Checks](code/check_codex_paired_endpoints.py) include 62,015 gluing identities, 1,656 disjoint eight-box samples and 40,314 correlation terms. The single-pivot version below is stronger.
+
+### 12.1194. A relative half cap with actual common pivots (2027-01-01)
+
+[Lift shadow cap](lift-shadow-cap.md). [PROOF, provisional hand proof] For full Latin lifts of a square-recurrent base the uncoloured trilinear comparison with arbitrary base weights alone suffices. At subcubic actual count on the prescribed pivot, for any two global endpoint sets the positive part of the excess over half on their product, computed in each base box then averaged over names, vanishes uniformly. Weakly refine at the common physical pivot after endpoint energy increments. The two arms have the same averaged pivot class, with an independent-tag upper cap from the uncoloured comparison. A dense set of high conditional values would recur on all four base positions.
+
+### 12.1195. From one occupied half to the other at a prescribed endpoint (2027-01-01)
+
+[Half endpoint witnesses](half-endpoint-witness.md). [PROOF, provisional hand proof] A three-coordinate walk shows that the triple with one matched arm and both crosses reduces to a test of the matched board against two private conditional means. Retain the high eigenvalues of their covariances on each endpoint. The eigenvectors are global bounded tests, so §12.1194 eliminates the resulting terms. At density at least $1/2-o(1)$, vanishing actual count implies vanishing complementary count at that same unshuffled pivot. This implication uses two images and eight independent boxes with arbitrary prescribed fillings. [Finite checks](code/check_codex_lift_shadow.py) on 140 lifts include 111,845 squares and 1,527,885 three-coordinate tests.
+
+### 12.1196. A single prescribed pivot via two length-two paths (2027-01-01)
+
+[One endpoint witnesses](one-endpoint-witness.md). [PROOF, provisional hand proof] On full abelian bases one pivot suffices for the strict half bound under §12.1192. Two adjacent squares with the same output pair share a product of row signs. The common pivot sign and the shared row reading propagate the deterministic lists. For step order greater than two, four consistency tests form two paths on six boxes with at most three independent list choices. For order two there are two tests and one choice. This excludes vanishing two-colour count, hence gives the single-mark bound via §12.1195. [Checks](code/check_codex_one_endpoint.py) include 3,078 nonzero starts, 71,120 product identities and 13,824 paths with two readings at the middle box.
+
+### 12.1197. Positive averaged returns and positive agreement suffice (2027-01-01)
+
+[Return criterion §§6–7](return-endpoint.md). [PROOF, provisional hand proof] The partition need only have maximum class size $o(h^2)$ and fixed positive mean return under relative moves on the unshuffled pair. Compress the Gram to each class. Transport the resulting deterministic weights on row pairs through an independent choice of actual pivot, then take the uncoloured matrix average over names. Two-image uniformity and pairwise independence give mean square error $O(1/m+1/h)$ even for testing an adaptive colouring. A positive mean agreement $\alpha$ with group fillings in common coordinates at the tested input suffices by the overlap estimate $\omega\ge\alpha^4$. Thus at an unshuffled pivot there is a strict half gap with cubic exact-seven witnesses in this random class. The output pivot and general BES remain separate. [Checks](code/check_codex_endpoint_return.py) include 511,374 relative pairs and 565,014 transported comparisons.
+
+### 12.1198. Maximal ordinary cubes can have vanishing small-class returns (2027-01-01)
+
+[Return boundary](return-boundary.md) and [guide](endpoint-guide.md). [PROOF, provisional hand proof] Independently scramble the unshuffled input coordinates of cyclic group fillings, then fix them before the output experiment. The average pair operator approaches averaging separately on and off the diagonal in mean operator norm by three independent Grams on dimension $h^2$. Thus every admissible partition has vanishing averaged return, even though each ordinary cube density is one. This shows a limitation of the two sufficient criteria and supplies no low-count mark. The guide collects the prescribed-pivot proof and finite checks.
+
+### 12.1199. A repeated-name comparison without a positive return hypothesis (2027-01-01)
+
+[Eight-box bridge](eight-endpoint-bridge.md). [PROOF, provisional hand proof] Under two uniform images and eight independent boxes at a common randomized output, near satisfaction of the negative four-sign identity (1) on an arbitrary full Latin base forces approximation by rank-one signs separately on its boards. At an incidence with old output pair fixed, discard if many other tag preimages lie in a heavy column of the mean pair Gram. The retained repeated-output trace pays only $O(h^2(\lambda+\theta)+h^{5/3})$ on the deterministic high spectral space. The discarded part is controlled on distinct names by Jensen at the physical target and compression at the source. The absolute-constant half argument for abelian bases keeps the probability quantifiers in §12. [Checks](code/check_codex_eight_bridge.py) include 77,952 lists and 8,472 conditional Jensen tests.
+
+### 12.1200. Joint comparison at both unshuffled pivots on abelian bases (2027-01-01)
+
+[Eight endpoint profiles](eight-endpoint-profiles.md). [PROOF, provisional hand proof] With the same two-image eight-box law on arbitrary prescribed full fillings, both orders growing without relative restriction, the two unshuffled orientations jointly admit the adaptive seven-tag model. Invert the empirical factors above fixed cutoffs to remove the sign hypothesis. Duplicate one input, retaining the very same physical pivot. The surviving joint constant pairs two positive matrices. Conditioning on the two invariant sums leaves a complete product of names, tested by three independent two-step projections. This gives cubic exact-seven witnesses at each prescribed unshuffled pivot for every fixed positive density using the abelian base recurrence. [Checks](code/check_codex_eight_profiles.py) include 74,646 duplicated terms and 6,786 positive-order comparisons. The shuffled pivot remains separate.
+
+### 12.1201. A conditional two-step test and all finite group bases (2027-01-01)
+
+[Two-step bases](two-step-bases.md). [PROOF, provisional hand proof] A mixture of laws of uniform mean at each target suffices if two independent draws conditionally seldom agree and the middle name has vanishing mean predictability given the two ends. All group bases pass by conditioning on a common coset of a growing abelian subgroup. Uniform independent sampling alone can fail on dihedral groups. The criterion extends to arbitrary partial Latin bases, including substitutions of size little-oh of the abelian subgroup order. The base density threshold transfers with any fixed slack by (5), even on intercalates. By §12.737 a strict half gap with cubic exact-seven witnesses holds at each unshuffled pivot over every full group base. No arbitrary positive-density recurrence is assumed on all groups. [Checks](code/check_codex_two_step_bases.py) include 442,480 off-diagonal records.
+
+### 12.1202. Four-step products on arbitrary partial Latin bases (2027-01-01)
+
+[Four-step bases](four-step-bases.md). [PROOF, provisional hand proof] The positive pairing left in §12.1200 can instead be controlled by the averaged squared Hilbert–Schmidt norm $\Xi$ of four centered conjugation channels. Delete repeated first names before taking a square, at cost $4/m$ in operator norm. A surviving path is recovered from its four boxes and the initial state, so distinct paths in a cross term expose a singleton among at most eight boxes. The second moment is at most $\Xi/m$, with $\Xi\le h-2$. Thus $h=o(m)$ needs no name criterion. Affine relabellings on binary additive fillings nearly attain the bound on $\Xi$. [Checks](code/check_codex_four_step_bases.py) include 164,640 simple paths and 15,213,784 off-diagonal path comparisons.
+
+### 12.1203. Old tags restore the original density for partial Latin fillings (2027-01-01)
+
+[Old-tag transfer](old-tag-transfer.md) and [guide](eight-box-guide.md). [PROOF, provisional hand proof] With one shuffled axis per box and the deterministic profile hypotheses on the coupled doubled lift, every adaptive colouring of arbitrary partial Latin fillings admits a joint model by subprobabilities. Reserve the old and new classes in every vertex partition. Conditional on the entire original host and one chosen colouring, the four physical entries are retained at cost $2^{-4}$ in distinct boxes. The order normalization then gives exactly $2^{-7}$, recovered by restricting the seven tags to the old halves. Densities similarly recover $2^{-3}$. Thus §§12.1200–1202 transfer the original thresholds, including the strict half gap over all group bases. This direction alone suffices. [Checks](code/check_codex_old_tags.py) include 34,816 template combinations and 298,635 model assignments. No unrestricted BES inference.

@@ -1,0 +1,8 @@
+9 6 layer 3 attempts 18 families 2
+9 6 layer 4 attempts 52 families 12
+9 6 layer 5 attempts 408 families 82
+9 6 layer 6 attempts 3444 families 1000
+9 6 layer 7 attempts 46323 families 13221
+9 6 layer 8 attempts 109711 families 103446
+9 6 layer 9 attempts 11948 families 1811
+9 6 1811 0 0 954 32791 1032 21 6 1 6

@@ -1,0 +1,40 @@
+# Free tables, short relations and extremal laws
+
+[Local research guide, 2027-01-01. Provisional hand proofs with finite checks.] This covers [attack log §§12.923–942](attack-log.md). For the first three parts of the research plan see [fixed exponents at three pivots](twisted-all-pivots.md). The present work addresses the general partial Latin problem. **BES(7,4) remains open in these notes.**
+
+## 1. The finite diagram
+
+Put one free-group generator on each vertex, with cyclic relators $xyz$ on actual triples. The diagram of [eight relators §1](eight-relators.md) uses the **same direction** on two synchronized lists of four moves. The first is a cycle, and the second is open. It gives a product of eight conjugated cell relators equating two distinct vertices of the same part.
+
+* [Shortest relations](shortest-relations.md) identifies eight as the sharp minimum in arbitrary partial Latin tables. At eight the planar pairing must be the cube with one edge split. In a free table all thirteen vertices of the resulting diagram are distinct. If a global finite minimum exceeds eight it is at least twelve. The corresponding sharp abelian minimum is six.
+* [Eight count](eight-count.md) gives a finite lower bound on the number of ordered injective realizations with a cycle in $E$ and path in $F$. It is $(\eta^4-\sqrt{\nu_E\nu_F}-14/n)n^5$ for normalized overlap $\eta$ of column degrees and ordinary octahedron densities $\nu$. For a single mark of density $\delta$, $\eta^4\ge\delta^8$. This uses elementary Cauchy and physical degeneracy counts.
+* [Eight packing](eight-packing.md) keeps flexible endpoint sets. At a positive density and $\nu=o(1)$ one can spend an arbitrarily small entry fraction on pruning to obtain linearly many rounds of near-perfect endpoint matchings on each axis, all diagrams mutually entry-disjoint. The assumption $\nu=o(1)$ for a fixed positive-density mark at quadratic witness budget uses [ordinary scarcity §1](ordinary-scarcity.md), including the external inverse and the local group-count inputs there. No such input is used for the sharp minimum or the finite inequality.
+
+## 2. A reduction with deliberately imposed relations
+
+[The reduction](rigid-free-tables.md) says that a counterexample sequence, if one exists, can be chosen with positive minimum normalized degree and a trivial pinned group presentation. Every same-part difference has word cost at most 24, or at most 50 after arbitrary negligible entry losses retaining a degree floor. The metric inequality (1) is uniform over all bi-invariant distances. It implies a dimension-independent unweighted additive gap and excludes nonconstant one-separated names at any tolerance below $1/8$ with vanishing errors.
+
+For review, check [eight relators §§2–4](eight-relators.md) first. Permutations on the path columns must be saved until the last step. Condition on the given physical endpoints for the two end tests of the path. One final permutation on the cycle bounds its maximum completions by a factorial tail. Each actual entry costs at most $n^3$ realizations over all endpoint pairs in one diagram.
+
+[Arbitrary predictions](rigid-predictions.md) can be treated on this same sequence. In addition to the old blocks use §6's blocks supported on two half-fibres and two entire opposite fibres. This preserves freeness by forbidding mixed triangles on three distinct axes. Under three-way predictions off negligible error, on subsequences either all three parts have dominant names of fraction tending to one or all names have bounded multiplicity after removing negligible vertices. The input for the blocks is the common-bit exclusion in [extremal names §2](extremal-names.md), proved by a volume comparison. This reduction and the short presentation require no inverse theorem.
+
+These reductions do not preserve a specified extremal density. They show the limitation of trying to force a nontrivial global group chart or a nonconstant sublinear Latin quotient from the mere existence of dense free sequences. The uniform estimate on pairs of generator values concerns the original vertex equations. It does not give the common-label walk test (H) on arbitrary cell arrays.
+
+## 3. Two extremal problems at an unknown positive density
+
+* [Geometric normalization](extremal-names.md) works at any fixed positive weights on the three projected areas. A maximizing free sequence has a single-scale conclusion for diverging predicted fibre sizes, with pair laws close to independent physical products on names. The estimates also control the mean internal density loss. For [universal groups](extremal-presentations.md) the tight branch uses bounded kernel, or just sparse addition in the abelian case.
+* [Diffuse weights](diffuse-extremum.md) give the variational test and the information budget. The positivity equivalence uses concentration of the three log atom sizes at one physical scale. The moment comparison uses the one-sided half cap **after** a simultaneous trimming. There is no claim of equality of the two extremal values.
+* [Gaussian relations](gaussian-relations.md) uses heat smoothing on the real sum-zero plane. The proof includes the joint law and possible singular covariance. At the diffuse extremum, rank $k$ costs $2d_*\le(\sqrt3/2)^k$. Bounded Hilbert labels collapse without any rank condition. [Extremal spectrum](extremal-spectrum.md) controls small singular values of the additive incidence operator, with entry marginals for the normalization.
+* [Conditional relations](conditional-relations.md) gives the individual conditional laws on each coordinate while conditioning on all three Gaussian inputs. This is used in [triangular relations](triangular-relations.md) to reduce tight charts in positive upper triangular groups to commuting Gaussian limits. It also gives the [scale cost](gaussian-scales.md) excluding nonzero Gaussian directions when just one support size is bounded by a fixed multiple of the physical scale. [Weighted names](weighted-names.md) shows that the limiting Gaussian law persists on typical cells on the diverging branch of a three-way prediction.
+
+## 4. Local checks and limits
+
+The following are finite algebra and incidence controls, with no simulation of a dense counterexample sequence.
+
+* [Shortest relations](code/check_codex_shortest_relations.py) checked 15,017 permutation pairs for short simple candidates, six surviving labeled cube cases, and all 8,325 identifications of the split diagram with distinct ends. Only the injective identification was free and linear. Eighteen six-step nonreturns in $S_3$ check the abelian distinction.
+* [Eight count](code/check_codex_eight_count.py) checked 145 tests with 1,028,601 raw pairs and 56,536 injective realizations. Cyclic restrictions gave zero single-table injective returns with distinct ends, while switched tables gave 48,256.
+* [Packing](code/check_codex_eight_packing.py) checked 81,190 two-step configurations, 19,423 position bounds and 65,896 eligible ordered pairs with forbidden internal sets.
+* [Random blocks](code/check_codex_eight_relators.py) checked 1,218 endpoint tests, 241,572 realizations, 8,838 loads, 7,776 ordered products, 10,800 compatible support triangles, 22,187 actual angles and 59,800 sampled comparisons. The full outer object is given by the greedy proof, with its size inequalities checked separately. The finite sample of blocks is only a smaller instance.
+* [Weights](code/check_codex_geometric_weights.py) checked 33,807 cells and 408 entropy budgets numerically, plus 1,331 heat identities, 396 covariance tests, 2,401 central brackets, 6,125 dilations and 1,500 scaled inequalities with rational arithmetic.
+
+The central missing implication is still from these necessary larger configurations or from another structural input to a witness on **four** entries with at most seven physical vertices. The eight-entry diagram itself is free. Its mere abundance and even very short identities joining every pair are compatible with any hypothetical failure by §2.

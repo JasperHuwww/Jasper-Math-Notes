@@ -2,7 +2,97 @@
 
 ## Codex continuation, 2026-12-28 (local drafts, not posted)
 
-The historical handover below is retained. The local continuation runs through [§§12.101–836](attack-log.md). No ProofMesh state was queried or changed. All new proofs are unrefereed. The general BES(7,4) problem remains open in these notes.
+The historical handover below is retained. The local continuation runs through [§§12.101–1203](attack-log.md). No ProofMesh state was queried or changed. All new proofs are unrefereed. The general BES(7,4) problem remains open in these notes.
+
+**Both unshuffled pivots, 2027-01-01.** Items 1050–1054, §§12.1199–1203. [Guide, scope and checks](eight-box-guide.md). A common shuffled output with two uniform images and eight independent boxes suffices for arbitrary prescribed Latin fillings, both orders growing. At each unshuffled pivot the full abelian group bases give cubic exact-seven witnesses in every fixed positive-density mark and [all group bases](two-step-bases.md) give the strict half bound, without a return hypothesis. For arbitrary partial Latin bases the [profile comparison](eight-endpoint-profiles.md) follows from the two-step name test or the [four-step bound](four-step-bases.md), including $h=o(m)$. The comparison is joint and two-way for full fillings. [Partial fillings](old-tag-transfer.md) allow the actual-to-model direction at the original density. Local provisional hand proofs. No assertion for the shuffled pivot or general BES.
+
+**Strict half gap at one unshuffled pivot, 2027-01-01.** Items 1042–1049, §§12.1191–1198. [Main statement, proof path and checks](endpoint-guide.md). Full abelian base, arbitrary growth of both orders, two uniform images at the output, independence on any eight different boxes. Positive [averaged return](return-endpoint.md) at the other input suffices. In particular any fixed positive mean agreement of the fillings with group operations sharing the coordinates at that input gives constants $\epsilon,c>0$ such that with high probability every mark of density at least $1/2-\epsilon$ has at least $cn^3$ actual unordered four-sets using exactly seven physical letters **at the prescribed input pivot**. The [relative cap](lift-shadow-cap.md) and [odd terms](half-endpoint-witness.md) reduce a single mark to two colours. [One-pivot gluing](one-endpoint-witness.md) uses [Latin sign lists](latin-sign-lists.md) and two short paths. The [boundary example](return-boundary.md) leaves arbitrary fillings with the same sampling law open. Local unrefereed proofs. No conclusion for the randomized output alone or general BES.
+
+**Adaptive colourings on random Latin lifts, 2027-01-01.** Items 1037–1041, §§12.1186–1190. At growing base and fibre orders with a common randomized axis and exact independence on any eight boxes, the least image uniformity sufficient for universal adaptive seven-tag profiles lies **between four and six**. See [image requirements](image-budgets.md) for positive conditions, [eight affine boxes](eight-affine-boxes.md) and [binary completion](binary-completion.md) for a linear objective separating even mixtures at three images. A [two-colour specialization](affine-half-colours.md) gives actual ordered count $3/64+o(1)$ per colour at the output versus $1/16+o(1)$ using independent outputs on the same marked boards. Both counts are in units of $n^3$. This latter calculation concerns that specific model only. The examples have no subcubic or unrestricted BES implication. Local provisional hand proofs and integer checks, no formal certification.
+
+**Crossing tests on the physical label, 2027-01-01.** Items 1028–1036, §§12.1177–1185, [guide, scope and checks](polar-guide.md). [Three centered coordinates (3)](three-centred-pivot.md) gives a finite lower bound on actual double hits for arbitrary Latin bases. The [base coefficient](base-compression.md) equals the class count for groups and multiplies under products without a group hypothesis. [Separated intervals](scale-returns.md) and [shared polar tests](polar-fibres.md) give necessary conditions at half even if the seven-slot discrepancy vanishes. No argument yet forces their violation. With uniform ordered pairs of images at the output, [three centered steps](three-centred-steps.md) transfers a positive model count on arbitrary partial Latin bases using six-wise independence across boxes for prescribed lists of subtable choices when both sizes grow, or twelve-wise for fixed choices at arbitrary fibre size. The permitted dependence on the random relabelling matters. The general conjecture remains open.
+
+**Seven-slot estimates with all three physical coordinates, 2027-01-01.** Items 1021–1027, §§12.1170–1176. [Seven flattenings](seven-flattenings.md) gives a probability $L^2$ comparison from trilinear tests on the seven inputs. [Tip tests](seven-tip-tests.md) keeps a joint query at the actual two tips. At a growing Latin quotient of order $m$, [seven fibres](seven-fibres.md) uses the relative moment $\mathcal N_T/(mn^4)$ and common tests inside vertex fibres. At global density at least $1/2-o(1)$ with growing fibres and bounded relative moment, small shared errors on two axes and a fixed defect in §9 force $\Omega(n^3/m)$ actual four-sets at each of those two pivots. There is no general proof of the required defect. The separate six marginal result of §4 concerns missing targets with all three tip pairs absent.
+
+**Fixed lengths and the actual pivot tests, 2027-01-01.** Items 1012–1020, §§12.1161–1169, [guide and checks](pivot-guide.md). At arbitrary positive density and $\log^*n-\log^*\max(2,\operatorname{tr} A_X^j)\to\infty$ for $j=1,2$, [fixed lengths](fixed-length-density.md) gives at least $n^{3-o(1)}$ originally missing three-owner targets at cost at most $8j+1$. [Seven-slot transfer](seven-slot-transfer.md) gives seven under the stronger $\log(2+K)=o(\log^* n)$. The exact minima can be imposed after one small deletion. The separate [symbol-preserving assignments](fixed-length-replacements.md) use a single actual pivot gap, with common holes across fixed colours. The growth restrictions are essential to these arguments. No fourth old entry is forced.
+
+**Actual matching records, 2027-01-01.** Items 1002–1011, §§12.1151–1160, [guide and tests](negative-guide.md). At half with few actual four-sets, bounded information forces normalized single-shift success tending to $1/8$. [Negative returns](negative-returns.md) excludes simultaneous near equality of the two individual minus budgets at bounded ordinary-cube scale, and gives necessary spectral and tournament laws more generally. [Projected negatives](projected-negatives.md) charges a physical overlap against any bounded-sum column test to the same-axis square. [Matching depth](matching-depth.md) gives a growing-depth information estimate for the specified one-coordinate tests only.
+
+At vanishing mean line errors from half and $r_X=o(n)$ on a prescribed source, if $U_{17}=o(n^3/r_X)$ then [one source](one-source-nineteen.md) gives $\omega(n^3/r_X)$ distinct originally missing three-owner targets of minimum word cost nineteen in the original table. A common small deletion also protects minimum integral cost. The next issue is whether an actual occupied tip pair can be forced when many such proofs exist. No implication of an unrestricted witness from the word length is assumed.
+
+**Actual entries and relative cycles, 2027-01-01.** Items 990–1001, §§12.1139–1150. [Common answers](word-mass-witness.md) verifies the one-sided charge of Round 8 D on partial Latin tables. At fixed positive density, $K=o(n)$ and $r_X\to\infty$, a fixed gap below one for $p\eta\log_2(r_X)/M^3$ gives $\Omega(n^3/r_Y)$ unordered actual four-sets using at most seven letters. Sections 4–5 give an information criterion on nonuniform row laws. Under the stronger condition $\Delta+S_0=o(1)$ §§7–8 give $\liminf\eta I\ge 2^{-21}C_*$ with $C_*>2.814$. No general upper bound on this product is known here.
+
+For full Latin two-colourings the [Round 8 correction](three-gram.md) preserves the rates in (9) and (11) by weighted Cauchy. Use $O(Q+n^{-1/12})$ in the middle of (10) separately. [Harmonic balance](harmonic-balance.md) raises the first-harmonic host threshold for $\Omega(n^2)$ monochromatic four-sets to $41/400$. A vanishing cycle-constant parameter with $N=o(n^2)$ forces almost full cycles on almost all pairs. [Matching defects](matching-defects.md), [clean orders](clean-orders.md), [single cycle](single-cycle-defect.md) and [rectangle cover](rectangle-cover.md) address the more restrictive positive-rectangle problems. In particular two Hadamard sign boards in one actual colouring at order twelve force a monochromatic witness, by a computer-assisted test. This does not decide all colourings at twelve. The partial-table criterion and the full-table tests do not imply an unrestricted BES conclusion.
+
+**Fourth moments on full Latin tables, 2027-01-01.** Items 980–989, §§12.1129–1138. For an arbitrary full Latin two-colouring, let $N$ count monochromatic four-sets using at most seven letters, $\mathcal E_f=\|ff^\top\|_F^2/n^3$ for a pair sign board and $S$ the sum of squared sign line sums across all parts divided by $n^2$. [Three Gram matrices §§6–9](three-gram.md) gives **$\mathcal E_f+S\le4+O(N/n^2+n^{-1/6})$ on each board**, with no ordinary rank or cycle condition. At $N=o(n^2)$ even one board with $\mathcal E_f\to4$ forces a second such board, shared physical quartets and dense partial Latin quotients with two exact erased comparison laws. See [one-board quartets](one-board-quartets.md) then [majority board](majority-board.md). The [remaining spectrum](last-board.md) has two possible nonzero levels and [finite examples](two-board-reduction.md) allow energies $4,2,4$. For total energy tending to twelve the shorter [joint proof](energy-quartets.md) gives all three ordinary boards. Separately [cycle projections](cycle-projections.md) gives a sufficient spectral test for $\Omega(n^2 r)$ actual witnesses and improves all three energy bounds to $2+1/\sqrt2+o(1)$ under two long-cycle assumptions and $N=o(n^2)$. Local hand proofs and finite tests only. We have no argument forcing a board to approach four, no exclusion of the partial quotients, and no general BES conclusion.
+
+**Short returns and order forty, 2027-01-01.** Items 971–979, §§12.1120–1128. [Flat words](flat-words.md) and [flat orbits](flat-orbits.md) give finite-support alternatives for signed actions on a near-Hadamard board. At a positive bounded return, [relative cycles](return-cycles.md) removes the open-path term for two high-degree lists. Three distinct lists have [inverse agreement](inverse-agreement.md) at most $1/6+o(1)$ relative to the reference, with a bounded power law at positive agreement. [Repeated subtables](repeated-subtables.md) gives a sharp eight-start bound for fixed labels on a sign board.
+
+The [Pfaffian norm](cycle-norms.md) excludes two independently signed directions at $m\equiv44\bmod72$, and excludes a single cover at $44,68$. [Order forty](order-forty.md) excludes a single cover there by mixed arithmetic and finite search. **Below $n=192$, exactly $4,8,16,32$ admit a full Latin two-colouring of mean real sign rank at most $n/4$ with no monochromatic four-set on at most seven letters.** The next simultaneous quotient order to address is $48$. The single direction at $36$ and the regime where all bounded returns vanish remain open here. These are local provisional proofs and integer checks with no formal certification. No general rank-free statement follows.
+
+**Relative orders and finite exclusions, 2027-01-01.** Items 961–970, §§12.1110–1119. For two odd lists on a common Hadamard board, [relative order](relative-order.md) proves that the relative permutation attains its order on a single cycle and gives prime and divisor mass inequalities. [Relative paths](relative-paths.md) handles erased crosses under the earlier real coefficient identity. With independent signings, [two-list enumeration](relative-lists.md) excludes a single cover at 24, 28 and 32. [§5](relative-order.md) excludes two at 36. **For a full two-colouring with mean real sign rank at most $n/4$, absence of all monochromatic four-sets using at most seven letters is attainable below $n=160$ exactly at $4,8,16,32$.** The computations are local Python searches, without a formal verification. The first open simultaneous base order is 40. A single direction at 36 still allows a pair of relative type $3^{12}$.
+
+Separately [component cycles](component-cycles.md) strengthens angular and multiplicity bounds even with independent signs. Under an additional common-sign assumption on two axes, [composition directions](composition-directions.md) and [composition size](composition-size.md) force one or two components on each tested axis above order eight and give an exact switching criterion. [Composition arithmetic](composition-arithmetic.md) excludes 72 with three common boards. Remaining structural issues include compatibility without additional assumptions, open paths versus closure in the partial table, and obtaining applicable hypotheses in general BES.
+
+**Simultaneous equality and stability, 2027-01-01.** Items 953–960, §§12.1102–1109. For a full two-colouring with mean ordinary sign rank across the three boards $\le n/4+o(n)$ and $o(n^2)$ monochromatic four-sets using at most seven letters, [matching quartets](matching-quartets.md), the [two-output bound](quartet-frequencies.md) and [sign reconstruction](quartet-transport.md) force a common partition into quartets outside $o(n)$ letters. After $o(n^2)$ deletions each colour is an eight-entry lift over a dense partial Latin table with three independently signed boards giving exact negative products on all complete nontrivial matched rectangles. The single-mark version requires density at least $1/2-o(1)$ and the additional triangle bound $L\ge D_Z/2-o(n^2)$ at every pivot. See [§8](quartet-transport.md) for a combined finite criterion. [Exact equality](quartet-equality.md) has a converse. [Cycle restrictions](odd-matching-cycles.md) and [finite checks](finite-odd-lists.md) leave only orders $4,8,16,32$ through 80 in the exact case. These are local proofs and Python checks. Excluding nearly full partial odd systems, and removing the rank and moment restrictions, remain open.
+
+**Real rank and actual crosses, 2027-01-01.** Items 950–952, §§12.1099–1101. [Real shadow inertia](real-shadow-inertia.md) uses positive indices on single matchings to improve the real rank thresholds for actual four-entry counts, with squared-error forms. In a full two-colouring the ordered monochromatic count including repetitions is at least $n^3/(4r)$ at any specified pivot of ordinary real rank $r$ of the opposite sign board. The no-hit endpoint $n=4r$ forces opposite whole rows and columns and is attained on all three axes for $r=1,2,4,8$. Vector colours on binary order $m=32^k$ partition the table into $2^k$ equal marks of $m^{9/5}$ entries each avoiding all four-sets on at most seven letters. Their densities tend to zero. The one-mark bound uses a support certificate or a separate shadow triangle count. No such certificate is currently supplied on arbitrary marks.
+
+**Exact sign envelope and the role of degrees, 2027-01-01.** Items 943–949, §§12.1092–1098. For regular density $d$ with $o(n^3)$ four-entry sets put $v=1-2d$ and $L=1/v$. For every sufficiently small fixed $v>0$ the ordinary positive proportion on loose triangles has [lower envelope](exact-half-signs.md) $(1-3v+2v^2)/(4-12v+11v^2)$, attained precisely at integer $L$ by [hole classes](hole-classes.md). At other values the [gap in the infimum](hole-arithmetic.md) has order $v^3\operatorname{dist}(4L,\mathbb Z)+v^4\operatorname{dist}(L,\mathbb Z)^2$. [Joint tests](joint-hole-tests.md) gives the sharp separated list sizes. [Without regularity](irregular-half-signs.md) the loss below $1/4$ has order $v^{3/2}$. With no count assumption take $v=1-d$ in each result. The examples include the six-vertex sign model. These are local hand proofs and finite checks, with no explicit cutoff, no exact general off-grid minimum and no deduction that a fourth entry is present.
+
+**Near-half sign test, 2027-01-01.** Items 940–942, §§12.1089–1091. [Near half signs](near-half-signs.md) gives the sharp quadratic loss in the infimum of the positive proportion for real signs, also for the six-vertex version. At regular density $d$ and subcubic counts it is $1/4-3\delta^2/16+o(\delta^2)$, where $\delta=1/(2d)-1\downarrow0$ **after** the order limit. No energy saturation is assumed here. The proof uses [frame excess §§1–3](frame-excess.md) to control exceptional vertices and then compares conditional label laws on actual entries. The construction uses four slots of odd order and a deleted diagonal. [Frame exclusion §7](frame-exclusion.md) separately gives a finite prefix criterion above the quarter. These results concern loose triangles. A positive signed answer does not imply the fourth entry.
+
+**Exact one-test threshold and small excess, 2027-01-01.** Items 929–939, §§12.1078–1088. [Frame exclusion](frame-exclusion.md) settles the [finite infimum](frame-realization.md) at $D_*=2$. Use [maximal readings](frame-maxima.md), then [completion and length classification](frame-turns.md), then the residue and graph argument. Under asymptotic regularity and subcubic counts, a single energy-saturating real sign test forces constant cuts and the balanced four-class quotient for $d>1/4$, sharp. This still assumes saturation.
+
+Separately, [frame excess](frame-excess.md) gives the sharp limiting positive proportion $1/4-3t^3/(4(1-t^3))$ at energy $3+3t^2$ for $0\le t\le1/1000$ in the stated attainable density ranges. For fixed sufficiently small $t>0$, [localization](frame-localization.md) forces one compatible triple to support the entire variation. [Joint excess](frame-joint-excess.md) gives the sharp list size $(M-1)(M-2)/6$ for the largest power of two $M\ge4$ with $tM\le1/2$ and $d(1+tM)\le1/2$ in the regular subcubic regime, with no attaining tests if no such $M$ exists. At positive $t$ typical row packing is bounded. The construction uses a six-entry table of order three. These are local hand proofs and finite checks. No general source of such tests or unconditional fourth entry follows.
+
+**Sharp threshold for two signed answers, 2027-01-01.** Items 925–928, §§12.1074–1077. At regular density $d>1/4$ with subcubic four-entry counts, two real energy-saturating tests have loose-triangle disagreement in $\{0,1/4,3/8\}+o(1)$. Positive limiting disagreement forces constant cuts and a joint balanced binary quotient of order eight or sixteen. [The proof and sharp boundary](frame-answers.md) use [two profile rigidity](two-profile-gap.md). At density $1/4$ there is an example with disagreement $1/6+o(1)$. For the one-test optimization below, every putative $D_*<2$ system must have singleton unsigned types on all three parts. Saturation is an additional hypothesis. The general BES problem remains open.
+
+**Nonconstant signed shadows, 2027-01-01.** Items 916–924, §§12.1065–1073. [Shadow frames](shadow-frames.md) bounds the triangle trace by the three unsigned spectral costs. Real saturation forces finite vector systems, with [at most four vectors per unsigned profile](four-per-profile.md). [Frame probes](frame-probes.md) then transfer physical separation on one side to cubic intercalates without assuming constant cuts. These conditions are not known in general. [The endpoint gap](frame-gap.md) forces constant cuts at regular density at least $1/3$ under subcubic BES count and saturation. [Physical realization](frame-realization.md) puts the maximum regular density of nonconstant subcubic equality examples at $1/(2D_*)\in[1/4,1/3)$ for an attained finite optimization. [Examples](frame-examples.md) and [components](four-profile-components.md) show that the systems with a four-element unsigned type cannot improve the lower endpoint. Provisional hand proofs with two local [frame](code/check_codex_shadow_frames.py) and [endpoint](code/check_codex_frame_gap.py) tests.
+
+**Ordered tips, triangle signs and a conditional fourth entry, 2027-01-01.** Items 906–915, §§12.1055–1064. [Ordered tips](ordered-tips.md) forces two positive comparisons on one loose triangle at any fixed positive density. With all three shadows at constant positive cuts, see [cyclic orders](circular-tips.md) and [phase triangles](phase-triangles.md). For real pair signs with product one on actual entries, the proportion of positive loose triangles has sharp lower limit $1/4$. [Stability](signed-tip-stability.md) identifies every asymptotic equality rule modulo vertex gauges above a balanced $\mathbb F_2^2$ quotient. [Joint physical tests](signed-tip-probes.md) give cubic intercalates if a near-minimum test distribution separates linearly many vertices on one axis. Existence of such tests is open in general. [The regular boundary example](signed-tip-stability.md) has positive proportion $4/31$ when the constant cut assumption is omitted. Provisional hand proofs with [order](code/check_codex_circular_tips.py) and [sign](code/check_codex_signed_tips.py) checks.
+
+**Three owners and bounded generation, 2027-01-01.** Items 896–905, §§12.1045–1054. At any fixed positive density [owner words](owner-words.md) gives $\Omega(n^3/R)$ missing three-owner targets at cost $O(R^\epsilon)$ when $R=1+\min_X\|J_X\|_F^2/n^8=o(n)$, in particular at $K=o(n)$. [Clean ladders](clean-ladders.md) gives generation from $O_k(n^{3/2+1/k})$ actual entries at length $4k-1$, with many disjoint replacements. [Ladder sampling](ladder-sampling.md) gives a sparse test implying actual witnesses under a separated metric hypothesis. [Free ladders](free-ladders.md) gives a contrasting sparse free example at $\Theta(n^{5/3})$ with eight short words on many three-owner targets even inside every fixed positive fraction. [Grid lists](grid-lists.md) supplies integral replacements at length nine. Provisional hand proofs with finite checks. No passage from the three owners to an occupied tip pair at positive density in general.
+
+**Iterating on rectangular tables and crossing tip lists, 2027-01-01.** Items 889–895, §§12.1038–1044. [Thin iteration](thin-iteration.md) raises the necessary long side near $2/3$ from cubic to $\omega(a^3(\log a)^A)$ for every fixed $A>0$, even with $O(an)$ large-side ordered hits. The [unequal costs](thin-one-pivot.md) retain a cheaper orientation and permit one active boundary. On balanced dense tables [tip replacements](tip-replacements.md) gives many pairs of abundant triangle tips at a common replacement letter. [Tip seven](tip-seven.md) yields exact binary cost seven on many missing targets after one small deletion. It leaves the three-owner condition open. All are provisional local hand proofs.
+
+**The matching letter as pin, 2027-01-01.** Items 870–881, §§12.1019–1030. [Guide and checks](letter-guide.md). [Page estimate](letter-pages.md) gives $1\ll L\Delta+L^{3/2}K/n+K L^{5/2}U_9/n^3$ with $L=\log(2+K)$, requiring only three owners at a missing target of cost at most nine. [Entropy](letter-entropy.md) gives sharp single-law coefficients. [Field example](letter-field.md) attains logarithmic order on one prescribed page axis. [Pattern projection](letter-exact.md) gives exact minima of nine after a common deletion in the indicated regime. [Reciprocal moment test](letter-witness.md) gives a separate sufficient condition for genuine fourth entries. The triangle supply does not force any pair of tips to be occupied.
+
+**Sign prediction at an actual pivot, 2027-01-01.** Items 859–869, §§12.1008–1018. [Guide and checks](pin-guide.md). [One matched step](pin-collisions.md) gives a fourth-entry test at every positive density using the averaged transport of a column partition. With $k=o(n)$ classes and independent relative-sign error $\eta=o(1/\log(2+k))$ it gives $\Omega(n^3/k)$ actual same-class hits. [Information](pin-fourth.md) and [sign-pattern dimension](pin-shattering.md) give other versions. [Examples](pin-examples.md) show the sharp logarithmic order for localization. On a different law, [pinned information](pin-information.md) and [short proofs](pin-logarithm.md) give $1\ll H^2(\Delta+K/n)+K H^4 U_{15}/n^3$ with $H=\log(2+K)$. [Variance](pin-variance.md) isolates one signed term. These local hand proofs do not ensure the partition condition in general or supply a fourth edge at every short triangle.
+
+**Transported degree and the fourth entry, 2027-01-01.** Items 850–858, §§12.999–1007. [Guide and checks](transported-guide.md). [Local degree](transported-degree.md), [two scales](transported-overlap.md) and [conditional concentration](transported-rank.md) give $R^{2/3}\Delta+R^{5/3}/n+R^{7/3}U_{15}/n^3\gg1$. [Four steps](transported-fourth.md) tests actual witnesses using common mass of row and column powers on the same matching. [Spectral restrictions](transported-spectrum.md) hold on almost every label on the scarce branch. These are local provisional arguments. No general common mass or BES conclusion.
+
+**Three pair owners at cost fifteen, 2027-01-01.** Items 840–849, §§12.989–998. [Guide and checks](fifteen-guide.md). [Two counting bounds](fifteen-power.md) and [common deletion](fifteen-deletion.md) shorten the cost from seventeen near half under explicit ordinary cube growth conditions. [Overlap](fifteen-overlap.md) gives a sharper test on the original entries. If short targets are scarce on the $n^3/K$ scale, the signs have [conditional rank one](fifteen-rank.md), the [two corner laws](fifteen-pins.md) separate and the [conditional label lists](fifteen-labels.md) have intermediate size. Provisional hand proofs. The fourth edge and general BES remain open.
+
+**Short proofs at loose triangles, 2027-01-01.** Items 832–839, §§12.981–988. [Guide and checks](short-triangle-guide.md). At density at least $.43016$ and $K=o(n)$, [two posterior shifts](short-triangles.md) give $\Omega(n^3/K)$ three-owner targets of cost at most seventeen in the original table. [One deletion](short-triangle-loads.md) enforces a lower cost of seven on a disjoint list. At half, negligible single-shift masses give a [signed fourth test](short-triangle-reversal.md) and, with cut-uniform shadows, a [parity reduction](short-triangle-parity.md). [Sparse local examples](short-triangle-model.md) have exact costs seventeen and nineteen. Provisional hand proofs. The fourth-entry condition is not established in general.
+
+**Missing triples and their actual pair owners, 2027-01-01.** Items 821–831, §§12.970–980. [Research guide and checks](missing-guide.md). [Five and seven](five-seven.md) separates proof lengths on original entries under ordinary scarcity. [Three owners](seven-names.md) uses a local word multiplicity condition. [Turning an angle](seven-angles.md) gives two owners on at least a quarter of the mass in the half limit. [Flexible layers](flexible-layers.md) attain the [four shortest lengths](missing-triples.md) simultaneously in an enlargement preserving all witness counts up to a fixed multiplier. All proofs are provisional. The remaining test is an occupied pair of tips. General BES is open.
+
+**An exact eight-entry reduction, 2027-01-01.** Items 814–820, §§12.963–969. [Guide](short-proof-guide.md). [Eight layers](eight-layers.md) attains the universal minimum length eight at every same-part pair, preserving every witness count up to a fixed factor. It improves 24 in the earlier counterfactual reduction. [Rooted patterns](rooted-layers.md) and [arbitrary predictions](layer-predictions.md) hold simultaneously. [Mixed closed diagrams](layer-counts.md) cost one power below the Latin upper bound. Unconditional examples here have vanishing density. General BES remains open.
+
+**Short proofs and group compression, 2027-01-01.** Items 794–813, §§12.943–962. [Research guide and checks](short-proof-guide.md). [Eight and ten](eight-ten.md) gives sharp packing scales. [Completion](terminal-quadrangles.md) and [polynomial proofs](polynomial-proofs.md) identify all equalities at a putative positive free extremum under ordinary scarcity, and at subcubic half density. [Log resilience](log-resilience.md) and [limitations](long-proofs-half.md) locate the simultaneous deletion scale. [Unequal name trace](unequal-name-trace.md) keeps the class-number term even for unequal fibres. Provisional local arguments. A trivial group is allowed and the general BES conclusion remains open.
+
+**Short group relations and extremal laws, 2027-01-01.** Items 774–793, §§12.923–942. [Proof guide and checks](extremal-guide.md). [Shortest relations](shortest-relations.md) gives the sharp minimum eight and the split-cube classification. [Mixed count](eight-count.md) and [packing](eight-packing.md) work on original entries with the ordinary octahedral error. A separate [equivalence reduction](rigid-free-tables.md) permits word cost at most 24 for every same-part pair and [rigid arbitrary predictions](rigid-predictions.md) if BES fails. At unknown positive extremal value see [geometric normalization](extremal-names.md), [diffuse weights](diffuse-extremum.md) and [Gaussian rigidity](gaussian-relations.md). Provisional local arguments. A single split cube is itself free. The general four-entry conclusion remains open.
+
+**Names on the actual entries, 2027-01-01.** Items 755–773, §§12.904–922. [Guide and finite checks](names-guide.md). At the three-pivot half cap, [metric recovery](saturated-names.md) works with repeated outputs for $e<1/8$. The [normalized universal group](exact-names.md) of the core is finite of order $o(n)$. [Binary reduction](binary-reduction.md) and [private quadratics](private-quadratics.md) constrain its internal degrees. At quadratic budgets [local name cost](local-name-cost.md) gives independent cuts in the recovered cells. At arbitrary density see [unequal names](unequal-names.md) and the separate [sharp asymmetric thin bounds](unequal-thin.md). Provisional local arguments. No nontrivial chart is forced and general BES remains open.
+
+**Private tests near the half-density cap, 2027-01-01.** Items 745–754, §§12.894–903. [Guide and finite checks](private-guide.md). In arbitrary half-dense partial tables with subcubic counts, even a different [bounded approximate Latin quotient](private-quotients.md) at every row must give negligible correlation with the occupation signs. [Private phases](private-phases.md) also handles splitting a common abelian label with no density assumption on its image. The [compact diagonal lemma](compact-diagonal.md) transfers compact kernel identities through moving finite types onto actual entries. [Matching parallelograms](matching-parallelograms.md) gives a separate necessary energy condition without affine hypotheses. Provisional hand proofs. No biased test is forced and general BES remains open.
+
+**Triangle lists and synchronized composition, 2027-01-01.** Items 730–744, §§12.879–893. [Guide and finite checks](triangle-cube-guide.md). [Triangle cubes](triangle-cubes.md) recovers an arbitrarily large fixed fraction of the original triangle list by composing three forward matchings on four coordinates. Each factor has hereditary linear (H) in every link. A witness on a recovered link would give an actual witness. [Coverage loss](triangle-cube-loss.md) rules out analytic descent in general even without Pasches at subcubic counts.
+
+[Linear cap](crossing-linear-cap.md) improves the comparison coefficient from $C^4$ to $C$ for $C\ge1$, sharp at integer caps. [Rooted chains](rooted-triangle-chains.md) and [the nine tests](three-root-tests.md) keep a common actual root. All arguments remain local and provisional. The general existence step is open.
+
+**Two-cycle cores on the original entries, 2027-01-01.** Items 718–729, §§12.867–878. [Research guide and checks](tag-guide.md). [Latin three links](latin-three-links.md) gives $\Omega_\delta(n^4)$ five-entry configurations with the six distinct meetings of $K_{2,3}$ at every fixed positive density. Its proof is independent of the extension. The constant cannot be an absolute positive multiple of $\delta^5$ over varying densities.
+
+[Four-name restrictions](tag-four.md) keep every entry and encode every unordered witness injectively. All projections using a new name have hereditary linear (H) with cap one. Cubically many four-name sets force rank-two cores with either two branch points at path lengths $2,4,4$ or two branch records at lengths $4,4,4$. Forcing **two branch records at lengths $2,4,4$** remains open. Local hand proofs and finite checks only.
+
+**Exact extensions and switch resolutions, 2027-01-01.** Items 705–717, §§12.854–866. [Guide and finite checks](crossing-guide.md). In the [one-tag formulation](crossing-extension.md) any four records span at least eleven vertices and all three tag projections have hereditary linear (H). Forcing one seven-point witness on the original projection is equivalent to BES. The [circle example](crossing-extension.md) §9 rules out cubic counts there at the same constants.
+
+[Seventeen projections](crossing-seventeen.md) gives a separate reduction with three restricted copies, intrinsically recognizable Pasches and a prescribed switch. On the original parts [large repeated outer triples](crossing-bundles.md) can be accommodated in the optimal leading switch class count at two uniform shadows. Provisional local arguments. The hidden projection problem is open.
+
+**Exact returns and descent of (H), 2027-01-01.** Items 683–704, §§12.832–853. [Research guide and checks](crossing-results.md). A [common ordering](crossing-layers.md) can forbid good directed cycles in the generic packing. A [deliberate schedule](crossing-reservoir.md) and [one pair](crossing-single.md) instead count the original unordered witnesses exactly under the zero-count hypothesis at one pivot. Forcing a positive return remains open.
+
+[Descent](crossing-descent.md) and [overlap](crossing-overlap.md) transfer (H) through fine coordinates. [Finite masks](crossing-masks.md), [the sharp threshold](crossing-threshold.md) and [the scalar optimization](crossing-game.md) quantify the optimal retention under a fine density floor. [Finite substitution types](crossing-types.md) gives a two-sided criterion using the mixed test. These are provisional local arguments. They do not prove unrestricted BES(7,4).
 
 **Three-cycles and the joint use of (H), 2026-12-30.** Items 679–682, §§12.828–831. [Four-role packing](crossing-trades.md) and [oriented stars](crossing-cycles.md) give two simultaneous partial Latin tables. [Composition §7](crossing-composition.md) reduces BES to a product of two disjoint tables with hereditary (H) at all three pivots. Section 9 rules out deducing (H) itself for every such product, even at vanishing board error. Its example has many witnesses. The existence question for the product stays open. Provisional local hand proofs and finite checks.
 
@@ -1620,6 +1710,740 @@ The historical handover below is retained. The local continuation runs through [
 686. Simultaneous shifts of any fixed odd-order group. [Crossing groups §§1–5](crossing-groups.md). See §12.835.
 
 687. Vanishing loss with two uniform projections. [Crossing uniform §§1–5](crossing-uniform.md). See §12.836.
+
+688. Joint coloured counts with one arbitrary matched arm. [Crossing profiles §§1–5](crossing-profiles.md). See §12.837.
+
+689. Completion errors, actual witnesses and a rank check. [Crossing audit §§1–3](crossing-audit.md). See §12.838.
+
+690. One ordering of all occupied entries across three pivot packings. [Crossing layers §§1–6](crossing-layers.md). See §12.839.
+
+691. Simultaneous exact queries on a dense core. [Crossing schedules §§1–6](crossing-schedules.md). See §12.840.
+
+692. One enlarged product, exact three-cycle lists and no lost original entries. [Crossing reservoir §§1–7](crossing-reservoir.md). See §12.841.
+
+693. Bounded joint comparisons under arbitrary Latin substitutions. [Crossing substitution §§1–3](crossing-substitution.md). See §12.842.
+
+694. An exact return statistic on one pair. [Crossing single §§1–3](crossing-single.md). See §12.843.
+
+695. Mass projecting into actual entries of a zero-count table. [Crossing substitution §4](crossing-substitution.md) and [crossing single §4](crossing-single.md). See §12.844.
+
+696. Simultaneous descent through a partial Latin projection. [Crossing descent](crossing-descent.md). See §12.845.
+
+697. Sharp costs of forgetting the fine indices. [Crossing coded](crossing-coded.md). See §12.846.
+
+698. Pair overlap, the sharp half threshold and one flag per entry. [Crossing overlap](crossing-overlap.md). See §12.847.
+
+699. Arbitrary finite conflicts and the exact fixed-fibre optimization. [Crossing masks](crossing-masks.md). See §12.848.
+
+700. Sharp one-third guarantee at the irrational descent threshold. [Crossing threshold](crossing-threshold.md). See §12.849.
+
+701. A sharp interval for simultaneous (H) descent. [Crossing threshold §§6–7](crossing-threshold.md). See §12.850.
+
+702. The scalar optimization for all positive density floors. [Crossing game](crossing-game.md). See §12.851.
+
+703. Explicit evaluations and the one-third discontinuity. [Crossing game §7](crossing-game.md). See §12.852.
+
+704. An iff criterion for a given finite list of substitution types. [Crossing types](crossing-types.md). See §12.853.
+
+705. Resolving all six pair positions. [Crossing six §§1–3](crossing-six.md). See §12.854.
+
+706. Resolving with common group shifts. [Crossing six §4](crossing-six.md). See §12.855.
+
+707. Disjoint Pasch switches with a linear (H) estimate. [Crossing switch §§1–2](crossing-switch.md). See §12.856.
+
+708. Exact classes with no exceptional records or classes. [Crossing colours §§1–2](crossing-colours.md). See §12.857.
+
+709. Rounding locally and colouring every edge at small codegree. [Crossing colours §§3–4](crossing-colours.md). See §12.858.
+
+710. Grouping repeated outer triples in exact switch resolutions. [Crossing bundles §§1–4](crossing-bundles.md). See §12.859.
+
+711. Optimal switch count without the outer multiplicity condition. [Crossing bundles §5](crossing-bundles.md). See §12.860.
+
+712. Seventeen controlled projections and a six-partite reduction. [Crossing seventeen §§1–5](crossing-seventeen.md). See §12.861.
+
+713. Recovering the switches from the table alone. [Crossing seventeen §6](crossing-seventeen.md). See §12.862.
+
+714. Appending names while keeping the entire original projection. [Crossing extension §§1–5](crossing-extension.md). See §12.863.
+
+715. A shorter counting proof for one appended column. [Crossing extension §§6–7](crossing-extension.md). See §12.864.
+
+716. Failure on every dense subtable despite the four-record span bound. [Crossing extension §8](crossing-extension.md). See §12.865.
+
+717. A quantitative obstruction even at the one-tag constants. [Crossing extension §9](crossing-extension.md). See §12.866.
+
+718. Uniform comparison with two-colour forests on the whole input. [Tag forests §§1–6](tag-forests.md). See §12.867.
+
+719. Simultaneous forests after every column is present. [Tag columns §§1–6](tag-columns.md). See §12.868.
+
+720. Uniform scores after local resampling. [Tag resampling §§1–4](tag-resampling.md). See §12.869.
+
+721. Each three-name component has at most one cycle. [Tag triples §§1–4](tag-triples.md). See §12.870.
+
+722. Four-name restrictions on a free input. [Tag four §§1–4](tag-four.md). See §12.871.
+
+723. Every witness encoded by its unordered set of four tags. [Tag four §§5–6](tag-four.md). See §12.872.
+
+724. A common coloured comparison on all coordinates. [Tag profiles §§1–3](tag-profiles.md). See §12.873.
+
+725. Sparse tests and distinct name triples. [Tag profiles §§4–5](tag-profiles.md). See §12.874.
+
+726. A cubic supply of five-record cores. [Tag five §§1–3](tag-five.md). See §12.875.
+
+727. Three independent links between disjoint original entries. [Latin three links §§1–4,6](latin-three-links.md). See §12.876.
+
+728. The two branch records can be forced at lengths four, four, four. [Latin three links §5](latin-three-links.md). See §12.877.
+
+729. A sign obstruction to the fifth-power count. [Latin three links §7](latin-three-links.md). See §12.878.
+
+730. Two conditionings for the cost of a single crossing. [Opposite profiles §§1–2](opposite-profiles.md). See §12.879.
+
+731. Completing all six crosses from separated spectral scales. [Opposite profiles §§3–4](opposite-profiles.md). See §12.880.
+
+732. Separation from three independent-label tests. [Opposite profiles §5](opposite-profiles.md). See §12.881.
+
+733. Nine correlations at a common actual root. [Three root tests §§1–3](three-root-tests.md). See §12.882.
+
+734. Hereditary test with a diagonal threshold and the actual count. [Three root tests §§4–6](three-root-tests.md). See §12.883.
+
+735. Arbitrary fixed chains with all extra flags from the given list. [Rooted triangle chains §§1–3](rooted-triangle-chains.md). See §12.884.
+
+736. The remaining name coincidence is a prism. [Rooted triangle chains §§3–4](rooted-triangle-chains.md). See §12.885.
+
+737. Balanced disjoint packings on the triangle list. [Triangle-chain packings §§1–4](triangle-chain-packings.md). See §12.886.
+
+738. Position capacities and simultaneous replacement on four projections. [Triangle cubes §§1–3](triangle-cubes.md). See §12.887.
+
+739. Linear control on every link of each forward cube. [Triangle cubes §§2–4](triangle-cubes.md). See §12.888.
+
+740. A synchronized three-factor reduction on the original triangle list. [Triangle cubes §5](triangle-cubes.md). See §12.889.
+
+741. Failure of analytic descent even without Pasches. [Triangle cube loss §§1–2](triangle-cube-loss.md). See §12.890.
+
+742. A quantitative loss from three faces or finitely many position tests. [Triangle cube loss §§2–5](triangle-cube-loss.md). See §12.891.
+
+743. Sharp linear dependence on the comparison density. [Linear cap §§1–4](crossing-linear-cap.md). See §12.892.
+
+744. The best linear coefficient from finite partitions. [Linear cap §§5–6](crossing-linear-cap.md). See §12.893.
+
+745. A compact diagonal lemma with moving finite types. [Compact diagonal §§1–5](compact-diagonal.md). See §12.894.
+
+746. Row restrictions and simultaneous diagonal tests. [Compact diagonal §§6–7](compact-diagonal.md). See §12.895.
+
+747. A finite maximal list of phase classes. [Phase transport §§1–5](phase-transport.md). See §12.896.
+
+748. Private characters under affine matchings. [Adaptive characters §§1–6](adaptive-characters.md). See §12.897.
+
+749. Finite homomorphism readings on nonabelian groups. [Finite reading classes](finite-reading-classes.md) and [transport](finite-reading-transport.md). See §12.898.
+
+750. A two-matching energy obstruction for arbitrary partial tables. [Matching parallelograms §§1–5](matching-parallelograms.md). See §12.899.
+
+751. Rowwise small Latin quotients of the actual partial table. [Private quotients §§1–6](private-quotients.md). See §12.900.
+
+752. Three predictions and the two defect budgets. [Private quotients §§7–8](private-quotients.md). See §12.901.
+
+753. Approximate unit phases chosen at each row. [Private phases §§1–4](private-phases.md). See §12.902.
+
+754. Moving masks on unrestricted abelian labels of the entries. [Private phases §5](private-phases.md) and [guide with checks](private-guide.md). See §12.903.
+
+755. Two popularity tests for sparse addition. [Sparse addition](sparse-addition.md). See §12.904.
+
+756. Relative excess at unequal fibre sizes. [Unequal names §§1–4](unequal-names.md). See §12.905.
+
+757. Sampling just two representatives for a metric chart. [Unequal names §§5–7](unequal-names.md). See §12.906.
+
+758. Pinning with repeated output names. [Pin classes §§1–4](pin-classes.md). See §12.907.
+
+759. Merging profiles up to the eight-error threshold. [Pin profiles §§1–5](pin-profiles.md). See §12.908.
+
+760. Completion from the differences on rectangles. [Rectangle completion](rectangle-completion.md). See §12.909.
+
+761. Recovering finite group names at saturation. [Saturated names](saturated-names.md). See §12.910.
+
+762. The normalized universal group of the core. [Exact names §§1–3](exact-names.md). See §12.911.
+
+763. Finite-dimensional coefficients detected by finite orbits. [Finite orbit test](finite-orbit-test.md). See §12.912.
+
+764. Reduction of all group degree readings to binary names. [Binary reduction §§1–7](binary-reduction.md). See §12.913.
+
+765. Private linear coordinates in a quadratic class. [Quadratic fibres §§1–5](quadratic-fibres.md). See §12.914.
+
+766. Quadratic changes on the actual diagonal. [Quadratic diagonal §§1–4](quadratic-diagonal.md). See §12.915.
+
+767. Quadratic tests on the free binary quotient. [Private quadratics §§1–4,6](private-quadratics.md). See §12.916.
+
+768. Three summands and third uniformity. [Private quadratics §5](private-quadratics.md) and [guide with checks](names-guide.md). See §12.917.
+
+769. Two different long side lengths. [Unequal thin §§1–3](unequal-thin.md). See §12.918.
+
+770. Simultaneous realization for thin tables. [Unequal thin §§4–5](unequal-thin.md). See §12.919.
+
+771. Charging local tests by the smaller side length. [Local name cost §§1–2](local-name-cost.md). See §12.920.
+
+772. Vanishing variance at quadratic witness budgets. [Local name cost §§3–4](local-name-cost.md). See §12.921.
+
+773. A scale alternative without a hypothesis on the base table. [Scale dichotomy](scale-dichotomy.md) and [guide](names-guide.md). See §12.922.
+
+774. Extremizing all three projected areas. [Extremal names §§1–3](extremal-names.md). See §12.923.
+
+775. Sharp cell comparison at an unknown density. [Extremal names §§4–5](extremal-names.md). See §12.924.
+
+776. The presentation of an extremal core. [Extremal presentations](extremal-presentations.md). See §12.925.
+
+777. Diffuse extremum and the three-function test. [Diffuse extremum §§1–2](diffuse-extremum.md). See §12.926.
+
+778. A shared information bound for the three projections. [Diffuse extremum §§3–4](diffuse-extremum.md). See §12.927.
+
+779. Gaussian equality on a real additive factor. [Gaussian relations](gaussian-relations.md). See §12.928.
+
+780. A finite budget for small singular values. [Extremal spectrum](extremal-spectrum.md). See §12.929.
+
+781. Conditioning without losing the individual marginals. [Conditional relations](conditional-relations.md). See §12.930.
+
+782. Rigidity for positive triangular matrix labels. [Triangular relations](triangular-relations.md). See §12.931.
+
+783. The physical cost of the Gaussian tails. [Gaussian scales](gaussian-scales.md). See §12.932.
+
+784. Real coordinates inside growing name tables. [Weighted names](weighted-names.md). See §12.933.
+
+785. Two parallel lists with eight entries. [Eight relators §§1–4](eight-relators.md). See §12.934.
+
+786. A reduction to uniformly short group identities. [Rigid free tables §§1–4](rigid-free-tables.md). See §12.935.
+
+787. Separated errors and robustness to missing entries. [Rigid free tables §§4–5](rigid-free-tables.md). See §12.936.
+
+788. Reading arbitrary predictions on two randomly identified blocks. [Rigid predictions §§1–5](rigid-predictions.md). See §12.937.
+
+789. Removing the remaining fixed quotient. [Rigid predictions §§6–7](rigid-predictions.md). See §12.938.
+
+790. The eight-entry count on arbitrary marks. [Eight count §§1–3](eight-count.md). See §12.939.
+
+791. Packing at the quadratic budget. [Eight count §4](eight-count.md). See §12.940.
+
+792. Sharp minimum length and the split cube. [Shortest relations](shortest-relations.md). See §12.941.
+
+793. Linear rounds of near-perfect endpoint matchings. [Eight packing](eight-packing.md). See §12.942.
+
+794. Arbitrary fan arity at the same three corners. [Eight fans §§1–3](eight-fans.md). See §12.943.
+
+795. Disjoint rounds and a sharp scale for fan packing. [Eight fans §§4–5](eight-fans.md). See §12.944.
+
+796. Exact costs eight and ten for specified pairs. [Eight-ten §§1–2](eight-ten.md). See §12.945.
+
+797. Two unconditional packing numbers. [Eight-ten §§3–5](eight-ten.md). See §12.946.
+
+798. Fourth powers at rich endpoints. [Eight-ten §6](eight-ten.md). See §12.947.
+
+799. Exceptional vertices attaining the eight bound. [Exceptional rows](exceptional-rows.md). See §12.948.
+
+800. Compressing a physical presentation. [Bounded octahedra §§1–2](bounded-octahedra.md). See §12.949.
+
+801. Metric tails at bounded ordinary count. [Bounded octahedra §§3–4](bounded-octahedra.md). See §12.950.
+
+802. A finite robust partition at arbitrary density. [Robust ten](robust-ten.md). See §12.951.
+
+803. Exact completion through all exceptional vertices. [Terminal quadrangles §§1–5](terminal-quadrangles.md). See §12.952.
+
+804. Equality detection at a putative positive free extremum. [Terminal quadrangles §§6–7](terminal-quadrangles.md). See §12.953.
+
+805. Global collision lengths and a failure of completion. [Split polyhedra](split-polyhedra.md). See §12.954.
+
+806. Counting small nonlinear types at balanced names. [Spectral name cost](spectral-name-cost.md). See §12.955.
+
+807. A gap selected by mass growth. [Polynomial proofs §§1–4](polynomial-proofs.md). See §12.956.
+
+808. No extra size hypothesis at the half cap. [Polynomial proofs §5](polynomial-proofs.md). See §12.957.
+
+809. Resilience by finite group order doubling. [Log resilience](log-resilience.md). See §12.958.
+
+810. Two necessary losses at half density. [Long proofs at half](long-proofs-half.md). See §12.959.
+
+811. The exact support term at unequal sizes. [Unequal name trace §§1–3](unequal-name-trace.md). See §12.960.
+
+812. A positive class-number term at arbitrary density. [Unequal name trace §§4–5](unequal-name-trace.md). See §12.961.
+
+813. Conditioning on commuting pairs at the half cap. [Unequal name trace §§6–8](unequal-name-trace.md). See §12.962.
+
+814. Clipped page counts with prescribed endpoints. [Eight layers §§2–3](eight-layers.md). See §12.963.
+
+815. Eight layers with no mixed loose triangle. [Eight layers §§4–6](eight-layers.md). See §12.964.
+
+816. A sharp reduction at every physical pair. [Eight layers §§1,7](eight-layers.md). See §12.965.
+
+817. Near-quadratic examples at the exact minimum length. [Eight layers §8](eight-layers.md). See §12.966.
+
+818. Simultaneous rooted patterns in the substitution. [Rooted layers](rooted-layers.md). See §12.967.
+
+819. Constant or bounded predictions with a linear error price. [Layer predictions](layer-predictions.md). See §12.968.
+
+820. Closed diagrams after the eight-layer substitution. [Layer counts](layer-counts.md). See §12.969.
+
+821. Three-step routes with arbitrary endpoints on different axes. [Flexible layers §§1–3](flexible-layers.md). See §12.970.
+
+822. A simultaneous bound on all subtuple loads. [Flexible layers §4](flexible-layers.md). See §12.971.
+
+823. Four sharp lengths on one table. [Missing triples §§1–3](missing-triples.md). See §12.972.
+
+824. Uniform loads and perturbations of missing triples. [Missing triples §§4–5](missing-triples.md). See §12.973.
+
+825. Suppressing all five-term proofs at the same target. [Five and seven §§2–3](five-seven.md). See §12.974.
+
+826. Many targets of exact integral cost seven on original entries. [Five and seven §§1,4–5](five-seven.md). See §12.975.
+
+827. All three pair owners by four-face removal. [Five and seven §6](five-seven.md). See §12.976.
+
+828. Restoring the page multiplicity on thin output boxes. [Seven names §§1–2,6](seven-names.md). See §12.977.
+
+829. Linear disjointness and a class-number gain. [Seven names §§3–4](seven-names.md). See §12.978.
+
+830. Two pair owners and reversal at the half cap. [Seven angles §§1–4](seven-angles.md). See §12.979.
+
+831. Simultaneous changes and sharp local limitations. [Missing triples §6](missing-triples.md) and [seven angles §5](seven-angles.md). See §12.980.
+
+832. Two independent mixtures at the missing entry. [Short triangles §2](short-triangles.md). See §12.981.
+
+833. Clipping a lost row at one half. [Short triangles (7a)–(7c)](short-triangles.md). See §12.982.
+
+834. Three owners within seventeen slots. [Short triangles §§3–4](short-triangles.md). See §12.983.
+
+835. One deletion with short two-branch certificates. [Short triangle loads §§1–4](short-triangle-loads.md). See §12.984.
+
+836. A signed test of the actual fourth entry. [Short triangle reversal §§1–2](short-triangle-reversal.md). See §12.985.
+
+837. Paired loose triangles with both middle labels. [Short triangle reversal §3](short-triangle-reversal.md). See §12.986.
+
+838. A single parity left on the open cube. [Short triangle parity §§1–4](short-triangle-parity.md). See §12.987.
+
+839. Arbitrary local boards with exact lengths seventeen and nineteen. [Short triangle model §§1–4](short-triangle-model.md). See §12.988.
+
+840. Half cuts from missing targets of cost nine. [Fifteen power §§2–3,8](fifteen-power.md). See §12.989.
+
+841. Transport through the three open steps. [Fifteen rank §§1–3](fifteen-rank.md). See §12.990.
+
+842. Rank one and opposite signs in two samplings. [Fifteen rank §§3–4](fifteen-rank.md). See §12.991.
+
+843. Singular corner laws and diverging sixth traces. [Fifteen pins §§1–4](fifteen-pins.md). See §12.992.
+
+844. Three replacements of the very same actual entry. [Fifteen labels §§1,4](fifteen-labels.md). See §12.993.
+
+845. A label list strictly between two scales. [Fifteen labels §§2–3](fifteen-labels.md). See §12.994.
+
+846. A polynomial cost-fifteen bound near half. [Fifteen power §§1–7](fifteen-power.md). See §12.995.
+
+847. A computable overlap and posterior concentration test. [Fifteen overlap §§1–5](fifteen-overlap.md). See §12.996.
+
+848. One deletion with certificates of length at most fifteen. [Fifteen deletion §§1–6](fifteen-deletion.md). See §12.997.
+
+849. Finite checks of the fifteen-slot estimates. [Guide and scripts](fifteen-guide.md). See §12.998.
+
+850. Degree control by one common transport. [Transported degree §§1–5](transported-degree.md). See §12.999.
+
+851. Two accuracy scales for the pin test. [Transported overlap §§1–4](transported-overlap.md). See §12.1000.
+
+852. Conditional rank forces pin concentration. [Transported rank §§1–3](transported-rank.md). See §12.1001.
+
+853. A shorter proof at either of two count scales. [Transported rank §4](transported-rank.md). See §12.1002.
+
+854. Common protection with the new concentrations. [Transported rank §5](transported-rank.md), [transported overlap §6](transported-overlap.md). See §12.1003.
+
+855. A four-step test giving actual fourth entries. [Transported fourth §§1–3](transported-fourth.md). See §12.1004.
+
+856. Separate powers before restricting to a matching. [Transported fourth §§3–4](transported-fourth.md). See §12.1005.
+
+857. Two spectral restrictions on each typical matching. [Transported spectrum §§1–3](transported-spectrum.md). See §12.1006.
+
+858. Finite degree, rank, path and covariance checks. [Research guide](transported-guide.md). See §12.1007.
+
+859. An information bound for two rows with a pinned query. [Pin information §§1–2](pin-information.md). See §12.1008.
+
+860. Opposite answers on the original corner. [Pin information §§3–4](pin-information.md). See §12.1009.
+
+861. A logarithmic loss at length fifteen. [Pin logarithm §1](pin-logarithm.md). See §12.1010.
+
+862. One deletion with the information loss. [Pin logarithm §3](pin-logarithm.md). See §12.1011.
+
+863. A single unresolved quadratic correlation in the shifted test. [Pin variance §§1–5](pin-variance.md). See §12.1012.
+
+864. Testing the actual fourth entry with averaged transport. [Pin fourth §§1–5](pin-fourth.md). See §12.1013.
+
+865. One step gives a lower-tail bound for independent errors. [Pin collisions §§1–3](pin-collisions.md). See §12.1014.
+
+866. Lower tails for the page law. [Pin collisions §4](pin-collisions.md). See §12.1015.
+
+867. Sign patterns on a common list of physical column pairs. [Pin shattering §§1–3](pin-shattering.md). See §12.1016.
+
+868. Separation and the sharp localized logarithm. [Pin examples §§1–2](pin-examples.md). See §12.1017.
+
+869. Projection, word, localized example and dimension checks. [Research guide](pin-guide.md). See §12.1018.
+
+870. The actual matching letter as query. [Letter pin §§1–3](letter-pin.md). See §12.1019.
+
+871. One bit of type information and the optimal constants. [Letter entropy §§1–5](letter-entropy.md). See §12.1020.
+
+872. A logarithm before transport. [Letter pages §§1–2](letter-pages.md), [letter entropy §6](letter-entropy.md). See §12.1021.
+
+873. Paying for rare keys with positive degree errors. [Letter pages §§3–4](letter-pages.md). See §12.1022.
+
+874. Three owners at cost at most nine. [Letter pages §§5–6](letter-pages.md). See §12.1023.
+
+875. Keeping many certificates while killing cost five. [Letter pages §7](letter-pages.md). See §12.1024.
+
+876. A finite pattern protects the exact minimum. [Letter exact §§2–3](letter-exact.md). See §12.1025.
+
+877. Exact minimum nine in an original subtable. [Letter exact §§1,4–5](letter-exact.md). See §12.1026.
+
+878. The logarithmic order on an actual page direction. [Letter field §§1–5](letter-field.md). See §12.1027.
+
+879. A genuine localized hit of the same order. [Letter field §6](letter-field.md). See §12.1028.
+
+880. A reciprocal moment test for an actual fourth entry. [Letter witness §§1–4](letter-witness.md). See §12.1029.
+
+881. Letter tests and sharpness checks. [Research guide](letter-guide.md). See §12.1030.
+
+882. A two-axis cost for reading an address. [Letter address §§1–3,6](letter-address.md). See §12.1031.
+
+883. A list prediction inequality on every partial table. [Letter list §§1–3](letter-list.md). See §12.1032.
+
+884. Collisions on the support of a real pivot. [Letter list §3](letter-list.md). See §12.1033.
+
+885. The iterated logarithm within an address model. [Letter address §§4–7](letter-address.md). See §12.1034.
+
+886. A single binary vector for all three raw tests. [Letter clock §§1–3](letter-clock.md). See §12.1035.
+
+887. Leading coefficient of the compressed example. [Letter clock §§4–6](letter-clock.md). See §12.1036.
+
+888. Checks for list prediction and the clock coefficient. [Guide and check index](letter-guide.md). See §12.1037.
+
+889. Two local crossing counts force label complexity. [Thin neighbours §§1–5](thin-neighbours.md). See §12.1038.
+
+890. A restriction beyond the cubic side length. [Thin caps §§1–4](thin-caps.md). See §12.1039.
+
+891. Iterating on residual label directions. [Thin iteration §§1–4](thin-iteration.md). See §12.1040.
+
+892. Unequal pivot budgets and one active boundary. [Two-scale version](thin-one-pivot.md). See §12.1041.
+
+893. Abundant tip pairs at a common replacement. [Tip replacements §§1–4](tip-replacements.md). See §12.1042.
+
+894. Seven binary entries by crossing two tip lists. [Tip seven §§1–4](tip-seven.md). See §12.1043.
+
+895. Finite checks of the restrictions and the two tip lists. [Thin iteration checker](code/check_codex_thin_iteration.py) and [tip checker](code/check_codex_tip_seven.py). See §12.1044.
+
+896. Local density from three distance packings. [Owner balls](owner-balls.md). See §12.1045.
+
+897. Short words with three owners at every positive density. [Owner words §§1–4](owner-words.md). See §12.1046.
+
+898. Ordered short proofs by earlier key compression. [Word spanners](word-spanners.md). See §12.1047.
+
+899. Clean ladders and the limiting generation exponent. [Clean ladders](clean-ladders.md). See §12.1048.
+
+900. All eight words without the three owners. [Owner words §5](owner-words.md). See §12.1049.
+
+901. Tests of directed walk restrictions and three owners. [Walk checker](code/check_codex_clean_ladders.py) and [metric checker](code/check_codex_owner_balls.py). See §12.1050.
+
+902. Sparse observations force dense word coverage. [Ladder sampling §§1–2,4](ladder-sampling.md). See §12.1051.
+
+903. Eight short words on three-owner targets in a sparse free table. [Free ladders §§1–6](free-ladders.md) and [sampling §3](ladder-sampling.md). See §12.1052.
+
+904. Five-slot integral lists and clean nine-slot substitutions. [Grid lists](grid-lists.md). See §12.1053.
+
+905. Finite checks of the free construction and integral grid counts. [Two-list checker](code/check_codex_free_ladders.py) and [grid checker](code/check_codex_grid_lists.py). See §12.1054.
+
+906. Ordering two of the three tips. [Ordered tips §§1–4](ordered-tips.md). See §12.1055.
+
+907. An arbitrary third comparison. [Ordered tips §§5–6](ordered-tips.md). See §12.1056.
+
+908. Balanced flow and a prescribed tip pair. [Tip circulation](tip-circulation.md). See §12.1057.
+
+909. A trace estimate from actual triangle phases. [Phase triangles](phase-triangles.md). See §12.1058.
+
+910. Rotation stability and a simultaneous order bound. [Circular tips](circular-tips.md). See §12.1059.
+
+911. Sharp signed bound and four-class stability. [Signed tip stability](signed-tip-stability.md). See §12.1060.
+
+912. Joint extremizers and a measured fourth-entry criterion. [Signed tip probes](signed-tip-probes.md). See §12.1061.
+
+913. Small tests of the orientation, trace and equality arguments. [Order checker](code/check_codex_circular_tips.py) and [sign checker](code/check_codex_signed_tips.py). See §12.1062.
+
+914. Cubic intercalates directly from the separating tests. [Signed tip probes §§2–3,6](signed-tip-probes.md). See §12.1063.
+
+915. Regular subcubic boundary for the signed test. [Signed tip stability §7](signed-tip-stability.md). See §12.1064.
+
+916. Signed triangle cost on nonconstant shadows. [Shadow frames §§1–2](shadow-frames.md). See §12.1065.
+
+917. Equality gives finite real frames. [Shadow frames §§3–5](shadow-frames.md). See §12.1066.
+
+918. One unsigned type and the fourth entry. [Frame probes §§1–4](frame-probes.md). See §12.1067.
+
+919. Connected nonconstant equality examples. [Frame examples §§1–4](frame-examples.md). See §12.1068.
+
+920. At most four representatives per unsigned type. [Four per profile §§1–3](four-per-profile.md). See §12.1069.
+
+921. An endpoint gap in the real equality systems. [Frame gap §§1–7](frame-gap.md). See §12.1070.
+
+922. Four-representative components. [Four profile components §§1–3](four-profile-components.md). See §12.1071.
+
+923. Physical realization and a finite optimization. [Frame realization §§1–3](frame-realization.md). See §12.1072.
+
+924. Finite tests of the nonconstant signed arguments. [Frame test](code/check_codex_shadow_frames.py) and [endpoint test](code/check_codex_frame_gap.py). See §12.1073.
+
+925. Three representatives force four below pair density two. [Four per profile §4](four-per-profile.md). See §12.1074.
+
+926. A single repeated unsigned type forces constant kernels below cap two. [Two profile gap §§1–4](two-profile-gap.md). See §12.1075.
+
+927. Recovering all triangle answers from unsigned classes. [Frame answers §§1–3](frame-answers.md). See §12.1076.
+
+928. Sharp quarter for disagreement at saturation. [Frame answers §4](frame-answers.md). See §12.1077.
+
+929. All readings of a maximal vector. [Frame maxima](frame-maxima.md). See §12.1078.
+
+930. The two kinds of completion at maximal letters. [Frame turns §§1–3](frame-turns.md). See §12.1079.
+
+931. Three possible lists of lengths. [Frame turns §§4–5](frame-turns.md). See §12.1080.
+
+932. Residues and the short lines. [Frame exclusion §§1–3](frame-exclusion.md). See §12.1081.
+
+933. Finishing the one-test optimization. [Frame exclusion §§4–5](frame-exclusion.md). See §12.1082.
+
+934. Sharp density threshold for a single real test. [Frame exclusion §6](frame-exclusion.md). See §12.1083.
+
+935. Cubic improvement on the linear phase bound. [Frame excess §§1–3,7](frame-excess.md). See §12.1084.
+
+936. Sharp positive proportion for small nonconstant energies. [Frame excess §§4–7](frame-excess.md). See §12.1085.
+
+937. Localizing the perturbation inside a single triple. [Frame localization](frame-localization.md). See §12.1086.
+
+938. The simultaneous binary quotient and its capacity. [Frame joint excess §§1–3](frame-joint-excess.md). See §12.1087.
+
+939. Sharp list size and bounded typical row packing. [Frame joint excess §§4–5](frame-joint-excess.md). See §12.1088.
+
+940. A finite prefix detects the quarter obstruction. [Frame exclusion §7](frame-exclusion.md). See §12.1089.
+
+941. Controlling exceptional letters from the leading trace. [Near half signs §§1–3](near-half-signs.md). See §12.1090.
+
+942. Sharp density-only quadratic loss near half. [Near half signs §§4–7](near-half-signs.md). See §12.1091.
+
+943. Linear sign penalty and exact density envelope. [Exact signs §§1–5](exact-half-signs.md). See §12.1092.
+
+944. A fixed integer alphabet forced by equality. [Hole classes §§1–4](hole-classes.md). See §12.1093.
+
+945. Joint answers require three families of transverse planes. [Joint hole tests §§1–4](joint-hole-tests.md). See §12.1094.
+
+946. Sharp separated-answer count on the density envelope. [Joint hole tests §§5–7](joint-hole-tests.md). See §12.1095.
+
+947. Arithmetic gap on the quarter grid. [Hole arithmetic §§1–3](hole-arithmetic.md). See §12.1096.
+
+948. Interpolated orders and an exact fourth-order coefficient. [Hole arithmetic §§4–6](hole-arithmetic.md). See §12.1097.
+
+949. Irregular degrees change the exponent of the sign loss. [Irregular signs §§1–6](irregular-half-signs.md). See §12.1098.
+
+950. Positive inertia on one actual pivot. [Real shadow inertia §§1–4](real-shadow-inertia.md). See §12.1099.
+
+951. Sharp real rank endpoints in three orientations. [Real shadow inertia §§5–6](real-shadow-inertia.md). See §12.1100.
+
+952. Binary addition tables partitioned into four-entry-free marks. [Real shadow inertia §7](real-shadow-inertia.md). See §12.1101.
+
+953. Isolated pairs and short components at the real rank threshold. [Matching quartets §§1–4](matching-quartets.md). See §12.1102.
+
+954. Common quartets and full eight-entry cells. [Matching quartets §§5–7](matching-quartets.md). See §12.1103.
+
+955. Exact classification by three independently signed boards. [Quartet equality §§1–5](quartet-equality.md). See §12.1104.
+
+956. Odd matching cycles and the analytic exclusion at twelve. [Odd matching cycles §§1–3](odd-matching-cycles.md). See §12.1105.
+
+957. Finite classification of the real endpoint through order eighty. [Finite odd lists §§1–3](finite-odd-lists.md). See §12.1106.
+
+958. A two-output matrix and the exclusion of shared pairings. [Quartet frequencies §§1–3](quartet-frequencies.md). See §12.1107.
+
+959. Stability and simultaneous sign reconstruction. [Quartet transport §§1–7](quartet-transport.md). See §12.1108.
+
+960. Combined rank and signed triangle criterion. [Quartet transport §8](quartet-transport.md). See §12.1109.
+
+961. Composition directions of signed Latin tables. [Composition directions §§1–3](composition-directions.md). See §12.1110.
+
+962. Component tests, relative cycles and the star boundary. [Composition directions §§4–5](composition-directions.md). See §12.1111.
+
+963. Large composition spaces force order at most eight. [Composition size](composition-size.md). See §12.1112.
+
+964. Angular and multiplicity bounds from letter components. [Component cycles §§1–4](component-cycles.md). See §12.1113.
+
+965. Arithmetic of the two-dimensional quotient. [Composition arithmetic](composition-arithmetic.md). See §12.1114.
+
+966. Two-list normal forms rule out one odd cover at 24 and 28. [Relative lists](relative-lists.md). See §12.1115.
+
+967. One-board exclusion at order 32. [Relative lists §6](relative-lists.md). See §12.1116.
+
+968. The order of two odd lists is attained on one cycle. [Relative order §§1–4](relative-order.md). See §12.1117.
+
+969. Two independent directions excluded at 36. [Relative order §§4–5](relative-order.md). See §12.1118.
+
+970. Alternating paths through erased crosses. [Relative paths](relative-paths.md). See §12.1119.
+
+971. Bounded returns on a flat pair. [Flat words](flat-words.md). See §12.1120.
+
+972. Open paths versus positive short returns. [Return cycles](return-cycles.md). See §12.1121.
+
+973. Joint orbits of signed lists. [Flat orbits](flat-orbits.md). See §12.1122.
+
+974. Same-alphabet copies and a sharp eight-start bound. [Repeated subtables](repeated-subtables.md). See §12.1123.
+
+975. Inverse agreement at three distinct lists. [Inverse agreement](inverse-agreement.md). See §12.1124.
+
+976. Pfaffian norm of a signed cycle frequency. [Cycle norms](cycle-norms.md). See §12.1125.
+
+977. Infinite arithmetic exclusions and two more single-axis cases. [Cycle norms §§3–4](cycle-norms.md). See §12.1126.
+
+978. Order forty excluded at one orientation. [Order forty](order-forty.md). See §12.1127.
+
+979. Power law at positive inverse agreement. [Inverse agreement §4](inverse-agreement.md). See §12.1128.
+
+980. Three products at the actual entry. [Three Gram matrices §§1–6](three-gram.md). See §12.1129.
+
+981. Separating concentrations gives a four bound per board. [Three Gram matrices §§7–9](three-gram.md). See §12.1130.
+
+982. Quartets under a harmonic fourth-moment condition. [Energy quartets](energy-quartets.md). See §12.1131.
+
+983. A single extremal board forces the two endpoint partitions. [One-board quartets §§1–4](one-board-quartets.md). See §12.1132.
+
+984. The other end and the third partition. [One-board quartets §§5–8](one-board-quartets.md). See §12.1133.
+
+985. A complete reduction and the finite third-board obstruction. [Two-board reduction](two-board-reduction.md). See §12.1134.
+
+986. Two fixed boards without any return hypothesis. [Majority board §§1–5](majority-board.md). See §12.1135.
+
+987. Two spectral levels on the remaining board. [Last board](last-board.md). See §12.1136.
+
+988. Fourier projections at the actual cycle lengths. [Cycle projections §§1–4](cycle-projections.md). See §12.1137.
+
+989. Macroscopic cycles and a further rank obstruction. [Cycle projections §§5–7](cycle-projections.md). See §12.1138.
+
+990. Entry parity and signed positive rectangles. [Matching defects §§1–3](matching-defects.md). See §12.1139.
+
+991. Opposite frequencies and a parity of matching permutations. [Matching defects §§4–5](matching-defects.md). See §12.1140.
+
+992. Joint-zero classification below sixteen. [Clean orders](clean-orders.md). See §12.1141.
+
+993. A single cycle on any matched Hadamard board. [Single cycle §§1–4](single-cycle-defect.md). See §12.1142.
+
+994. Multiplicity four at logarithmic degree. [Matching defects §6](matching-defects.md). See §12.1143.
+
+995. Cleaning odd rectangles by deleting letters. [Rectangle cover](rectangle-cover.md). See §12.1144.
+
+996. Repair of the exceptional-letter estimate. [Three Gram matrices §§7–9](three-gram.md). See §12.1145.
+
+997. The occupied first arm and a fourfold gain. [Common answers §§1–3](word-mass-witness.md). See §12.1146.
+
+998. An information criterion without thinning rows. [Common answers §§4–6](word-mass-witness.md). See §12.1147.
+
+999. Fragmented relative cycles and the zero-mode test. [Harmonic balance §§1–2,5](harmonic-balance.md). See §12.1148.
+
+1000. Paying for both signs of the first harmonic. [Harmonic balance §§1–5](harmonic-balance.md). See §12.1149.
+
+1001. Screening one draw at the half-density limit. [Common answers §§7–8](word-mass-witness.md). See §12.1150.
+
+1002. An ordered row overlay at bounded information. [Negative capacity §§1–3](negative-capacity.md). See §12.1151.
+
+1003. Disjoint use of the same missing crosses. [Negative capacity §4](negative-capacity.md). See §12.1152.
+
+1004. A trace penalty for shared minus records. [Negative returns §§1–4](negative-returns.md). See §12.1153.
+
+1005. Joint equality gives sparse spectrum and local tournaments. [Negative returns §§5–7](negative-returns.md). See §12.1154.
+
+1006. One-axis chains after joint equality. [Negative returns §§6,8](negative-returns.md). See §12.1155.
+
+1007. An ordered response bound on actual matching images. [Projected negatives §§1–3](projected-negatives.md). See §12.1156.
+
+1008. A diverging minus budget from one source. [Projected negatives §§4–5](projected-negatives.md). See §12.1157.
+
+1009. Conditional pivot information and raw atom tails. [Matching information §§1–4](matching-information.md). See §12.1158.
+
+1010. A growing path of matching comparisons. [Matching depth §§1–5](matching-depth.md). See §12.1159.
+
+1011. A second coordinate using only one source part. [One source §§1–6](one-source-nineteen.md). See §12.1160.
+
+1012. Matching lengths and a single pivot. [Pivot loads §§1–5](pivot-loads.md). See §12.1161.
+
+1013. Two endpoint caps for a hidden label. [Fractional pivots §§1–4](fractional-pivots.md). See §12.1162.
+
+1014. Testing the cross at each actual matching. [Matching trace tests §§1–4](matching-trace-tests.md). See §12.1163.
+
+1015. Four row answers on the original entries. [Matching answers §§1–3](matching-answers.md). See §12.1164.
+
+1016. Fixed lengths with two uniform hole marginals. [Fixed-length owners §§1–6](fixed-length-owners.md). See §12.1165.
+
+1017. Symbol-preserving assignments in fixed colours. [Fixed-length replacements §§1–6](fixed-length-replacements.md). See §12.1166.
+
+1018. Testing the two ends of a punctured cube. [Seven-slot transfer §§1–2](seven-slot-transfer.md). See §12.1167.
+
+1019. Seven-slot supply at unbounded word multiplicity. [Seven-slot transfer §§3–6](seven-slot-transfer.md). See §12.1168.
+
+1020. Constant lengths at arbitrary positive density. [Fixed-length density §§1–5](fixed-length-density.md). See §12.1169.
+
+1021. Three views of the punctured cube. [Seven flattenings §§1–3](seven-flattenings.md). See §12.1170.
+
+1022. Replacing all seven proof slots. [Seven flattenings §§4–7](seven-flattenings.md). See §12.1171.
+
+1023. Joint tests on the physical tips of two arms. [Seven tip tests](seven-tip-tests.md). See §12.1172.
+
+1024. A relative estimate for arbitrary Latin quotients. [Seven fibres §§1–3](seven-fibres.md). See §12.1173.
+
+1025. Six marginals on group lifts at the scale of a fibre. [Seven fibres §4](seven-fibres.md). See §12.1174.
+
+1026. Shared fibre tests and an actual-hit alternative. [Seven fibres §§5–8](seven-fibres.md). See §12.1175.
+
+1027. Global half density for the two specified pivot tests. [Seven fibres §9](seven-fibres.md). See §12.1176.
+
+1028. The two polar factors on one actual pivot. [Polar pivots](polar-pivots.md). See §12.1177.
+
+1029. Singular energy on opposite physical boards. [Polar scales](polar-scales.md). See §12.1178.
+
+1030. Testing a common matrix list at a vertex fibre. [Polar fibres](polar-fibres.md). See §12.1179.
+
+1031. A fourth-moment price for each separated interval. [Scale returns](scale-returns.md). See §12.1180.
+
+1032. Centering the four output readings separately. [Centered output words](centred-output-words.md). See §12.1181.
+
+1033. A coefficient for arbitrary Latin bases. [Base compression](base-compression.md). See §12.1182.
+
+1034. An actual count from all three centered coordinates. [Three centered pivot](three-centred-pivot.md). See §12.1183.
+
+1035. Products of nongroup bases and eight independent boxes. [Product compression](product-compression.md). See §12.1184.
+
+1036. Three centered steps with a choice of fillings. [Three centered steps](three-centred-steps.md) and [guide](polar-guide.md). See §12.1185.
+
+1037. Six independent affine boxes on a Boolean base. [Six affine boxes](six-affine-boxes.md). See §12.1186.
+
+1038. Eight independent boxes and a linear objective on seven vertices. [Eight affine boxes](eight-affine-boxes.md). See §12.1187.
+
+1039. An adaptive count deficit on both colours. [Half marks](affine-half-colours.md) and [guide §5](polar-guide.md). See §12.1188.
+
+1040. Three uniform images in the adaptive examples. [Binary completion](binary-completion.md). See §12.1189.
+
+1041. Between four and six uniform images at eight boxes. [Image requirements](image-budgets.md) and [guide](polar-guide.md). See §12.1190.
+
+1042. A linear list of approximate sign characters on any Latin table. [Sign lists](latin-sign-lists.md). See §12.1191.
+
+1043. Four moves on two occurrences of the same endpoint name. [Endpoint rigidity](endpoint-rigidity.md). See §12.1192.
+
+1044. An actual two-colour conclusion using two unshuffled pivots. [Paired endpoint witnesses](paired-endpoint-witness.md). See §12.1193.
+
+1045. A relative half cap with actual common pivots. [Lift shadow cap](lift-shadow-cap.md). See §12.1194.
+
+1046. From one occupied half to the other at a prescribed endpoint. [Half endpoint witnesses](half-endpoint-witness.md). See §12.1195.
+
+1047. A single prescribed pivot via two length-two paths. [One endpoint witnesses](one-endpoint-witness.md). See §12.1196.
+
+1048. Positive averaged returns and positive agreement suffice. [Return criterion §§6–7](return-endpoint.md). See §12.1197.
+
+1049. Maximal ordinary cubes can have vanishing small-class returns. [Return boundary](return-boundary.md) and [guide](endpoint-guide.md). See §12.1198.
+
+1050. A repeated-name comparison without a positive return hypothesis. [Eight-box bridge](eight-endpoint-bridge.md). See §12.1199.
+
+1051. Joint comparison at both unshuffled pivots on abelian bases. [Eight endpoint profiles](eight-endpoint-profiles.md). See §12.1200.
+
+1052. A conditional two-step test and all finite group bases. [Two-step bases](two-step-bases.md). See §12.1201.
+
+1053. Four-step products on arbitrary partial Latin bases. [Four-step bases](four-step-bases.md). See §12.1202.
+
+1054. Old tags restore the original density for partial Latin fillings. [Old-tag transfer](old-tag-transfer.md) and [guide](eight-box-guide.md). See §12.1203.
 
 **Parallel literature audit.** See [comparison](ramsey/wp-map.md), [source audit](ramsey/wp-audit.md), [transfer](ramsey/wp-transfer.md), [tripartite case](ramsey/wp-tripartite.md) and [inventory](ramsey/wp-inventory.md) from the other local thread. The factorial identity in the comparison is used in item 34. It distinguishes prisms from reversal supports.
 

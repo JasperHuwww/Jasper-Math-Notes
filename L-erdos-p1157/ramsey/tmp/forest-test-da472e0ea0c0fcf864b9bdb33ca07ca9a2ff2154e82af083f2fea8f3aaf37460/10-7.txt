@@ -1,0 +1,9 @@
+10 7 layer 3 attempts 18 families 2
+10 7 layer 4 attempts 52 families 12
+10 7 layer 5 attempts 408 families 82
+10 7 layer 6 attempts 3444 families 1000
+10 7 layer 7 attempts 50000 families 14418
+10 7 layer 8 attempts 818899 families 229192
+10 7 layer 9 attempts 5679558 families 5597176
+10 7 layer 10 attempts 790041 families 201700
+10 7 201700 0 0 148748 5780540 1061 25 6 3 5

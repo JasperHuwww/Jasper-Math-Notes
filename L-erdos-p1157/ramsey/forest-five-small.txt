@@ -1,0 +1,112 @@
+7 5 layer 3 attempts 18 families 2
+7 5 layer 4 attempts 52 families 12
+7 5 layer 5 attempts 231 families 41
+7 5 layer 6 attempts 256 families 51
+7 5 layer 7 attempts 0 families 0
+7 5 0 0 0 0 0 1000000 0 0 0 0
+7 6 layer 3 attempts 18 families 2
+7 6 layer 4 attempts 52 families 12
+7 6 layer 5 attempts 396 families 79
+7 6 layer 6 attempts 925 families 234
+failure 16 4 0 0 blocks 31 103 171 307 587 1107 2183 
+7 6 layer 7 attempts 179 families 22
+7 6 22 1 0 3 170 -37 16 4 0 0
+8 5 layer 3 attempts 18 families 2
+8 5 layer 4 attempts 52 families 12
+8 5 layer 5 attempts 395 families 78
+8 5 layer 6 attempts 1737 families 478
+8 5 layer 7 attempts 14 families 12
+8 5 layer 8 attempts 0 families 0
+8 5 0 0 0 0 0 1000000 0 0 0 0
+8 6 layer 3 attempts 18 families 2
+8 6 layer 4 attempts 52 families 12
+8 6 layer 5 attempts 408 families 82
+8 6 layer 6 attempts 3248 families 942
+8 6 layer 7 attempts 6841 families 1582
+8 6 layer 8 attempts 428 families 77
+8 6 77 0 0 35 1019 839 19 5 1 5
+8 7 layer 3 attempts 18 families 2
+8 7 layer 4 attempts 52 families 12
+8 7 layer 5 attempts 408 families 82
+8 7 layer 6 attempts 3426 families 992
+8 7 layer 7 attempts 15072 families 3777
+failure 19 4 0 0 blocks 31 103 171 307 587 1107 2183 5127 
+8 7 layer 8 attempts 1473 families 232
+8 7 232 1 0 74 3360 -79 19 4 0 0
+9 5 layer 3 attempts 18 families 2
+9 5 layer 4 attempts 52 families 12
+9 5 layer 5 attempts 408 families 82
+9 5 layer 6 attempts 3398 families 987
+9 5 layer 7 attempts 20407 families 18193
+9 5 layer 8 attempts 309 families 192
+9 5 layer 9 attempts 0 families 0
+9 5 0 0 0 0 0 1000000 0 0 0 0
+9 6 layer 3 attempts 18 families 2
+9 6 layer 4 attempts 52 families 12
+9 6 layer 5 attempts 408 families 82
+9 6 layer 6 attempts 3444 families 1000
+9 6 layer 7 attempts 46323 families 13221
+9 6 layer 8 attempts 109711 families 103446
+9 6 layer 9 attempts 11948 families 1811
+9 6 1811 0 0 954 32791 1032 21 6 1 6
+9 7 layer 3 attempts 18 families 2
+9 7 layer 4 attempts 52 families 12
+9 7 layer 5 attempts 408 families 82
+9 7 layer 6 attempts 3444 families 1000
+9 7 layer 7 attempts 49338 families 14207
+9 7 layer 8 attempts 274385 families 68613
+9 7 layer 9 attempts 33547 families 20078
+9 7 20078 0 0 10146 404809 950 22 6 2 5
+9 8 layer 3 attempts 18 families 2
+9 8 layer 4 attempts 52 families 12
+9 8 layer 5 attempts 408 families 82
+9 8 layer 6 attempts 3444 families 1000
+9 8 layer 7 attempts 50000 families 14418
+9 8 layer 8 attempts 452911 families 118196
+9 8 layer 9 attempts 63336 families 10939
+9 8 10939 0 0 5946 227640 573 21 4 0 4
+10 5 layer 3 attempts 18 families 2
+10 5 layer 4 attempts 52 families 12
+10 5 layer 5 attempts 408 families 82
+10 5 layer 6 attempts 3416 families 995
+10 5 layer 7 attempts 57776 families 52240
+10 5 layer 8 attempts 528078 families 345078
+10 5 layer 9 attempts 20826 families 9574
+10 5 layer 10 attempts 0 families 0
+10 5 0 0 0 0 0 1000000 0 0 0 0
+10 6 layer 3 attempts 18 families 2
+10 6 layer 4 attempts 52 families 12
+10 6 layer 5 attempts 408 families 82
+10 6 layer 6 attempts 3444 families 1000
+10 6 layer 7 attempts 50000 families 14418
+10 6 layer 8 attempts 932946 families 908524
+10 6 layer 9 attempts 6819309 families 3993072
+10 6 layer 10 attempts 21137 families 2026
+10 6 2026 0 0 1422 60828 1908 24 7 3 10
+10 7 layer 3 attempts 18 families 2
+10 7 layer 4 attempts 52 families 12
+10 7 layer 5 attempts 408 families 82
+10 7 layer 6 attempts 3444 families 1000
+10 7 layer 7 attempts 50000 families 14418
+10 7 layer 8 attempts 818899 families 229192
+10 7 layer 9 attempts 5679558 families 5597176
+10 7 layer 10 attempts 790041 families 201700
+10 7 201700 0 0 148748 5780540 1061 25 6 3 5
+10 8 layer 3 attempts 18 families 2
+10 8 layer 4 attempts 52 families 12
+10 8 layer 5 attempts 408 families 82
+10 8 layer 6 attempts 3444 families 1000
+10 8 layer 7 attempts 50000 families 14418
+10 8 layer 8 attempts 836154 families 235177
+10 8 layer 9 attempts 5521446 families 1285410
+10 8 layer 10 attempts 449120 families 374317
+10 8 374317 0 0 277180 10767649 1143 24 6 3 5
+10 9 layer 3 attempts 18 families 2
+10 9 layer 4 attempts 52 families 12
+10 9 layer 5 attempts 408 families 82
+10 9 layer 6 attempts 3444 families 1000
+10 9 layer 7 attempts 50000 families 14418
+10 9 layer 8 attempts 836244 families 235221
+10 9 layer 9 attempts 8593575 families 2075033
+10 9 layer 10 attempts 720718 families 119304
+10 9 119304 0 0 99462 3368984 990 24 7 5 2

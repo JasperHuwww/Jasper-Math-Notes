@@ -1,0 +1,12 @@
+13 11 layer 3 attempts 18 families 2
+13 11 layer 4 attempts 52 families 12
+13 11 layer 5 attempts 408 families 82
+13 11 layer 6 attempts 3444 families 1000
+13 11 layer 7 attempts 49610 families 14261
+13 11 layer 8 attempts 310666 families 77164
+13 11 layer 9 attempts 80359 families 15358
+13 11 layer 10 attempts 1517 families 303
+13 11 layer 11 attempts 3 families 2
+13 11 layer 12 attempts 0 families 0
+13 11 layer 13 attempts 0 families 0
+finished 13 11
